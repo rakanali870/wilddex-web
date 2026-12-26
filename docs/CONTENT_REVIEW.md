@@ -1,0 +1,59 @@
+# Content review
+
+18 species have their key facts checked. 32 still need checking. The app labels each card to match.
+
+## Not checked yet
+- [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered
+- [ ] **Peacock Mantis Shrimp** (*Odontodactylus scyllarus*), listed here as Not Evaluated
+- [ ] **Red Panda** (*Ailurus fulgens*), listed here as Endangered
+- [ ] **Arctic Tern** (*Sterna paradisaea*), listed here as Least Concern
+- [ ] **Mimic Octopus** (*Thaumoctopus mimicus*), listed here as Least Concern
+- [ ] **Sunda Pangolin** (*Manis javanica*), listed here as Critically Endangered
+- [ ] **Narwhal** (*Monodon monoceros*), listed here as Least Concern
+- [ ] **Peregrine Falcon** (*Falco peregrinus*), listed here as Least Concern
+- [ ] **Komodo Dragon** (*Varanus komodoensis*), listed here as Endangered
+- [ ] **Platypus** (*Ornithorhynchus anatinus*), listed here as Near Threatened
+- [ ] **Tardigrade** (*Phylum Tardigrada*), listed here as Not Evaluated
+- [ ] **Snow Leopard** (*Panthera uncia*), listed here as Vulnerable
+- [ ] **Superb Lyrebird** (*Menura novaehollandiae*), listed here as Least Concern
+- [ ] **Okapi** (*Okapia johnstoni*), listed here as Endangered
+- [ ] **Shoebill** (*Balaeniceps rex*), listed here as Vulnerable
+- [ ] **Immortal Jellyfish** (*Turritopsis dohrnii*), listed here as Not Evaluated
+- [ ] **Ruby-throated Hummingbird** (*Archilochus colubris*), listed here as Least Concern
+- [ ] **Panther Chameleon** (*Furcifer pardalis*), listed here as Least Concern
+- [ ] **Sea Otter** (*Enhydra lutris*), listed here as Endangered
+- [ ] **American Barn Owl** (*Tyto furcata*), listed here as Least Concern
+- [ ] **Whale Shark** (*Rhincodon typus*), listed here as Endangered
+- [ ] **Aye-aye** (*Daubentonia madagascariensis*), listed here as Endangered
+- [ ] **Common Eastern Firefly** (*Photinus pyralis*), listed here as Least Concern
+- [ ] **Gharial** (*Gavialis gangeticus*), listed here as Critically Endangered
+- [ ] **African Savanna Elephant** (*Loxodonta africana*), listed here as Endangered
+- [ ] **Osprey** (*Pandion haliaetus*), listed here as Least Concern
+- [ ] **Giant Anteater** (*Myrmecophaga tridactyla*), listed here as Vulnerable
+- [ ] **Common Raven** (*Corvus corax*), listed here as Least Concern
+- [ ] **Gila Monster** (*Heloderma suspectum*), listed here as Near Threatened
+- [ ] **Greater Flamingo** (*Phoenicopterus roseus*), listed here as Least Concern
+- [ ] **Sperm Whale** (*Physeter macrocephalus*), listed here as Vulnerable
+- [ ] **Virginia Opossum** (*Didelphis virginiana*), listed here as Least Concern
+
+## Key facts checked
+Checked on December 26, 2026 from extracts of these pages. Read the full pages before treating a lesson as final. The conservation status was **not** confirmed by the extracts for the eastern box turtle, wood frog, bar-headed goose, naked mole-rat and globe skimmer.
+
+- [x] **Kākāpō** (Critically Endangered): [doc.govt.nz](https://www.doc.govt.nz/news/media-releases/2026-media-releases/kakapo-population-reaches-new-milestone/), [blog.doc.govt.nz](https://blog.doc.govt.nz/2025/06/27/kakapo-breeding-season-2026/)
+- [x] **Greenland Shark** (Vulnerable): [oceanservice.noaa.gov](https://oceanservice.noaa.gov/facts/greenland-shark.html), [nationalgeographic.com](https://www.nationalgeographic.com/animals/fish/facts/greenland-shark), [livescience.com](https://www.livescience.com/greenland-shark)
+- [x] **Tuatara** (Least Concern): [taronga.org.au](https://taronga.org.au/node/27541), [aucklandzoo.co.nz](https://aucklandzoo.co.nz/animals/tuatara), [animals.sandiegozoo.org](https://animals.sandiegozoo.org/node/139)
+- [x] **Wood Frog** (Least Concern): [nps.gov](https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm), [audubon.org](https://audubon.org/news/frogs-freeze-survive-alaskan-winter), [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/24737762/)
+- [x] **Migratory Monarch** (Vulnerable): [iucn.org](https://iucn.org/story/202603/communities-building-future-monarch-butterfly), [iucn.org](https://iucn.org/node/45912?language=en)
+- [x] **African Coelacanth** (Critically Endangered): [fisheries.noaa.gov](https://www.fisheries.noaa.gov/species/african-coelacanth), [nationalgeographic.com](https://www.nationalgeographic.com/animals/article/primitive-coelacanth-fish-lives-to-a-hundred), [cbc.ca](https://www.cbc.ca/news/science/coelacanth-fossil-1.6074328)
+- [x] **Emperor Penguin** (Endangered): [iucn.org](https://iucn.org/press-release/202604/emperor-penguin-and-antarctic-fur-seal-now-endangered-due-climate-change-iucn), [news.mongabay.com](https://news.mongabay.com/short-article/2026/04/emperor-penguins-are-now-endangered-amid-climate-change-and-melting-ice/)
+- [x] **Golden Poison Frog** (Endangered): [en.wikipedia.org](https://en.wikipedia.org/wiki/Golden_poison_frog), [nationalgeographic.com](https://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog), [nationalgeographic.com](https://www.nationalgeographic.com/animals/2018/11/poison-dart-frogs-breeding-colombia-wildlife/)
+- [x] **Volta’s Electric Eel** (Least Concern): [smithsonianmag.com](https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/), [en.wikipedia.org](https://en.wikipedia.org/wiki/Electrophorus_voltai), [phys.org](https://phys.org/news/2019-09-species-electric-eel-highest-voltage.html)
+- [x] **Atlantic Horseshoe Crab** (Vulnerable): [nationalzoo.si.edu](https://www.nationalzoo.si.edu/node/16576), [oceana.org](https://oceana.org/marine-life/american-horseshoe-crab/), [ask.ifas.ufl.edu](https://ask.ifas.ufl.edu/publication/SG190)
+- [x] **Green Sea Turtle** (Least Concern): [news.mongabay.com](https://news.mongabay.com/short-article/2025/10/green-turtle-rebounds-moving-from-endangered-to-least-concern/), [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/after-decades-of-decline-some-good-news-is-here-for-green-sea-turtles-180987535/), [popsci.com](https://www.popsci.com/environment/green-sea-turtles-not-endangered/)
+- [x] **Naked Mole-rat** (Least Concern): [pbs.org](https://www.pbs.org/newshour/science/naked-mole-rats-can-survive-18-minutes-without-oxygen-heres), [npr.org](https://www.npr.org/sections/health-shots/2019/08/21/751532220/naked-and-unafraid-6-wild-facts-about-naked-mole-rats)
+- [x] **Globe Skimmer** (Least Concern): [lunduniversity.lu.se](https://www.lunduniversity.lu.se/article/study-supports-theory-dragonflies-migrate-across-indian-ocean), [frontiersin.org](https://www.frontiersin.org/articles/10.3389/fevo.2021.698128), [discovermagazine.com](https://www.discovermagazine.com/the-sciences/how-dragonflies-make-the-most-extraordinary-journey-in-nature)
+- [x] **Hellbender** (Vulnerable): [fws.gov](https://www.fws.gov/node/35101), [wikipedia.com](https://Wikipedia.com/wiki/Hellbender), [nature.org](https://nature.org/en-us/get-involved/how-to-help/animals-we-protect/hellbender-salamander)
+- [x] **Saiga** (Near Threatened): [nationalgeographic.com](https://www.nationalgeographic.com/animals/article/saiga-antelope-threatened-conservation-success), [fauna-flora.org](https://www.fauna-flora.org/saiga)
+- [x] **Bar-headed Goose** (Least Concern): [pubs.usgs.gov](https://pubs.usgs.gov/publication/70124928), [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4346704)
+- [x] **Eastern Box Turtle** (Vulnerable): [portal.ct.gov](https://portal.ct.gov/deep/wildlife/fact-sheets/eastern-box-turtle), [nps.gov](https://www.nps.gov/articles/species-spotlight-box-turtle.htm), [nationalzoo.si.edu](https://nationalzoo.si.edu/node/10462)
+- [x] **Vaquita** (Critically Endangered): [worldwildlife.org](https://www.worldwildlife.org/resources/facts/the-vaquita-5-facts-about-the-most-endangered-marine-mammal/), [seafoodsource.com](https://www.seafoodsource.com/news/environment-sustainability/latest-survey-shows-slight-increase-in-critically-endangered-vaquita-population), [iucn-csg.org](https://iucn-csg.org/joint-visual-and-acoustic-survey-finds-vaquitas-surviving-and-reproducing-mostly-in-and-near-the-sanctuary/)

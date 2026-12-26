@@ -1,0 +1,72 @@
+import { AnimalArt } from '../components/AnimalArt';
+import { Bar, BigCard, Icon, Title } from '../components/ui';
+import { animalById, animals } from '../data/animals';
+import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isDoneToday, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
+import { go } from '../lib/router';
+import { devTools, useStore } from '../lib/store';
+
+export function Today() {
+  const { progress: p, today, skipDay } = useStore();
+  const animal = todaysAnimal(p, animals, today);
+  const done = isDoneToday(p, today);
+  const due = checkpointDue(p);
+  const streak = liveStreak(p, today);
+  const missedDay = p.lastDay !== null && streak === 0 && daysBetween(p.lastDay, today) > 1;
+  const into = p.xp % XP_PER_LEVEL;
+  const toCheckpoint = CHECKPOINT_EVERY - (p.collected.length % CHECKPOINT_EVERY);
+
+  const week = Array.from({ length: 7 }, (_, i) => {
+    const d = new Date(`${today}T12:00:00`);
+    d.setDate(d.getDate() - 6 + i);
+    return { key: dayKey(d), letter: d.toLocaleDateString(undefined, { weekday: 'narrow' }), name: d.toLocaleDateString(undefined, { weekday: 'long' }) };
+  });
+
+  return (
+    <div className="stack">
+      <Title quiet>{done ? 'Collected today' : p.collected.length ? 'Today’s animal' : 'Meet your first animal'}</Title>
+      <BigCard animal={animal} />
+      {done ? (
+        <>
+          <p>The {animal.name} is in your collection. A new animal arrives tomorrow.</p>
+          <div className="pair">
+            <button className="button ghost" onClick={() => go('animal', animal.id)}>View card</button>
+            <button className="button" onClick={() => go('practice')}>Practice</button>
+          </div>
+        </>
+      ) : (
+        <>
+          <p>{missedDay ? 'Welcome back. Start a new streak with three short cards and three questions.' : 'Three short cards, three questions, about three minutes.'}</p>
+          <button className="button" onClick={() => go('lesson', animal.id)}>Start lesson</button>
+        </>
+      )}
+
+      {due && (
+        <section className="panel due">
+          <h2>Checkpoint ready</h2>
+          <p>Five questions on your last five animals. Get four right to earn 50 XP.</p>
+          <div className="minis">{due.map((id) => { const a = animalById(id); return a && <span key={id} style={{ background: a.colors[0] }}><AnimalArt animal={a} /></span>; })}</div>
+          <button className="button" onClick={() => go('checkpoint')}>Start checkpoint</button>
+        </section>
+      )}
+
+      <section className="panel">
+        <div className="between"><h2>{streak} day streak</h2><span className="muted">Best {p.bestStreak}</span></div>
+        <ol className="week">
+          {week.map((d) => { const on = p.days.includes(d.key); return (
+            <li key={d.key} className={`${on ? 'on' : ''} ${d.key === today ? 'now' : ''}`}>
+              <span aria-hidden="true">{d.letter}</span><i>{on && <Icon name="flame" solid size={16} />}</i>
+              <span className="hidden">{d.name}: {on ? 'lesson done' : 'no lesson'}</span>
+            </li>); })}
+        </ol>
+      </section>
+
+      <section className="panel">
+        <div className="between"><h2>Level {level(p)}</h2><span className="muted">{XP_PER_LEVEL - into} XP to go</span></div>
+        <Bar value={into} max={XP_PER_LEVEL} label="Progress to next level" tone="xp" />
+        {!due && p.collected.length < animals.length && <p className="muted">Next checkpoint in {toCheckpoint} {toCheckpoint === 1 ? 'animal' : 'animals'}.</p>}
+      </section>
+
+      {devTools && <button className="test-tool" onClick={skipDay}>Test tool: jump to tomorrow</button>}
+    </div>
+  );
+}

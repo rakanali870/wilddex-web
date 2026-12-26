@@ -1,0 +1,51 @@
+import { Icon } from './components/ui';
+import { liveStreak } from './lib/progress';
+import { go, useRoute, type Screen } from './lib/router';
+import { StoreProvider, useStore } from './lib/store';
+import { Challenge } from './screens/Challenge';
+import { AnimalPage, Collection } from './screens/Collection';
+import { FieldLog } from './screens/FieldLog';
+import { Lesson } from './screens/Lesson';
+import { ProgressScreen } from './screens/ProgressScreen';
+import { Today } from './screens/Today';
+
+const tabs: { screen: Screen; name: string }[] = [
+  { screen: 'today', name: 'Today' }, { screen: 'collection', name: 'Collection' }, { screen: 'log', name: 'Field log' }, { screen: 'progress', name: 'Progress' },
+];
+
+function Shell() {
+  const { screen, id } = useRoute();
+  const { progress, today, saved } = useStore();
+  const focused = screen === 'lesson' || screen === 'checkpoint' || screen === 'practice'; // no tabs while learning
+  const streak = liveStreak(progress, today);
+  return (
+    <div className={`app ${focused ? 'focused' : ''}`}>
+      {!focused && (
+        <header>
+          <button className="brand" onClick={() => go('today')}>Wild<span>Dex</span></button>
+          <div className="pills">
+            <span className="pill flame"><Icon name="flame" solid size={17} /><b>{streak}</b><span className="hidden">day streak</span></span>
+            <span className="pill bolt"><Icon name="bolt" solid size={17} /><b>{progress.xp}</b><span className="hidden">XP</span></span>
+          </div>
+        </header>
+      )}
+      {!saved && <p className="warning" role="alert">This browser is blocking storage, so progress will be lost when you close the app.</p>}
+      <main>
+        {screen === 'today' && <Today />}
+        {screen === 'collection' && <Collection />}
+        {screen === 'animal' && <AnimalPage key={id} id={id} />}
+        {screen === 'log' && <FieldLog key={id} id={id} />}
+        {screen === 'progress' && <ProgressScreen />}
+        {screen === 'lesson' && <Lesson key={id} id={id} />}
+        {(screen === 'checkpoint' || screen === 'practice') && <Challenge key={screen} kind={screen} />}
+      </main>
+      {!focused && (
+        <nav aria-label="Main"><div>
+          {tabs.map((t) => { const on = t.screen === screen || (screen === 'animal' && t.screen === 'collection'); return (
+            <button key={t.screen} aria-current={on ? 'page' : undefined} onClick={() => go(t.screen)}><Icon name={t.screen as 'today'} />{t.name}</button>); })}
+        </div></nav>
+      )}
+    </div>
+  );
+}
+export default function App() { return <StoreProvider><Shell /></StoreProvider>; }

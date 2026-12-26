@@ -1,0 +1,138 @@
+import { describe, expect, it } from 'vitest';
+import { drawings } from '../components/drawings';
+import { animals } from '../data/animals';
+import { badges } from './badges';
+import { checkpointDue, completeLesson, dayKey, daysBetween, level, liveStreak, newProgress, passCheckpoint, todaysAnimal, type Progress } from './progress';
+import { ask, noteAnswers, practiceQuiz } from './questions';
+import { parseProgress, parseText } from './storage';
+
+const play = (days: string[]): Progress =>
+  days.reduce((p, d) => completeLesson(p, todaysAnimal(p, animals, d).id, 3, 3, d).progress, newProgress());
+const january = (count: number) => Array.from({ length: count }, (_, i) => dayKey(new Date(2027, 0, i + 1)));
+
+describe('streaks', () => {
+  it('grows on consecutive days, across the new year', () => expect(play(['2026-12-30', '2026-12-31', '2027-01-01']).streak).toBe(3));
+  it('stays visible the next day and drops after a missed day', () => {
+    const p = play(['2026-12-26', '2026-12-27']);
+    expect([liveStreak(p, '2026-12-28'), liveStreak(p, '2026-12-29')]).toEqual([2, 0]);
+  });
+  it('restarts at 1 and keeps the best', () => {
+    const p = play(['2026-12-01', '2026-12-02', '2026-12-05']);
+    expect([p.streak, p.bestStreak]).toEqual([1, 2]);
+  });
+  it('is not affected by daylight saving', () => expect(daysBetween('2027-03-13', '2027-03-15')).toBe(2));
+});
+
+describe('rewards', () => {
+  it('pays 50 on day one and 60 with the streak bonus', () => {
+    expect(play(january(1)).xp).toBe(50);
+    expect(play(january(2)).xp).toBe(110);
+    expect(level(play(january(2)))).toBe(2);
+  });
+  it('never pays twice in a day or when the clock goes back', () => {
+    const p = play(['2026-12-26']);
+    expect(completeLesson(p, 'okapi', 3, 3, '2026-12-26').gained).toBe(0);
+    expect(completeLesson(p, 'okapi', 3, 3, '2026-12-25').gained).toBe(0);
+  });
+});
+
+describe('daily animal and checkpoints', () => {
+  it('keeps the finished animal today and offers a new one tomorrow', () => {
+    const p = play(['2026-12-26']);
+    expect(todaysAnimal(p, animals, '2026-12-26').id).toBe(animals[0].id);
+    expect(todaysAnimal(p, animals, '2026-12-27').id).toBe(animals[1].id);
+  });
+  it('never repeats until all are collected, then keeps going', () => {
+    expect(play(january(animals.length)).collected).toHaveLength(animals.length);
+    expect(play(january(animals.length + 5)).days).toHaveLength(animals.length + 5);
+  });
+  it('opens a checkpoint at five animals, once', () => {
+    const p = play(january(5));
+    expect(checkpointDue(play(january(4)))).toBeNull();
+    expect(checkpointDue(p)).toHaveLength(5);
+    expect(checkpointDue(passCheckpoint(p))).toBeNull();
+    expect(passCheckpoint(p).xp - p.xp).toBe(50);
+  });
+  it('lets a player catch up on checkpoints they skipped', () => {
+    const p = passCheckpoint(play(january(10)));
+    expect(checkpointDue(p)).toEqual(p.collected.slice(5, 10));
+  });
+});
+
+describe('questions', () => {
+  it('shuffles answers without losing any', () => {
+    const a = ask(animals[0], 0);
+    expect([...a.options].sort()).toEqual([a.question.correct, ...a.question.wrong].sort());
+    const spots = new Set(Array.from({ length: 200 }, () => ask(animals[0], 0)).map((x) => x.options.indexOf(x.question.correct)));
+    expect(spots.size).toBe(4);
+  });
+  it('practices missed questions first, and only from collected animals', () => {
+    const p = { ...play(january(4)), missed: [`${animals[2].id}:1`] };
+    const quiz = practiceQuiz(p, animals);
+    expect(quiz).toHaveLength(5);
+    expect(quiz.map((q) => q.key)).toContain(p.missed[0]);
+    expect(quiz.every((q) => p.collected.includes(q.animal.id))).toBe(true);
+    expect(practiceQuiz(newProgress(), animals)).toEqual([]);
+  });
+  it('adds wrong answers to the list and removes right ones', () => {
+    const p = noteAnswers(newProgress(), [{ key: 'a:0', right: false }, { key: 'b:0', right: false }]);
+    expect(noteAnswers(p, [{ key: 'a:0', right: true }]).missed).toEqual(['b:0']);
+  });
+});
+
+describe('saved progress', () => {
+  it('survives a save and load', () => {
+    const p = play(january(6));
+    expect(parseText(JSON.stringify(p))).toEqual(p);
+  });
+  it('loads a save from before practice and the field log existed', () => {
+    const { missed, sightings, practiced, ...old } = play(january(2));
+    expect(parseProgress(old)).toMatchObject({ xp: 110, missed: [], sightings: [], practiced: 0 });
+  });
+  it('rejects things that are not a save', () => {
+    for (const bad of ['', 'hello', '[]', 'null', '{}', '{"version":9,"collected":[]}']) expect(parseText(bad)).toBeNull();
+  });
+  it('repairs damaged values', () => {
+    const p = parseProgress({ version: 1, collected: ['okapi', 'okapi', 5], xp: 'lots', streak: -4, lastDay: 'yesterday', sightings: [{}, null] })!;
+    expect([p.collected, p.xp, p.streak, p.lastDay, p.sightings]).toEqual([['okapi'], 0, 0, null, []]);
+  });
+});
+
+describe('badges', () => {
+  it('starts with none and ends with every collection badge', () => {
+    expect(badges(newProgress(), animals).filter((b) => b.have >= b.need)).toEqual([]);
+    const full = badges(play(january(animals.length)), animals);
+    for (const id of ['all', 'month', 'guardian', 'all-Mammal', 'all-Fish']) expect(full.find((b) => b.id === id)).toSatisfy((b) => b.have >= b.need);
+  });
+});
+
+describe('animal content', () => {
+  it('has 50 animals with unique ids and names', () => {
+    expect(animals).toHaveLength(50);
+    expect(new Set(animals.map((a) => a.id)).size).toBe(50);
+    expect(new Set(animals.map((a) => a.name)).size).toBe(50);
+  });
+  it('has a drawing for every animal', () => expect(animals.filter((a) => !drawings[a.id])).toEqual([]));
+  it.each(animals.map((a) => [a.id, a] as const))('%s is complete', (id, a) => {
+    expect(id).toMatch(/^[a-z]+(-[a-z]+)*$/);
+    expect(a.lessons).toHaveLength(3);
+    expect(a.quiz).toHaveLength(3);
+    for (const l of a.lessons) expect(l.body.split(' ').length).toBeLessThanOrEqual(70);
+    for (const q of a.quiz) {
+      expect(new Set([q.correct, ...q.wrong]).size).toBe(4);
+      expect(q.explanation).toBeTruthy();
+    }
+    for (const s of a.sources) expect(s).toMatch(/^https:\/\//);
+  });
+  it('keeps white text readable on every card color', () => {
+    const light = (hex: string) => {
+      const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    };
+    // Text sits on the first color, so it needs 4.5 to 1. The second is behind the drawing.
+    for (const a of animals) {
+      expect(1.05 / (light(a.colors[0]) + 0.05), a.id).toBeGreaterThanOrEqual(4.5);
+      expect(1.05 / (light(a.colors[1]) + 0.05), a.id).toBeGreaterThanOrEqual(3);
+    }
+  });
+});

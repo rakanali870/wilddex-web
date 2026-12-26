@@ -1,0 +1,140 @@
+# WildDex documentation
+
+This records what was built, why each choice was made, and which tools were used. Version 1.0, December 26, 2026.
+
+## 1. How it was made
+
+Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud workspace, from your Daily Creature prototype and `SPEC.md`. It was not typed inside VS Code, but the project opens there normally. If you describe this project on a resume or application, say that it was built with AI assistance and be specific about the parts you design, check and change yourself.
+
+**Order of work**
+1. Read the prototype and the WildDex roadmap to find what already existed.
+2. Wrote the spec, then the XP, streak and checkpoint rules with tests.
+3. Looked up facts most likely to be wrong or out of date for 18 species.
+4. Wrote 43 new species and converted the original seven.
+5. Drew all 50 animals in code and reviewed them on one sheet.
+6. Built the screens, saving, offline support and icons.
+7. Played through the finished app with an automated browser and fixed what it found.
+
+## 2. How the code is organized
+
+| Place | Job |
+|---|---|
+| `src/data/species/` | The lessons and quizzes, grouped by animal type |
+| `src/data/animals.ts` | Puts all animals in play order |
+| `src/lib/progress.ts` | XP, streak, daily animal and checkpoint rules |
+| `src/lib/questions.ts` | Shuffling, checkpoint quizzes and practice |
+| `src/lib/badges.ts` | The 17 badges |
+| `src/lib/storage.ts` | Saving, loading, backup checks and repair |
+| `src/lib/store.tsx` | Shares progress with every screen and notices a new day |
+| `src/lib/router.ts` | Gives every screen an address |
+| `src/components/` | Drawings, quiz and shared pieces |
+| `src/screens/` | One file per screen |
+| `scripts/sw.template.js` | Offline support |
+
+**What happens when a lesson ends:** the Lesson screen counts right answers and calls `completeLesson` in `progress.ts`. That function returns new progress without changing the old. The store saves it, and every screen updates.
+
+## 3. Functionality decisions
+
+| Decision | Why | Trade-off |
+|---|---|---|
+| Web app, not Expo | Opens from a link, needs no store review, avoids the Expo Go version problem that broke the first try | No app store listing or push notifications |
+| One new animal per day | A small daily goal is easier to keep, and 50 animals last about seven weeks | Keen players can't rush, so Practice gives them more to do |
+| The next animal depends on your progress, not the date | Missing a day never skips an animal | Friends may be on different animals |
+| Three cards, then three questions | Reading then recalling helps memory, and it stays near three minutes | Less depth per animal |
+| Tap to reveal | Guessing first makes a fact more memorable | One extra tap |
+| Lesson finish is worth 20 XP, each right answer 10 | Finishing always counts, so a hard quiz isn't a failure | Scores are simple |
+| Streak bonus stays at 10 XP | Rewards coming back without making a lost streak feel costly | Less pressure than some apps |
+| No streak freeze or guilt messages | The app should feel good to return to | Some players may want a freeze |
+| Checkpoint every five animals, four of five to pass, unlimited tries | Brings back older facts and forgives mistakes | A player can retry until they pass |
+| Missed questions go to Practice | Spends time on what you don't know yet | Not a full spaced-repetition schedule |
+| Practice and replays give no XP | Stops people farming points, so XP means days learned | Less reward for extra effort |
+| Answers shuffle every time | You learn the answer, not its position | None |
+| Locked cards show only a shape and group | Builds curiosity | Search ignores locked animals so it can't spoil them |
+| Field log with no map or location | Gets people outside without the cost and privacy risk of maps | It isn't really Pokemon Go |
+| Sightings give a badge, not XP | The app can't verify them | Honest logging depends on the player |
+| Badges are calculated, not stored | They can never disagree with your progress | Restoring an old backup can remove one |
+| Progress is saved in the browser | Free, private and offline, with no account | Clearing the browser erases it, so there is a backup button |
+| Turning the clock back earns nothing | Prevents double rewards | A wrong clock can block a lesson until the date catches up |
+| A damaged save is set aside | A bug or bad edit doesn't destroy the only copy | Recovering it takes help |
+
+## 4. Design decisions
+
+| Decision | Why |
+|---|---|
+| Colors and fonts from your prototype | You already chose that look, so the app stays yours |
+| Drawings made in code, not photos | No licensing or credits, tiny files, sharp at any size, works offline |
+| One color per animal | Makes each card recognizable. A test checks that text on it stays readable |
+| Backdrop hints at habitat | Waves, peaks or hills give context without more text |
+| One phone-width column | Most use will be on phones, and one layout is easier to maintain |
+| Main button fixed at the bottom in lessons | Easy to reach with a thumb, and it never scrolls away |
+| No tabs during a lesson | Keeps attention on one thing |
+| Right and wrong use icons and words as well as color | Works for colorblind players |
+| Large buttons, visible focus, screen reader labels | More people can use it |
+| Follows the device's dark mode and reduced-motion settings | Respects choices people already made |
+| Conservation status on every card | Connects each animal to the real world |
+| Unchecked facts are labeled in the app | Readers deserve to know what has been verified |
+
+## 5. Technical decisions
+
+| Decision | Why |
+|---|---|
+| React with TypeScript | Widely used and good for a portfolio. TypeScript catches missing content before it runs |
+| Plain CSS in one file | Nothing extra to learn or update |
+| Small custom router and store | About 80 lines in total, so no added packages |
+| Content separate from screens | Animals can be added without touching app code |
+| Rules are plain functions | Easy to test, and reusable in a future Expo app |
+| Offline file list written by the build | New versions replace old ones automatically |
+| Relative file paths | The same build works at any address |
+
+## 6. Tools used
+
+**In the app**
+
+| Tool | Version | Job |
+|---|---|---|
+| React and React DOM | 19.3.1 | Builds the screens |
+| Bricolage Grotesque (Fontsource) | 6.0.0 | Title font |
+| Figtree (Fontsource) | 6.0.0 | Text font |
+
+**For building and testing**
+
+| Tool | Version | Job |
+|---|---|---|
+| Node.js | 22.24.0 | Runs the tools |
+| npm | 10.9.9 | Installs packages |
+| TypeScript | 7.1.2 | Checks the code |
+| Vite | 8.4.6 | Development server and build |
+| React plugin for Vite | 6.4.0 | Connects React and Vite |
+| Vitest | 5.1.2 | Runs the 71 tests |
+| Type definitions for React, React DOM and Node | 19.3.4, 19.3.0, 26.6.12 | Help TypeScript |
+
+**Used while making it, not included in the app**
+
+| Tool | Job |
+|---|---|
+| Claude (Opus 5.6) | Code, writing and drawings |
+| Web search | Checking facts for 18 species |
+| Python and Playwright with Chromium | Automated playthroughs, screenshots and icons |
+| Pillow | Combining screenshots for review |
+| Bash and zip | Running commands and packaging |
+
+**Set up for you:** GitHub Actions and GitHub Pages for publishing, and a VS Code recommendation for the Claude Code extension.
+
+**Browser features:** localStorage, Service Worker, Web App Manifest, Clipboard and SVG.
+
+## 7. What was tested
+
+- **71 automated tests:** streaks across New Year and daylight saving, double rewards, checkpoints, shuffling, practice, damaged and older saves, badges, content completeness and text contrast.
+- **Full playthrough of the built app:** 51 days in a row until all 50 animals were collected, then every card opened.
+- **Other checks:** wrong answers, failed and passed checkpoints, search, field log, backup, a bad backup file, erase and restore, offline use, dark mode, and 320 and 375 pixel screens.
+
+**Not tested:** a real iPhone or Android phone, Safari, Firefox, a screen reader, or the GitHub publishing step.
+
+## 8. Known limits
+
+- 32 of 50 species have facts written from general knowledge and not yet checked against sources.
+- The other 18 were checked using extracts shown in search results, not by reading each page in full. Only their main claims were checked.
+- Conservation statuses change. Each card links to a Red List search.
+- Drawings are stylized and not for identification.
+- Progress doesn't move between devices by itself. Use the backup.
+- Lessons are in English only.

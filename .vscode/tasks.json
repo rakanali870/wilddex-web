@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Start WildDex", "type": "npm", "script": "dev", "isBackground": true, "problemMatcher": [] },
+    { "label": "Test WildDex", "type": "npm", "script": "test", "problemMatcher": [] }
+  ]
+}
