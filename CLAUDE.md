@@ -17,17 +17,18 @@ React, TypeScript, Vite, Vitest, plain CSS, one self-hosted font. Progress is sa
 1. Stay inside SPEC.md. If something seems missing, ask; don't add it.
 2. XP, streak and checkpoint rules live only in `src/lib/progress.ts`. Screens call those functions and never repeat the math. A rule change needs a test.
 3. Never change the saved progress format without converting old saves.
-4. Never invent animal facts or sources. Open each source before adding it to `sources`. If you can't confirm a claim, remove it.
+4. Never invent animal facts or sources. See `.claude/rules/content.md`.
 5. No new package unless the feature can't reasonably be built without it. Never use `--force` or `--legacy-peer-deps`.
-6. Design for a 375 px wide phone first. Buttons are at least 44 px tall, work by keyboard, and never rely on color alone.
+6. Follow `.claude/rules/design.md` for anything on screen.
 7. Never commit keys or passwords. This app needs none.
-8. Before saying a task is done: run `npm test` and `npm run build`, then list what Rakan should check on his phone.
+8. Hooks check types after edits, and tests, types and the build before finishing. Never bypass them. When done, list what Rakan should check on his phone.
 9. Record any new design decision, and why, in `docs/DOCUMENTATION.md`.
 10. Commit after each working step with a short, clear message.
 
-## Adding an animal
-1. Add a `make({ ... })` entry to the right file in `src/data/species/`.
-2. Add a drawing with the same id to `src/components/drawings.ts`.
-3. Add the id to `order` in `src/data/animals.ts`.
-4. Update the animal count in `src/lib/progress.test.ts`.
-5. Never change or reuse an existing id. Saved collections depend on it.
+## Agents
+Agents cost extra tokens. For a small change, work directly. For an approved build step that touches several files:
+1. `architect-designer` writes the spec. Bring its questions to Rakan before building.
+2. `builder` implements it.
+3. `reviewer` checks it. Send confirmed defects to `builder`, for two rounds at most, then report what is left.
+
+Run them one at a time. If agents ever need to edit at the same time, give each its own worktree. The main session commits, and Rakan approves each step.

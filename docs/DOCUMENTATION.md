@@ -160,4 +160,5 @@ Decided December 26, 2026. The first mission is built. Saving, the path and chec
 | Lessons are idea cards: one idea each, main point first, swiped one at a time and listed on the animal's page | Easy to scan without dropping any information. `src/lib/ideas.ts` builds them from the existing lessons, and a test checks no words are lost | Three longer cards |
 | A field guide look: serif titles, flat buttons, muted plates, calmer wording | The first look read as a children's game, and the app is for all ages | Bold rounded titles, raised buttons, bright cards |
 | Titles use fonts already on the device | Suits the field guide look and downloads nothing. They vary slightly between phones | Bricolage Grotesque, now removed |
+| Three Claude Code agents (plan, build, review) run one at a time, with checks that block finishing while tests fail | Catches mistakes without the much higher token cost of agent teams. Setup is in `.claude/` | |
 | Mission days are stored apart from `lastDay` | `lastDay` also locks the daily animal, so sharing it would let a mission use up that day's animal | |
