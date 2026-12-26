@@ -3,7 +3,7 @@
 ## Build order for missions
 Each step ends with tests, a build, a commit and a list of things to check on a phone. Stop for approval after each one.
 
-- [ ] 0. Safety: Git, updated docs, four bug fixes
+- [x] 0. Safety: Git, updated docs, four bug fixes. The winter look was added too
 - [ ] 1. One full mission: photo, checked sources, find step and question
 - [ ] 2. Saved progress for missions, with a test that old saves still load
 - [ ] 3. Path: Unit 1 with five missions, then Unit 2

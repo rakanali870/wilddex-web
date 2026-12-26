@@ -26,6 +26,7 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 | `src/lib/badges.ts` | The 17 badges |
 | `src/lib/storage.ts` | Saving, loading, backup checks and repair |
 | `src/lib/store.tsx` | Shares progress with every screen and notices a new day |
+| `src/lib/season.ts`, `src/seasons.css` | Pick the season and its colors and decoration |
 | `src/lib/router.ts` | Gives every screen an address |
 | `src/components/` | Drawings, quiz and shared pieces |
 | `src/screens/` | One file per screen |
@@ -152,4 +153,7 @@ Decided December 26, 2026. Missions themselves are not built yet.
 | "Didn't see it" can still finish a mission | Wildlife doesn't appear on demand, so honesty must not cost progress | |
 | Missions give no XP | The app can't verify a sighting, and points would reward tapping | |
 | The save stays at version 1 and gains new fields with defaults | An older copy of the app would treat version 2 as damaged and start fresh | |
+| The look follows the season on the device's date, winter first | Matches what is outside, and each season can be added alone in `src/seasons.css` | One look all year |
+| Seasons change on the first of the month, Northern Hemisphere | Simple, and right for the Mid-Atlantic region | |
+| Snow falls once when the app opens, then stops | Constant motion distracts from reading and uses battery. It is off with reduced motion | |
 | Mission days are stored apart from `lastDay` | `lastDay` also locks the daily animal, so sharing it would let a mission use up that day's animal | |

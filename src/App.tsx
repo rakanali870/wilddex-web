@@ -1,6 +1,9 @@
+import { useLayoutEffect } from 'react';
+import { SeasonScene } from './components/SeasonScene';
 import { Icon } from './components/ui';
 import { liveStreak } from './lib/progress';
 import { go, useRoute, type Screen } from './lib/router';
+import { seasonOf, showSeason } from './lib/season';
 import { StoreProvider, useStore } from './lib/store';
 import { Challenge } from './screens/Challenge';
 import { AnimalPage, Collection } from './screens/Collection';
@@ -18,8 +21,11 @@ function Shell() {
   const { progress, today, saved } = useStore();
   const focused = screen === 'lesson' || screen === 'checkpoint' || screen === 'practice'; // no tabs while learning
   const streak = liveStreak(progress, today);
+  const season = seasonOf(today);
+  useLayoutEffect(() => showSeason(season), [season]); // before the first paint, so colors don't flash
   return (
     <div className={`app ${focused ? 'focused' : ''}`}>
+      <SeasonScene season={season} quiet={focused} />
       {!focused && (
         <header>
           <button className="brand" onClick={() => go('today')}>Wild<span>Dex</span></button>
