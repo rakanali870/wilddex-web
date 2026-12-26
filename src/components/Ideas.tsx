@@ -1,8 +1,11 @@
-import { useRef, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Idea } from '../lib/ideas';
 
 export function IdeaCard({ idea, place }: { idea: Idea; place?: string }) {
   const [open, setOpen] = useState(false);
+  const answer = useRef<HTMLDivElement>(null);
+  // The button disappears when pressed, so move focus to the answer it revealed.
+  useEffect(() => { if (open) answer.current?.focus({ preventScroll: true }); }, [open]);
   return (
     <article className="idea">
       <p className="kicker between"><span>{idea.label}</span>{place && <span>{place}</span>}</p>
@@ -11,7 +14,7 @@ export function IdeaCard({ idea, place }: { idea: Idea; place?: string }) {
       {idea.body && <p>{idea.body}</p>}
       {idea.facts && <dl className="facts">{idea.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
       {idea.answer && (open
-        ? <div role="status">{idea.answer.big && <b className="big">{idea.answer.big}</b>}<p className="lead">{idea.answer.text}</p></div>
+        ? <div ref={answer} tabIndex={-1} className="answer">{idea.answer.big && <b className="big">{idea.answer.big}</b>}<p className="lead">{idea.answer.text}</p></div>
         : <button className="button ghost" onClick={() => setOpen(true)}>Show answer</button>)}
     </article>
   );
@@ -32,10 +35,11 @@ export function IdeaDeck({ ideas, end, onEnd, children }: { ideas: Idea[]; end: 
   function scrolled() {
     const el = row.current!;
     const first = el.children[0] as HTMLElement;
-    const step = (el.children[1] as HTMLElement | undefined)?.offsetLeft ?? 0;
+    const second = el.children[1] as HTMLElement | undefined;
+    const step = second ? second.offsetLeft - first.offsetLeft : 1; // distance from one card to the next
     // The last card can't scroll all the way to the left edge, so check for the end first.
     const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4;
-    setAt(atEnd ? ideas.length - 1 : Math.round(el.scrollLeft / Math.max(1, step - first.offsetLeft)));
+    setAt(atEnd ? ideas.length - 1 : Math.round(el.scrollLeft / Math.max(1, step)));
   }
   return (
     <>

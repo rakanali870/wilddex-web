@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 import { dayKey, type Progress } from './progress';
-import { loadProgress, saveProgress } from './storage';
+import { KEY, loadProgress, saveProgress } from './storage';
 
 /** The test tools can jump ahead in time. On in development, or by adding ?dev=1 to the address. */
 export const devTools = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1' || new URLSearchParams(location.search).has('dev');
@@ -35,7 +35,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   // Keep two open tabs in step.
   useEffect(() => {
-    const sync = (e: StorageEvent) => { if (e.key === 'wilddex.progress') setProgress(loadProgress()); };
+    const sync = (e: StorageEvent) => { if (e.key === KEY) setProgress(loadProgress()); };
     addEventListener('storage', sync);
     return () => removeEventListener('storage', sync);
   }, []);

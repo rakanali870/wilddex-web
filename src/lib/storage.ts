@@ -1,6 +1,6 @@
 import { newProgress, type Progress, type Sighting } from './progress';
 
-const KEY = 'wilddex.progress';
+export const KEY = 'wilddex.progress';
 
 const isDay = (v: unknown): v is string => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v));
 const count = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) && v >= 0 ? Math.floor(v) : 0);
