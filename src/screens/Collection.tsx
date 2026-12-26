@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { AnimalArt } from '../components/AnimalArt';
-import { Bar, BigCard, Icon, niceDay, number, statusName, Title } from '../components/ui';
+import { Bar, BigCard, Icon, niceDay, number, plate, statusName, Title } from '../components/ui';
 import { animalById, animals } from '../data/animals';
 import { go } from '../lib/router';
 import { useStore } from '../lib/store';
@@ -31,10 +31,10 @@ export function Collection() {
       {shown.length === 0 && <p>No collected animals match. Try another word or group.</p>}
       <ul className="grid">
         {shown.map((a) => p.collected.includes(a.id) ? (
-          <li key={a.id}><button className="mini" style={{ background: a.colors[0] }} onClick={() => go('animal', a.id)}>
-            <AnimalArt animal={a} /><span className="small">No. {number(a)}</span><strong>{a.name}</strong></button></li>
+          <li key={a.id}><button className="mini plate" style={plate(a)} onClick={() => go('animal', a.id)}>
+            <AnimalArt animal={a} /><span className="small">Plate {number(a)}</span><strong>{a.name}</strong></button></li>
         ) : (
-          <li key={a.id} className="mini locked"><AnimalArt animal={a} hidden /><span className="small"><Icon name="lock" size={14} /> No. {number(a)}</span><strong>{a.group}</strong></li>
+          <li key={a.id} className="mini locked"><AnimalArt animal={a} hidden /><span className="small"><Icon name="lock" size={14} /> Plate {number(a)}</span><strong>{a.group}</strong></li>
         ))}
       </ul>
     </div>

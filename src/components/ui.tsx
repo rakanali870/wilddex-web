@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
 import type { Animal, Iucn } from '../lib/types';
 import { animals } from '../data/animals';
 import { AnimalArt } from './AnimalArt';
@@ -7,6 +7,8 @@ export const statusName: Record<Iucn, string> = {
   LC: 'Least Concern', NT: 'Near Threatened', VU: 'Vulnerable', EN: 'Endangered', CR: 'Critically Endangered', NE: 'Not Evaluated',
 };
 export const number = (a: Animal) => String(animals.indexOf(a) + 1).padStart(3, '0');
+/** The animal's own color, toned down by .plate in styles.css. */
+export const plate = (a: Animal) => ({ '--plate': a.colors[0] }) as CSSProperties;
 export const niceDay = (day: string) =>
   new Date(`${day}T12:00:00`).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
 
@@ -22,12 +24,12 @@ const paths = {
 export function Icon({ name, solid = false, size = 22 }: { name: keyof typeof paths; solid?: boolean; size?: number }) {
   return (
     <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden="true" fill={solid ? 'currentColor' : 'none'}
-      stroke={solid ? 'none' : 'currentColor'} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d={paths[name]} /></svg>
+      stroke={solid ? 'none' : 'currentColor'} strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d={paths[name]} /></svg>
   );
 }
 
-export const Bar = ({ value, max, label, tone = '' }: { value: number; max: number; label: string; tone?: string }) => (
-  <div className={`bar ${tone}`} role="progressbar" aria-label={label} aria-valuenow={value} aria-valuemin={0} aria-valuemax={max}>
+export const Bar = ({ value, max, label }: { value: number; max: number; label: string }) => (
+  <div className="bar" role="progressbar" aria-label={label} aria-valuenow={value} aria-valuemin={0} aria-valuemax={max}>
     <i style={{ width: `${max ? Math.min(100, (value / max) * 100) : 0}%` }} />
   </div>
 );
@@ -36,10 +38,10 @@ export const Status = ({ code }: { code: Iucn }) => <span className={`status ${c
 
 /** The full-size animal card. */
 export const BigCard = ({ animal }: { animal: Animal }) => (
-  <article className="card" style={{ background: `linear-gradient(160deg, ${animal.colors[1]}, ${animal.colors[0]})` }}>
+  <article className="card plate" style={plate(animal)}>
     <AnimalArt animal={animal} />
     <div className="card-text">
-      <span className="small">No. {number(animal)}, {animal.group}</span>
+      <span className="small">Plate {number(animal)}, {animal.group}</span>
       <h2>{animal.name}</h2>
       <em>{animal.latin}</em>
       <Status code={animal.iucn} />

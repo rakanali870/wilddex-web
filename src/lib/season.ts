@@ -7,13 +7,16 @@ export function seasonOf(day: string): Season {
   return month <= 5 ? 'spring' : month <= 8 ? 'summer' : 'fall';
 }
 
-// The phone's status bar color. It matches --bg in styles.css and seasons.css.
-const standardBar = { light: '#edf2ee', dark: '#0d1814' };
-const bars: Partial<Record<Season, typeof standardBar>> = { winter: { light: '#e3ecf5', dark: '#0b1522' } };
+export const seasons: Season[] = ['winter', 'spring', 'summer', 'fall'];
+
+// The phone's status bar color. It matches --bg in seasons.css.
+const bars: Record<Season, { light: string; dark: string }> = {
+  winter: { light: '#dfe8f0', dark: '#0e1620' }, spring: { light: '#eef2e8', dark: '#111711' },
+  summer: { light: '#f5f1e1', dark: '#0f1819' }, fall: { light: '#f1e8df', dark: '#18120e' },
+};
 
 /** Labels the page with the season. seasons.css does the rest. */
 export function showSeason(season: Season) {
   document.documentElement.dataset.season = season;
-  const bar = bars[season] ?? standardBar;
-  document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]').forEach((m) => { m.content = m.media.includes('dark') ? bar.dark : bar.light; });
+  document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]').forEach((m) => { m.content = bars[season][m.media.includes('dark') ? 'dark' : 'light']; });
 }

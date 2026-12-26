@@ -3,8 +3,8 @@ import { SeasonScene } from './components/SeasonScene';
 import { Icon } from './components/ui';
 import { liveStreak } from './lib/progress';
 import { go, useRoute, type Screen } from './lib/router';
-import { seasonOf, showSeason } from './lib/season';
-import { StoreProvider, useStore } from './lib/store';
+import { seasonOf, seasons, showSeason } from './lib/season';
+import { devTools, StoreProvider, useStore } from './lib/store';
 import { Challenge } from './screens/Challenge';
 import { AnimalPage, Collection } from './screens/Collection';
 import { FieldLog } from './screens/FieldLog';
@@ -16,16 +16,20 @@ const tabs: { screen: Screen; name: string }[] = [
   { screen: 'today', name: 'Today' }, { screen: 'collection', name: 'Collection' }, { screen: 'log', name: 'Field log' }, { screen: 'progress', name: 'Progress' },
 ];
 
+// For testing: add ?season=fall to the address to preview a season.
+const asked = devTools ? new URLSearchParams(location.search).get('season') : null;
+const preview = seasons.find((s) => s === asked);
+
 function Shell() {
   const { screen, id } = useRoute();
   const { progress, today, saved } = useStore();
   const focused = screen === 'lesson' || screen === 'checkpoint' || screen === 'practice'; // no tabs while learning
   const streak = liveStreak(progress, today);
-  const season = seasonOf(today);
+  const season = preview ?? seasonOf(today);
   useLayoutEffect(() => showSeason(season), [season]); // before the first paint, so colors don't flash
   return (
     <div className={`app ${focused ? 'focused' : ''}`}>
-      <SeasonScene season={season} quiet={focused} />
+      <SeasonScene season={season} />
       {!focused && (
         <header>
           <button className="brand" onClick={() => go('today')}>Wild<span>Dex</span></button>

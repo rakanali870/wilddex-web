@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AnimalArt } from '../components/AnimalArt';
 import { Quiz, type Result } from '../components/Quiz';
-import { Bar, BigCard, Icon, Title } from '../components/ui';
+import { Bar, BigCard, Icon, plate, Title } from '../components/ui';
 import { animalById, animals } from '../data/animals';
 import { completeLesson, isDoneToday, liveStreak, todaysAnimal } from '../lib/progress';
 import { lessonQuiz, noteAnswers } from '../lib/questions';
@@ -58,7 +58,7 @@ export function Lesson({ id }: { id: string }) {
       </div>
       {card ? (
         <>
-          <div className="strip" style={{ background: animal.colors[0] }}><AnimalArt animal={animal} /></div>
+          <div className="strip plate" style={plate(animal)}><AnimalArt animal={animal} /></div>
           <p className="kicker">{kickers[step]}: {animal.name}</p>
           <Title key={step}>{card.title}</Title>
           <p className="read">{card.body}</p>

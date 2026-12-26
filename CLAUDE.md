@@ -6,7 +6,7 @@ The daily animals are built. Outdoor missions are being added in small steps, ea
 Rakan is an electrical engineering student with introductory programming and limited Git experience. He wants to understand this project, so explain what you did and why in plain language. Give literal commands he can paste, never placeholders. Point out common mistakes before he hits them.
 
 ## Stack
-React, TypeScript, Vite, Vitest, plain CSS, two self-hosted fonts. Progress is saved in localStorage. Hosted on GitHub Pages.
+React, TypeScript, Vite, Vitest, plain CSS, one self-hosted font. Progress is saved in localStorage. Hosted on GitHub Pages.
 
 ## Commands
 - `npm run dev` starts the app

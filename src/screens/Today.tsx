@@ -1,5 +1,5 @@
 import { AnimalArt } from '../components/AnimalArt';
-import { Bar, BigCard, Icon, niceDay, Title } from '../components/ui';
+import { Bar, BigCard, Icon, niceDay, plate, Title } from '../components/ui';
 import { animalById, animals } from '../data/animals';
 import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isClockBehind, isDoneToday, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
 import { go } from '../lib/router';
@@ -45,7 +45,7 @@ export function Today() {
         <section className="panel due">
           <h2>Checkpoint ready</h2>
           <p>Five questions on your last five animals. Get four right to earn 50 XP.</p>
-          <div className="minis">{due.map((id) => { const a = animalById(id); return a && <span key={id} style={{ background: a.colors[0] }}><AnimalArt animal={a} /></span>; })}</div>
+          <div className="minis">{due.map((id) => { const a = animalById(id); return a && <span key={id} className="plate" style={plate(a)}><AnimalArt animal={a} /></span>; })}</div>
           <button className="button" onClick={() => go('checkpoint')}>Start checkpoint</button>
         </section>
       )}
@@ -63,7 +63,7 @@ export function Today() {
 
       <section className="panel">
         <div className="between"><h2>Level {level(p)}</h2><span className="muted">{XP_PER_LEVEL - into} XP to go</span></div>
-        <Bar value={into} max={XP_PER_LEVEL} label="Progress to next level" tone="xp" />
+        <Bar value={into} max={XP_PER_LEVEL} label="Progress to next level" />
         {!due && p.collected.length < animals.length && <p className="muted">Next checkpoint in {toCheckpoint} {toCheckpoint === 1 ? 'animal' : 'animals'}.</p>}
       </section>
 

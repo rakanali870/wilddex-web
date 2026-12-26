@@ -94,7 +94,6 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 | Tool | Version | Job |
 |---|---|---|
 | React and React DOM | 19.3.1 | Builds the screens |
-| Bricolage Grotesque (Fontsource) | 6.0.0 | Title font |
 | Figtree (Fontsource) | 6.0.0 | Text font |
 
 **For building and testing**
@@ -153,7 +152,9 @@ Decided December 26, 2026. Missions themselves are not built yet.
 | "Didn't see it" can still finish a mission | Wildlife doesn't appear on demand, so honesty must not cost progress | |
 | Missions give no XP | The app can't verify a sighting, and points would reward tapping | |
 | The save stays at version 1 and gains new fields with defaults | An older copy of the app would treat version 2 as damaged and start fresh | |
-| The look follows the season on the device's date, winter first | Matches what is outside, and each season can be added alone in `src/seasons.css` | One look all year |
+| The look follows the season on the device's date | Matches what is outside. Each season can be changed alone in `src/seasons.css` | One look all year |
 | Seasons change on the first of the month, Northern Hemisphere | Simple, and right for the Mid-Atlantic region | |
-| Snow falls once when the app opens, then stops | Constant motion distracts from reading and uses battery. It is off with reduced motion | |
+| Snow, petals, seeds and leaves drift continuously | Rakan's choice. Only position is animated, to go easy on the battery, and reduced motion turns it off | |
+| A field guide look: serif titles, flat buttons, muted plates, calmer wording | The first look read as a children's game, and the app is for all ages | Bold rounded titles, raised buttons, bright cards |
+| Titles use fonts already on the device | Suits the field guide look and downloads nothing. They vary slightly between phones | Bricolage Grotesque, now removed |
 | Mission days are stored apart from `lastDay` | `lastDay` also locks the daily animal, so sharing it would let a mission use up that day's animal | |

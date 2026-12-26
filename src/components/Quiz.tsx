@@ -48,7 +48,7 @@ export function Quiz({ questions, onStep, onDone, showAnimal = false }: {
         })}
       </div>
       <div aria-live="polite">
-        {checked && <div className={`feedback ${right ? 'good' : 'bad'}`}><strong>{right ? 'Correct!' : 'Not quite'}</strong><p>{question.explanation}</p></div>}
+        {checked && <div className={`feedback ${right ? 'good' : 'bad'}`}><strong>{right ? 'Correct' : 'Not quite'}</strong><p>{question.explanation}</p></div>}
       </div>
       <div className="dock"><button className="button" disabled={!picked} onClick={next}>{!checked ? 'Check' : index + 1 < questions.length ? 'Next question' : 'See results'}</button></div>
     </div>

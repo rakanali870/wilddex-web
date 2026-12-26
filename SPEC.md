@@ -9,7 +9,9 @@ Teach curious beginners one animal behavior at a time, then send them outside to
 
 **Loop:** Learn, Find, Answer, Unlock.
 
-**Audience:** general, family-friendly. Not marketed to children under 13.
+**Audience:** teens and adults as much as families. Family-friendly, but not marketed to children under 13.
+
+**Tone:** a modern field guide, not a children's game. Plain wording, quiet controls and accurate pictures.
 
 **Region:** Northern Virginia and the Mid-Atlantic. Start with common animals that are active in winter.
 
@@ -52,8 +54,9 @@ The next mission comes first, then streak and progress. New users get a short in
 
 ### 8. Seasonal look
 - The app's colors and decoration follow the season on the device's date: winter is December to February, spring March to May, summer June to August, fall September to November.
-- Winter is designed first. Other seasons use the standard look until they are designed.
-- Decoration never makes text harder to read, never blocks taps, and respects reduced motion and dark mode.
+- Each season has its own palette and scenery: pines and snow, cherry trees and petals, meadow and seeds, Blue Ridge ridgelines and leaves.
+- The drifting is continuous, behind all content.
+- Decoration stays close to the background color, never blocks taps, follows dark mode, and stops moving when the device asks for reduced motion.
 
 ## Already built: keep working
 These came from the first version. Fix bugs in them, but don't extend them during V1.

@@ -44,7 +44,7 @@ export function ProgressScreen() {
   const size = (x: Progress) => `${x.collected.length} ${x.collected.length === 1 ? 'animal' : 'animals'}, ${x.xp} XP`;
   return (
     <div className="stack">
-      <div><Title>Progress</Title><p className="muted">Level {level(p)} explorer</p></div>
+      <div><Title>Progress</Title><p className="muted">Level {level(p)}</p></div>
       <dl className="tiles">
         <div><dd>{liveStreak(p, today)}</dd><dt>Day streak</dt></div>
         <div><dd>{p.xp}</dd><dt>Total XP</dt></div>

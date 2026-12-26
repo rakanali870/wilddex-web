@@ -1,31 +1,43 @@
-/* Seasonal looks. Each season only changes colors and decoration, never layout.
-   season.ts sets data-season on the page. Seasons without rules here use styles.css as is. */
+/* Seasonal looks. Each season only changes colors and scenery, never layout.
+   season.ts sets data-season on the page.
+   --scene is the scenery behind the page. --bit is what drifts: snow, petals, seeds or leaves.
+   Both stay close to the background so they never compete with text. */
 
-/* Winter */
 :root[data-season='winter'] {
-  --bg: #e3ecf5; --surface: #fff; --sunk: #d0deeb; --ink: #10233a; --muted: #465a70; --line: #b9cbdc;
-  --accent: #1b5a92; --accent-ink: #fff; --accent-deep: #113d66; --pines: #cddcea; --snow: #fff;
+  --bg: #dfe8f0; --surface: #fbfcfe; --sunk: #cedae6; --ink: #14232f; --muted: #42566a; --line: #b7c7d6;
+  --accent: #1f547f; --accent-ink: #fff; --scene: #cbd9e6; --bit: #fff;
+}
+:root[data-season='spring'] {
+  --bg: #eef2e8; --surface: #fcfdf9; --sunk: #dde5d2; --ink: #1c281b; --muted: #4c5c48; --line: #c6d1ba;
+  --accent: #3b6330; --accent-ink: #fff; --scene: #dde6d1; --bit: #efc3cf;
+}
+:root[data-season='summer'] {
+  --bg: #f5f1e1; --surface: #fffdf6; --sunk: #e7dfc4; --ink: #1d2625; --muted: #55594a; --line: #d3cba9;
+  --accent: #0d625f; --accent-ink: #fff; --scene: #e7dfbf; --bit: #f0d483;
+}
+:root[data-season='fall'] {
+  --bg: #f1e8df; --surface: #fdf9f5; --sunk: #e3d3c4; --ink: #2b1e17; --muted: #644e41; --line: #d2bfae;
+  --accent: #8a3d17; --accent-ink: #fff; --scene: #e5d4c3; --bit: #e9c4a4;
 }
 @media (prefers-color-scheme: dark) {
-  :root[data-season='winter']:not([data-theme='light']) {
-    --bg: #0b1522; --surface: #142233; --sunk: #223549; --ink: #e6eff8; --muted: #a3b6ca; --line: #2e4459;
-    --accent: #7cc0ee; --accent-ink: #06192a; --accent-deep: #3f86b8; --pines: #14263a; --snow: #dbe7f3;
-  }
+  :root[data-season='winter'] { --bg: #0e1620; --surface: #17222e; --sunk: #243343; --ink: #e4ebf2; --muted: #a3b3c3; --line: #304153; --accent: #8abfe6; --accent-ink: #071a29; --scene: #172533; --bit: #4b5d71; }
+  :root[data-season='spring'] { --bg: #111711; --surface: #1a221a; --sunk: #29352a; --ink: #e7ede3; --muted: #a8b5a3; --line: #364537; --accent: #a3c98f; --accent-ink: #10200a; --scene: #1b271b; --bit: #74525d; }
+  :root[data-season='summer'] { --bg: #0f1819; --surface: #182425; --sunk: #263738; --ink: #e8ece4; --muted: #a9b6b0; --line: #334748; --accent: #74c5ba; --accent-ink: #06201d; --scene: #18292a; --bit: #6a5e2e; }
+  :root[data-season='fall'] { --bg: #18120e; --surface: #241b15; --sunk: #372a21; --ink: #efe6de; --muted: #bca898; --line: #48382d; --accent: #e59d6c; --accent-ink: #2a1206; --scene: #291d15; --bit: #7d4f30; }
 }
-:root[data-season='winter'][data-theme='dark'] {
-  --bg: #0b1522; --surface: #142233; --sunk: #223549; --ink: #e6eff8; --muted: #a3b6ca; --line: #2e4459;
-  --accent: #7cc0ee; --accent-ink: #06192a; --accent-deep: #3f86b8; --pines: #14263a; --snow: #dbe7f3;
-}
-.scene { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; } .scene.quiet { visibility: hidden; }
-.treeline { position: absolute; inset: auto 0 0; width: 100%; height: calc(190px + env(safe-area-inset-bottom)); }
-.pines, .drift { fill: var(--pines); }
-.flake { position: absolute; top: 0; border-radius: 50%; background: var(--snow); animation: fall linear both; }
-@keyframes fall { from { transform: translate(0, -5vh); } 50% { transform: translate(12px, 50vh); } to { transform: translate(-6px, 105vh); } }
-@media (prefers-reduced-motion: reduce) { .flake { display: none; } }
 
-/* Snow resting on the big animal card, above its text */
-[data-season='winter'] .card { position: relative; }
-[data-season='winter'] .card::before {
-  content: ''; position: absolute; inset: 0 0 auto; height: 26px; background: var(--snow); pointer-events: none;
-  clip-path: path('M0 0H480V11C462 11 456 20 436 20S410 12 392 12 366 23 340 23 312 13 292 13 270 18 252 18 232 11 214 11 188 22 162 22 134 12 114 12 94 19 74 19 52 12 36 12 16 17 0 17Z');
-}
+.scene { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.scene svg { position: absolute; inset: auto 0 0; width: 100%; height: calc(260px + env(safe-area-inset-bottom)); fill: var(--scene); stroke: var(--scene); stroke-width: 0; }
+.scene .bloom { fill: var(--bit); opacity: .55; }
+.scene .far { opacity: .5; }
+
+/* Drifting bits. Only transform is animated, which is light on the battery. They sit behind all content. */
+.bit { position: absolute; top: 0; background: var(--bit); animation: fall linear infinite; }
+.winter .bit { border-radius: 50%; }
+.spring .bit { border-radius: 80% 10% 80% 30%; animation-name: tumble; }
+.fall .bit { border-radius: 90% 8%; animation-name: tumble; }
+.summer .bit { border-radius: 50%; animation-name: rise; }
+@keyframes fall { from { transform: translate(0, -5vh); } 25% { transform: translate(9px, 22vh); } 50% { transform: translate(0, 50vh); } 75% { transform: translate(-9px, 78vh); } to { transform: translate(0, 105vh); } }
+@keyframes tumble { from { transform: translate(0, -5vh) rotate(0); } 50% { transform: translate(34px, 50vh) rotate(210deg); } to { transform: translate(-12px, 105vh) rotate(400deg); } }
+@keyframes rise { from { transform: translate(0, 105vh); } 50% { transform: translate(26px, 50vh); } to { transform: translate(-10px, -5vh); } }
+@media (prefers-reduced-motion: reduce) { .bit { display: none; } }
