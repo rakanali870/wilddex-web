@@ -2,7 +2,7 @@
 
 Updated December 26, 2026. This replaces the "one animal a day" spec, which is kept in the first Git commit.
 
-**Status:** the daily animals are built. Outdoor missions are approved but not built yet. The build order is in `docs/NEXT_STEPS.md`.
+**Status:** the daily animals are built. The first outdoor mission is built but not saved yet. The build order is in `docs/NEXT_STEPS.md`.
 
 ## Goal
 Teach curious beginners one animal behavior at a time, then send them outside to spot it.

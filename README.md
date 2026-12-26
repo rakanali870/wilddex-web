@@ -27,7 +27,7 @@ To open the project in VS Code, run `code .` in the same folder. If that isn't r
 | Command | What it does |
 |---|---|
 | `npm run dev` | Starts the app and updates it as you edit |
-| `npm test` | Runs 83 checks on the rules and content |
+| `npm test` | Runs 137 checks on the rules and content |
 | `npm run build` | Makes the finished site in `dist` |
 | `npm run preview` | Opens the finished site, including offline support |
 

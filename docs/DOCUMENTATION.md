@@ -20,6 +20,7 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 | Place | Job |
 |---|---|
 | `src/data/species/` | The lessons and quizzes, grouped by animal type |
+| `src/data/missions/` | Mission content and photos, one file per unit |
 | `src/data/animals.ts` | Puts all animals in play order |
 | `src/lib/progress.ts` | XP, streak, daily animal and checkpoint rules |
 | `src/lib/ideas.ts`, `src/components/Ideas.tsx` | Turn lessons into idea cards and show them |
@@ -142,7 +143,7 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 
 ## 9. Missions update
 
-Decided December 26, 2026. Missions themselves are not built yet.
+Decided December 26, 2026. The first mission is built. Saving, the path and checkpoints come next.
 
 | Decision | Why | Replaces |
 |---|---|---|

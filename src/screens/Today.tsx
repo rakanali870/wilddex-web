@@ -1,5 +1,6 @@
 import { AnimalArt } from '../components/AnimalArt';
 import { Bar, BigCard, Icon, niceDay, plate, Title } from '../components/ui';
+import { missions } from '../data/missions';
 import { animalById, animals } from '../data/animals';
 import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isClockBehind, isDoneToday, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
 import { go } from '../lib/router';
@@ -9,6 +10,7 @@ export function Today() {
   const { progress: p, today, skipDay } = useStore();
   const animal = todaysAnimal(p, animals, today);
   const done = isDoneToday(p, today);
+  const mission = missions[0];
   const behind = isClockBehind(p, today);
   const due = checkpointDue(p);
   const streak = liveStreak(p, today);
@@ -24,7 +26,17 @@ export function Today() {
 
   return (
     <div className="stack">
-      <Title quiet>{behind ? 'Your latest animal' : done ? 'Collected today' : p.collected.length ? 'Today’s animal' : 'Meet your first animal'}</Title>
+      <Title quiet>Today</Title>
+      <section className="panel teaser">
+        <img src={mission.photo.src} alt={mission.photo.alt} />
+        <div>
+          <p className="kicker">Outdoor mission: {mission.animal}</p>
+          <h2>{mission.behavior}</h2>
+          <p>A two-minute lesson, then go outside and look for it.</p>
+          <button className="button" onClick={() => go('mission', mission.id)}>Start mission</button>
+        </div>
+      </section>
+      <h2>{behind ? 'Your latest animal' : done ? 'Collected today' : p.collected.length ? 'Today’s animal' : 'Meet your first animal'}</h2>
       <BigCard animal={animal} />
       {done ? (
         <>

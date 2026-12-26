@@ -32,12 +32,16 @@
 .scene .far { opacity: .5; }
 
 /* Drifting bits. Only transform is animated, which is light on the battery. They sit behind all content. */
-.bit { position: absolute; top: 0; background: var(--bit); animation: fall linear infinite; }
-.winter .bit { border-radius: 50%; }
-.spring .bit { border-radius: 80% 10% 80% 30%; animation-name: tumble; }
-.fall .bit { border-radius: 90% 8%; animation-name: tumble; }
+.bit { position: absolute; top: 0; background: var(--bit); animation: tumble linear infinite; }
+.spring .bit { border-radius: 80% 10% 80% 30%; }
+.fall .bit { border-radius: 90% 8%; }
 .summer .bit { border-radius: 50%; animation-name: rise; }
-@keyframes fall { from { transform: translate(0, -5vh); } 25% { transform: translate(9px, 22vh); } 50% { transform: translate(0, 50vh); } 75% { transform: translate(-9px, 78vh); } to { transform: translate(0, 105vh); } }
+/* Each sheet repeats every 480px and slides down exactly 480px, so the loop has no visible seam. */
+.snow { --f: var(--bit); position: absolute; inset: -480px 0 0; background-size: 390px 480px; animation: snow 26s linear infinite; }
+.snow.near { animation-duration: 17s; background-image: radial-gradient(circle at 12% 9%, var(--f) 3px, transparent 3.6px), radial-gradient(circle at 71% 31%, var(--f) 3.4px, transparent 4px), radial-gradient(circle at 38% 58%, var(--f) 2.8px, transparent 3.4px), radial-gradient(circle at 90% 82%, var(--f) 3.2px, transparent 3.8px); }
+.snow.mid { background-image: radial-gradient(circle at 27% 14%, var(--f) 2px, transparent 2.6px), radial-gradient(circle at 56% 6%, var(--f) 2.3px, transparent 2.9px), radial-gradient(circle at 83% 47%, var(--f) 2px, transparent 2.6px), radial-gradient(circle at 8% 66%, var(--f) 2.3px, transparent 2.9px), radial-gradient(circle at 49% 87%, var(--f) 2px, transparent 2.6px); }
+.snow.back { animation-duration: 38s; background-image: radial-gradient(circle at 19% 37%, var(--f) 1.3px, transparent 1.9px), radial-gradient(circle at 44% 24%, var(--f) 1.5px, transparent 2.1px), radial-gradient(circle at 63% 71%, var(--f) 1.3px, transparent 1.9px), radial-gradient(circle at 96% 12%, var(--f) 1.5px, transparent 2.1px), radial-gradient(circle at 78% 93%, var(--f) 1.3px, transparent 1.9px), radial-gradient(circle at 4% 91%, var(--f) 1.5px, transparent 2.1px); }
+@keyframes snow { to { transform: translateY(480px); } }
 @keyframes tumble { from { transform: translate(0, -5vh) rotate(0); } 50% { transform: translate(34px, 50vh) rotate(210deg); } to { transform: translate(-12px, 105vh) rotate(400deg); } }
 @keyframes rise { from { transform: translate(0, 105vh); } 50% { transform: translate(26px, 50vh); } to { transform: translate(-10px, -5vh); } }
 @media (prefers-reduced-motion: reduce) { .bit { display: none; } }

@@ -3,10 +3,9 @@ import type { ReactNode } from 'react';
 import type { Season } from '../lib/season';
 
 /** Repeats the same list on every load: left (%), size (0 to 1), seconds to cross the screen, head start. */
-const bits = Array.from({ length: 28 }, (_, i) => ({ left: (i * 37 + 5) % 100, size: ((i * 13) % 10) / 10, time: 13 + ((i * 7) % 11), start: (i * 5.3) % 24 }));
-const looks: Record<Season, { count: number; min: number; max: number; slow: number }> = {
-  winter: { count: 28, min: 3, max: 7, slow: 1 }, spring: { count: 12, min: 7, max: 11, slow: 1.3 },
-  summer: { count: 12, min: 3, max: 5, slow: 2 }, fall: { count: 12, min: 9, max: 14, slow: 1.2 },
+const bits = Array.from({ length: 10 }, (_, i) => ({ left: (i * 37 + 5) % 100, size: ((i * 13) % 10) / 10, time: 13 + ((i * 7) % 11), start: (i * 5.3) % 24 }));
+const looks: Record<Exclude<Season, 'winter'>, { min: number; max: number; slow: number }> = {
+  spring: { min: 7, max: 11, slow: 1.3 }, summer: { min: 3, max: 5, slow: 2 }, fall: { min: 9, max: 14, slow: 1.2 },
 };
 
 const pine = (x: number, h: number) => {
@@ -33,11 +32,12 @@ const scenery: Record<Season, ReactNode> = {
 
 /** Decoration behind every screen. It never takes taps, and screen readers skip it. */
 export const SeasonScene = memo(function SeasonScene({ season }: { season: Season }) {
-  const { count, min, max, slow } = looks[season];
   return (
     <div className={`scene ${season}`} aria-hidden="true">
       <svg viewBox="0 0 400 130" preserveAspectRatio="xMidYMax slice">{scenery[season]}</svg>
-      {bits.slice(0, count).map(({ left, size, time, start }) => {
+      {/* Three sheets of flakes instead of dozens of separate ones: much less work for a phone. */}
+      {season === 'winter' ? ['near', 'mid', 'back'].map((s) => <i key={s} className={`snow ${s}`} />) : bits.map(({ left, size, time, start }) => {
+        const { min, max, slow } = looks[season];
         const px = min + size * (max - min);
         return <i key={left} className="bit" style={{ left: `${left}%`, width: px, height: px, animationDuration: `${time * slow}s`, animationDelay: `${-start * slow}s` }} />;
       })}

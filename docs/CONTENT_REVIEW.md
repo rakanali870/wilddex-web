@@ -1,5 +1,12 @@
 # Content review
 
+## Missions
+Every claim was matched to a page that was opened on December 26, 2026. Links are in `src/data/missions/`.
+
+- [x] **Finding buried food** (eastern gray squirrel). Nothing marked NEEDS REVIEW. "Doesn't hibernate" rests on Wikipedia alone. Virginia's wildlife agency page refused to load, so the regional source is Maryland's.
+
+## Animals
+
 18 species have their key facts checked. 32 still need checking. The app labels each card to match.
 
 ## Not checked yet

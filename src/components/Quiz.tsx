@@ -2,12 +2,15 @@ import { useEffect, useRef, useState } from 'react';
 import type { Asked } from '../lib/questions';
 import { Icon } from './ui';
 
+/** Missions aren't about one of the 50 animals, so `animal` is optional here. */
+type Item = Omit<Asked, 'animal'> & Partial<Pick<Asked, 'animal'>>;
+
 const DOUBLE_TAP_MS = 600;
 export interface Result { key: string; right: boolean }
 
 /** Shows questions one at a time. Used by lessons, checkpoints and practice. */
 export function Quiz({ questions, onDone, showAnimal = false }: {
-  questions: Asked[]; onDone: (results: Result[]) => void; showAnimal?: boolean;
+  questions: Item[]; onDone: (results: Result[]) => void; showAnimal?: boolean;
 }) {
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -20,20 +23,20 @@ export function Quiz({ questions, onDone, showAnimal = false }: {
   const { question, options, key, animal } = questions[index];
   const right = picked === question.correct;
 
-  function next() {
+  function next(tappedAt: number) {
     if (!checked) {
-      checkedAt.current = performance.now();
+      checkedAt.current = tappedAt;
       setChecked(true);
       setResults([...results, { key, right }]);
-    } else if (performance.now() - checkedAt.current < DOUBLE_TAP_MS) {
-      return; // the second half of a double-tap on Check must not skip the explanation
+    } else if (tappedAt - checkedAt.current < DOUBLE_TAP_MS) {
+      return; // the second half of a double-tap on Check must not skip the explanation. Tap times, not clock time, so a slow phone can't defeat it
     } else if (index + 1 < questions.length) {
       setIndex(index + 1); setPicked(null); setChecked(false);
     } else onDone(results);
   }
   return (
     <div className="stack">
-      <p className="kicker">{showAnimal ? `${animal.name}: question` : 'Question'} {index + 1} of {questions.length}</p>
+      <p className="kicker">{showAnimal && animal ? `${animal.name}: question` : 'Question'}{questions.length > 1 && ` ${index + 1} of ${questions.length}`}</p>
       <h1 ref={heading} tabIndex={-1} id="question">{question.prompt}</h1>
       <div className="stack tight" role="group" aria-labelledby="question">
         {options.map((o) => {
@@ -50,7 +53,7 @@ export function Quiz({ questions, onDone, showAnimal = false }: {
       <div aria-live="polite">
         {checked && <div className={`feedback ${right ? 'good' : 'bad'}`}><strong>{right ? 'Correct' : 'Not quite'}</strong><p>{question.explanation}</p></div>}
       </div>
-      <div className="dock"><button className="button" disabled={!picked} onClick={next}>{!checked ? 'Check' : index + 1 < questions.length ? 'Next question' : 'See results'}</button></div>
+      <div className="dock"><button className="button" disabled={!picked} onClick={(e) => next(e.timeStamp)}>{!checked ? 'Check' : index + 1 < questions.length ? 'Next question' : questions.length > 1 ? 'See results' : 'Finish'}</button></div>
     </div>
   );
 }
