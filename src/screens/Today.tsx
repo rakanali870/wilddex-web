@@ -1,7 +1,7 @@
 import { AnimalArt } from '../components/AnimalArt';
-import { Bar, BigCard, Icon, Title } from '../components/ui';
+import { Bar, BigCard, Icon, niceDay, Title } from '../components/ui';
 import { animalById, animals } from '../data/animals';
-import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isDoneToday, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
+import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isClockBehind, isDoneToday, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
 import { go } from '../lib/router';
 import { devTools, useStore } from '../lib/store';
 
@@ -9,6 +9,7 @@ export function Today() {
   const { progress: p, today, skipDay } = useStore();
   const animal = todaysAnimal(p, animals, today);
   const done = isDoneToday(p, today);
+  const behind = isClockBehind(p, today);
   const due = checkpointDue(p);
   const streak = liveStreak(p, today);
   const missedDay = p.lastDay !== null && streak === 0 && daysBetween(p.lastDay, today) > 1;
@@ -23,11 +24,11 @@ export function Today() {
 
   return (
     <div className="stack">
-      <Title quiet>{done ? 'Collected today' : p.collected.length ? 'Today’s animal' : 'Meet your first animal'}</Title>
+      <Title quiet>{behind ? 'Your latest animal' : done ? 'Collected today' : p.collected.length ? 'Today’s animal' : 'Meet your first animal'}</Title>
       <BigCard animal={animal} />
       {done ? (
         <>
-          <p>The {animal.name} is in your collection. A new animal arrives tomorrow.</p>
+          <p>{behind ? `Your device’s date is earlier than your last lesson (${niceDay(p.lastDay!)}). Your progress is safe. A new animal arrives the day after that date.` : `The ${animal.name} is in your collection. A new animal arrives tomorrow.`}</p>
           <div className="pair">
             <button className="button ghost" onClick={() => go('animal', animal.id)}>View card</button>
             <button className="button" onClick={() => go('practice')}>Practice</button>

@@ -1,8 +1,8 @@
 import { useState, type ChangeEvent } from 'react';
-import { Bar, Icon, statusName, Title } from '../components/ui';
+import { Bar, Confirm, Icon, statusName, Title } from '../components/ui';
 import { animals } from '../data/animals';
 import { badges } from '../lib/badges';
-import { level, liveStreak, newProgress } from '../lib/progress';
+import { level, liveStreak, newProgress, type Progress } from '../lib/progress';
 import { go } from '../lib/router';
 import { parseText } from '../lib/storage';
 import { useStore } from '../lib/store';
@@ -14,7 +14,8 @@ const inPreview = import.meta.env.VITE_PREVIEW === '1';
 export function ProgressScreen() {
   const { progress: p, today, update } = useStore();
   const [message, setMessage] = useState('');
-  const [sure, setSure] = useState(false);
+  const [erasing, setErasing] = useState(false);
+  const [backup, setBackup] = useState<Progress | null>(null); // chosen, but not restored until confirmed
   const all = badges(p, animals);
   const earned = all.filter((b) => b.have >= b.need);
   const got = animals.filter((a) => p.collected.includes(a.id));
@@ -37,9 +38,10 @@ export function ProgressScreen() {
     if (!file) return;
     const next = file.size < 2_000_000 ? parseText(await file.text()) : null;
     if (!next) return setMessage('That file isn’t a WildDex backup. Nothing was changed.');
-    update(() => next);
-    setMessage(`Backup restored: ${next.collected.length} animals, ${next.xp} XP.`);
+    setMessage(''); setErasing(false);
+    setBackup(next);
   }
+  const size = (x: Progress) => `${x.collected.length} ${x.collected.length === 1 ? 'animal' : 'animals'}, ${x.xp} XP`;
   return (
     <div className="stack">
       <div><Title>Progress</Title><p className="muted">Level {level(p)} explorer</p></div>
@@ -73,9 +75,18 @@ export function ProgressScreen() {
         <h2>Your data</h2>
         <p>Progress is saved only in this browser. Make a backup before you clear your browser or change phones.</p>
         <div className="pair">{!inPreview && <button className="button ghost" onClick={download}>Download</button>}<button className="button ghost" onClick={copy}>Copy</button></div>
-        <label className="button ghost file" htmlFor="restore">Restore from a file<input id="restore" type="file" accept="application/json,.json" onChange={restore} /></label>
-        <button className="button danger" onClick={() => { if (!sure) return setSure(true); update(newProgress); setSure(false); setMessage('Progress erased.'); }}>{sure ? 'Tap again to erase everything' : 'Erase progress'}</button>
-        {sure && <button className="button ghost" onClick={() => setSure(false)}>Keep my progress</button>}
+        {backup ? (
+          <Confirm question={`Replace your progress (${size(p)}) with this backup (${size(backup)})?`} yes="Replace my progress"
+            onNo={() => { setBackup(null); setMessage('Nothing was changed.'); }} onYes={() => { update(() => backup); setBackup(null); setMessage(`Backup restored: ${size(backup)}.`); }} />
+        ) : (
+          <label className="button ghost file" htmlFor="restore">Restore from a file<input id="restore" type="file" accept="application/json,.json" onChange={restore} /></label>
+        )}
+        {erasing ? (
+          <Confirm question={`Erase all your progress (${size(p)})? This can’t be undone unless you have a backup.`} yes="Erase everything"
+            onNo={() => { setErasing(false); setMessage('Nothing was erased.'); }} onYes={() => { update(newProgress); setErasing(false); setMessage('Progress erased.'); }} />
+        ) : (
+          <button className="button danger" onClick={() => { setMessage(''); setBackup(null); setErasing(true); }}>Erase progress</button>
+        )}
         <p role="status">{message}</p>
       </section>
     </div>

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { drawings } from '../components/drawings';
 import { animals } from '../data/animals';
 import { badges } from './badges';
-import { checkpointDue, completeLesson, dayKey, daysBetween, level, liveStreak, newProgress, passCheckpoint, todaysAnimal, type Progress } from './progress';
+import { checkpointDue, completeLesson, dayKey, daysBetween, isClockBehind, isDoneToday, level, liveStreak, newProgress, passCheckpoint, todaysAnimal, type Progress } from './progress';
 import { ask, noteAnswers, practiceQuiz } from './questions';
 import { parseProgress, parseText } from './storage';
 
@@ -34,6 +34,20 @@ describe('rewards', () => {
     expect(completeLesson(p, 'okapi', 3, 3, '2026-12-26').gained).toBe(0);
     expect(completeLesson(p, 'okapi', 3, 3, '2026-12-25').gained).toBe(0);
   });
+});
+
+describe('a clock that is behind', () => {
+  const p = play(['2026-12-26', '2026-12-27']);
+  it('counts as done, so no lesson is offered that could not be saved', () => {
+    expect([isClockBehind(p, '2026-12-26'), isDoneToday(p, '2026-12-26')]).toEqual([true, true]);
+    expect(todaysAnimal(p, animals, '2026-12-26').id).toBe(p.lastAnimalId);
+  });
+  it('changes no progress, and opens the next animal once the date catches up', () => {
+    expect(completeLesson(p, animals[2].id, 3, 3, '2026-12-26').progress).toBe(p);
+    expect([isClockBehind(p, '2026-12-28'), isDoneToday(p, '2026-12-28')]).toEqual([false, false]);
+    expect(todaysAnimal(p, animals, '2026-12-28').id).toBe(animals[2].id);
+  });
+  it('never applies to a new player', () => expect(isDoneToday(newProgress(), '2026-12-26')).toBe(false));
 });
 
 describe('daily animal and checkpoints', () => {

@@ -47,6 +47,15 @@ export const BigCard = ({ animal }: { animal: Animal }) => (
   </article>
 );
 
+/** Asks before replacing or erasing progress. The safe choice comes first and takes focus, so a double-tap can't confirm. */
+export const Confirm = ({ question, yes, onYes, onNo }: { question: string; yes: string; onYes: () => void; onNo: () => void }) => (
+  <div className="stack tight" role="group" aria-label={question}>
+    <p>{question}</p>
+    <button className="button ghost" autoFocus onClick={onNo}>Keep my progress</button>
+    <button className="button danger" onClick={onYes}>{yes}</button>
+  </div>
+);
+
 /** Screen title. It takes focus when a screen opens, so screen readers announce the change. */
 export function Title({ children, quiet = false }: { children: ReactNode; quiet?: boolean }) {
   const ref = useRef<HTMLHeadingElement>(null);

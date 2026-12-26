@@ -55,7 +55,10 @@ export function liveStreak(p: Progress, today: string): number {
   return daysBetween(p.lastDay, today) <= 1 ? p.streak : 0;
 }
 
-export const isDoneToday = (p: Progress, today: string) => p.lastDay === today;
+/** True when the device's date is earlier than the last lesson: a wrong clock, or travel west past midnight. */
+export const isClockBehind = (p: Progress, today: string) => p.lastDay !== null && daysBetween(p.lastDay, today) < 0;
+/** Also true when the clock is behind, because no lesson can be recorded until the date catches up. */
+export const isDoneToday = (p: Progress, today: string) => p.lastDay === today || isClockBehind(p, today);
 export const level = (p: Progress) => Math.floor(p.xp / XP_PER_LEVEL) + 1;
 
 /** Today's animal: the one just finished, else the next uncollected, else a repeat to review. */
@@ -72,7 +75,7 @@ export function completeLesson(
   p: Progress, animalId: string, correct: number, asked: number, today: string,
 ): { progress: Progress; gained: number } {
   // A clock moved backwards must not earn a second reward either.
-  if (p.lastDay && daysBetween(p.lastDay, today) <= 0) return { progress: p, gained: 0 };
+  if (isDoneToday(p, today)) return { progress: p, gained: 0 };
   const streak = liveStreak(p, today) + 1;
   const gained = correct * XP_PER_CORRECT + XP_LESSON + (streak >= 2 ? XP_STREAK_BONUS : 0);
   return {

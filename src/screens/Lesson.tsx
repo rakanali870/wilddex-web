@@ -18,7 +18,7 @@ export function Lesson({ id }: { id: string }) {
   const allowed = !!animal && (daily || p.collected.includes(id));
   const [step, setStep] = useState(0);
   const [open, setOpen] = useState(false);
-  const [end, setEnd] = useState<{ gained: number; right: number; isNew: boolean; streak: number } | null>(null);
+  const [end, setEnd] = useState<{ gained: number; right: number; isNew: boolean; refused: boolean; streak: number } | null>(null);
   const questions = useMemo(() => (animal ? lessonQuiz(animal) : []), [animal]);
 
   useEffect(() => { if (!allowed) go('today'); }, [allowed]);
@@ -30,19 +30,19 @@ export function Lesson({ id }: { id: string }) {
     const noted = noteAnswers(p, results);
     const done = daily ? completeLesson(noted, id, right, results.length, today) : { progress: noted, gained: 0 };
     update(() => done.progress);
-    setEnd({ gained: done.gained, right, isNew: daily && !p.collected.includes(id), streak: liveStreak(done.progress, today) });
+    setEnd({ gained: done.gained, right, isNew: done.progress.collected.length > p.collected.length, refused: daily && done.progress === noted, streak: liveStreak(done.progress, today) });
   }
 
   if (end) return (
     <div className="stack center">
-      <Title>{end.isNew ? 'New animal collected' : daily ? 'Lesson complete' : 'Review complete'}</Title>
+      <Title>{end.refused ? 'This lesson wasn’t saved' : end.isNew ? 'New animal collected' : daily ? 'Lesson complete' : 'Review complete'}</Title>
       <div className="pop"><BigCard animal={animal} /></div>
       <dl className="tiles">
         <div><dd>+{end.gained}</dd><dt>XP</dt></div>
         <div><dd>{end.right} of {animal.quiz.length}</dd><dt>Correct</dt></div>
         <div><dd>{end.streak}</dd><dt>Day streak</dt></div>
       </dl>
-      <p>{!daily ? 'Reviews don’t earn XP, but they help facts stick.' : end.right < animal.quiz.length ? 'Missed questions are saved for you in Practice.' : 'A perfect score. See you tomorrow.'}</p>
+      <p>{end.refused ? 'A lesson is already recorded for today or a later date. Check the date on your device, then try again tomorrow.' : !daily ? 'Reviews don’t earn XP, but they help facts stick.' : end.right < animal.quiz.length ? 'Missed questions are saved for you in Practice.' : 'A perfect score. See you tomorrow.'}</p>
       <button className="button" onClick={() => go('collection')}>See collection</button>
       <button className="button ghost" onClick={() => go('today')}>Back to Today</button>
     </div>
