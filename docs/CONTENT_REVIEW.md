@@ -9,6 +9,35 @@ Every claim was matched to a page that was opened on December 26, 2026. Links ar
 
 18 species have their key facts checked. 32 still need checking. The app labels each card to match.
 
+## Problems found, waiting for Rakan
+First five unchecked animals, reviewed December 26, 2026 against pages that were opened. **No facts or sources in the app were changed**, so these animals stay on the unchecked list. Claims not mentioned here were supported.
+
+**Arctic Tern**
+- **Conflict: "about 90,000 km" a year for terns from the Netherlands.** [Wikipedia](https://en.wikipedia.org/wiki/Arctic_tern) gives that study's average as about 48,700 km. [Newcastle University](https://www.ncl.ac.uk/press/articles/archive/2016/06/arctic-terns/) says one Dutch tern flew 91,000 km. The study itself (Fijn and others, 2013) wouldn't load. Read it before deciding.
+- **Mixed sources:** the 2.4 million km lifetime figure is supported, but it comes from [a different study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/) of Greenland and Iceland birds averaging 70,900 km a year. Beside "90,000 km" and "30 years," the numbers don't add up.
+- Not confirmed as a general claim: colonies being sensitive to fish changes and disturbance.
+
+**Axolotl**
+- **Probably too narrow: "Only" around Xochimilco.** The [Natural History Museum](https://www.nhm.ac.uk/discover/axolotls-amphibians-that-never-grow-up.html) also names Lake Chalco and possibly Chapultepec. The third quiz explanation says "only" too.
+- Not confirmed: that a regrown leg includes "bones and nerves." Whole limbs regrowing without scars is supported.
+- Wording: [National Geographic](https://www.nationalgeographic.com/animals/amphibians/facts/axolotl) says farmers and scientists "create" chinampas, not that farmers restore them.
+
+**Peacock Mantis Shrimp**
+- **Scope: 12 to 16 photoreceptor types is the range for mantis shrimp in general.** For this species, [Wikipedia](https://en.wikipedia.org/wiki/Odontodactylus_scyllarus) says 12.
+- Speed: ~23 m/s is the top of a 12 to 23 m/s range measured by the [Patek Lab](https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/mechanics-of-movement-mantis-shrimp/). "Up to" would be more accurate.
+- Not confirmed: "not better than us at telling similar colors apart," being a cousin of crabs and lobsters, and the Not Evaluated status. The pages for these wouldn't load or didn't say.
+
+**Mimic Octopus**
+- **Conflict: conservation status.** [Wikipedia](https://en.wikipedia.org/wiki/Mimic_octopus) cites a 2019 IUCN assessment of Least Concern, as the app does. [National Geographic](https://www.nationalgeographic.com/animals/invertebrates/facts/mimic-octopus) says Not Evaluated. Check the Red List page itself.
+- Not confirmed: a lifespan of "often a year or two."
+
+**Red Panda**
+- Not confirmed: that forest guardians in Nepal replant bamboo. Their monitoring work [is supported](https://redpandanetwork.org/forest-guardians).
+- Worth knowing: the [National Zoo](https://nationalzoo.si.edu/animals/red-panda) says new genetic studies suggest two species. The app treats it as one, as most sources still do.
+- Minor: sources give slightly different body lengths. 50 to 65 cm matches one of three.
+
+The IUCN Red List pages were not opened, so every conservation status here rests on other sites.
+
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered
 - [ ] **Peacock Mantis Shrimp** (*Odontodactylus scyllarus*), listed here as Not Evaluated
