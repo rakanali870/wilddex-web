@@ -1,6 +1,6 @@
 # WildDex documentation
 
-This records what was built, why each choice was made, and which tools were used. Version 1.0, December 26, 2026.
+This records what was built, why each choice was made, and which tools were used. Sections 1 to 8 describe version 1.0, December 26, 2026. Section 9 covers the missions update. Where they disagree, section 9 and `SPEC.md` win.
 
 ## 1. How it was made
 
@@ -138,3 +138,18 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 - Drawings are stylized and not for identification.
 - Progress doesn't move between devices by itself. Use the backup.
 - Lessons are in English only.
+
+## 9. Missions update
+
+Decided December 26, 2026. Missions themselves are not built yet.
+
+| Decision | Why | Replaces |
+|---|---|---|
+| Missions are the main activity, daily animals the second | The goal is now to get people outside to notice behavior | One animal a day as the whole app |
+| Missions sit beside the daily animals | Nobody loses content or progress | |
+| Mission photos, with credit and license | People need to know what the real animal looks like outside | "Drawings, not photos." Daily animals keep their drawings |
+| One forgiven missed day a week, always shown | One busy day shouldn't end a habit, and an unexplained streak looks like a bug | "No streak freeze" |
+| "Didn't see it" can still finish a mission | Wildlife doesn't appear on demand, so honesty must not cost progress | |
+| Missions give no XP | The app can't verify a sighting, and points would reward tapping | |
+| The save stays at version 1 and gains new fields with defaults | An older copy of the app would treat version 2 as damaged and start fresh | |
+| Mission days are stored apart from `lastDay` | `lastDay` also locks the daily animal, so sharing it would let a mission use up that day's animal | |

@@ -1,13 +1,27 @@
 # Next steps
 
+## Build order for missions
+Each step ends with tests, a build, a commit and a list of things to check on a phone. Stop for approval after each one.
+
+- [ ] 0. Safety: Git, updated docs, four bug fixes
+- [ ] 1. One full mission: photo, checked sources, find step and question
+- [ ] 2. Saved progress for missions, with a test that old saves still load
+- [ ] 3. Path: Unit 1 with five missions, then Unit 2
+- [ ] 4. Behavior collection
+- [ ] 5. Checkpoint: scene quiz, field challenge and unlocking. Rename the old checkpoint "Animal quiz"
+- [ ] 6. Streak: missions, lessons and reviews count, with rest days shown
+- [ ] 7. Home and intro, then a phone and accessibility check
+
+# Other work
+
 Commit before each task. Paste one prompt at a time into Claude Code, in a fresh conversation.
 
-## Do first: check the facts
+## Check the animal facts
 > Read CLAUDE.md and docs/CONTENT_REVIEW.md. Check the first five unchecked species. For each one, open reliable sources such as the IUCN Red List, museums, universities and published studies. Show me every claim that is wrong, unsupported or out of date before changing it. Then add the sources and update the review list.
 
 Repeat until the list is done. Read the lessons yourself too.
 
-## Then: try it with people
+## Try it with people
 Give the link to three people. Don't explain anything. Note where they stop, what they tap by mistake, and whether they come back the next day. That is better evidence than any feature idea.
 
 ## Ideas for later

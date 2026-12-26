@@ -1,6 +1,6 @@
 # WildDex: instructions for Claude Code
 
-Version 1 is built. Read `SPEC.md` for the product rules and `docs/DOCUMENTATION.md` for how the code is organized and why. `docs/NEXT_STEPS.md` lists possible work. Do one task at a time.
+The daily animals are built. Outdoor missions are being added in small steps, each needing Rakan's approval. Read `SPEC.md` for the product rules and `docs/DOCUMENTATION.md` for how the code is organized and why. `docs/NEXT_STEPS.md` has the build order. Do one task at a time.
 
 ## The person
 Rakan is an electrical engineering student with introductory programming and limited Git experience. He wants to understand this project, so explain what you did and why in plain language. Give literal commands he can paste, never placeholders. Point out common mistakes before he hits them.

@@ -36,13 +36,10 @@ While developing, Today has a **jump to tomorrow** button so you can test streak
 ## Put it online
 
 1. On github.com, create a new **public** repository named `wilddex-web`. Leave "Add a README" unticked, or the push will be rejected.
-2. In PowerShell:
+2. The project already has its Git history, so only connect it and upload. In PowerShell:
 
 ```powershell
 cd "$HOME\Documents\wilddex-web"
-git init -b main
-git add .
-git commit -m "WildDex 1.0"
 git remote add origin https://github.com/rakanali870/wilddex-web.git
 git push -u origin main
 ```

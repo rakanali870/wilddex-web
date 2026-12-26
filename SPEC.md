@@ -1,47 +1,81 @@
-# WildDex version 1 spec
+# WildDex spec
 
-Status: built. Only item 7 below is still open.
+Updated December 26, 2026. This replaces the "one animal a day" spec, which is kept in the first Git commit.
 
-## What it is
-One animal a day. Read three short cards, answer three questions, keep your streak, and add the animal to your collection. A day's lesson takes about three minutes.
+**Status:** the daily animals are built. Outdoor missions are approved but not built yet. The build order is in `docs/NEXT_STEPS.md`.
+
+## Goal
+Teach curious beginners one animal behavior at a time, then send them outside to spot it.
+
+**Loop:** Learn, Find, Answer, Unlock.
 
 **Audience:** general, family-friendly. Not marketed to children under 13.
 
-**Form:** a web app that installs to a phone's home screen and works offline. No accounts, server, ads, tracking or paid services.
+**Region:** Northern Virginia and the Mid-Atlantic. Start with common animals that are active in winter.
 
-## Finished means
-All of these are true on a real phone, at the public web address:
+**Form:** a web app that installs to a phone's home screen. No accounts, server, ads, tracking, paid services or API keys. Running costs stay at $0.
 
-1. A new player can finish today's lesson and see the animal in their collection.
-2. Closing and reopening the app keeps XP, streak and collection.
-3. A second lesson on the same day gives no extra XP.
-4. Missing a day resets the streak. The best streak is kept.
-5. After every five animals, a checkpoint opens.
-6. The app installs to the home screen and opens in airplane mode.
-7. 50 animals are included, each with checked sources. **(50 included; 18 have key facts checked)**
-8. `npm test` and `npm run build` both pass.
+## V1: build now
 
-## Screens
-| Screen | What it does |
-|---|---|
-| Today | Today's animal, start button, streak, week view, level bar, checkpoint when due |
-| Lesson | Three cards with tap-to-reveal, then three questions with feedback |
-| Results | XP earned, score, streak, new card |
-| Collection | Collected and locked cards, filter by group, detail page with sources |
-| Field log | "I saw this animal": pick an animal, date, optional note |
-| Practice | Five mixed questions, missed ones first |
-| Progress | Level, streak, accuracy, 17 badges, conservation status counts, backup, restore and erase |
+### 1. Mission
+- A two-minute lesson with a photo, alt text and source.
+- What to look for, where and when, plus a safety and distance note.
+- Two buttons: "I saw it" and "Didn't see it."
+- One question, with an explanation after every answer.
+- "Didn't see it" shows tips, then offers "Try again later" or "Answer and continue."
+- "Answer and continue" asks a question that can be answered from the lesson, never one about what the player saw. The mission counts as finished and its card says "Still to spot."
+- A "Still to spot" card can be updated later without redoing the lesson.
 
-## Rules (already coded in `src/lib/progress.ts`)
-- 10 XP per correct answer, 20 XP per lesson, 10 XP bonus when the streak is 2 or more.
-- 100 XP per level.
-- A checkpoint covers five animals: five questions, four correct to pass, 50 XP, unlimited retries.
-- A day is the player's local calendar day.
+### 2. Saved progress
+Saved on the device. Reset asks first.
 
-## Field log
-This is the version 1 answer to the "Pokemon Go" idea: it rewards going outside without needing maps. It never asks for or stores location. A sighting gives a badge on that animal's card, not XP, because the app can't verify it.
+### 3. Path
+Two units of five missions each. Finishing a mission unlocks the next.
 
-## Not in version 1
-Accounts, leaderboards, maps, GPS, photo identification, notifications, payments, app stores, AI-generated facts shown without checking.
+### 4. Behavior collection
+Each finished mission fills in one card.
+
+### 5. Checkpoint
+- After every five missions: a short mixed quiz using scenes ("What is this animal doing, and why?") plus one field challenge.
+- Passing the quiz and attempting the challenge unlocks the next unit.
+- Not seeing the animal never blocks progress. Retries are unlimited.
+
+### 6. Streak
+- One lesson, review or mission per day counts, including "Didn't see it."
+- A day is the device's local calendar day.
+- Weeks start on Monday. One missed day per week is forgiven, called a rest day.
+- A rest day keeps the streak but doesn't add to it. Missing Sunday and Monday forgives both, because they are in different weeks.
+- The app shows when a rest day was used, so the streak doesn't look like a bug.
+
+### 7. Home
+The next mission comes first, then streak and progress. New users get a short intro. Phone-friendly, readable and accessible.
+
+### 8. Seasonal look
+- The app's colors and decoration follow the season on the device's date: winter is December to February, spring March to May, summer June to August, fall September to November.
+- Winter is designed first. Other seasons use the standard look until they are designed.
+- Decoration never makes text harder to read, never blocks taps, and respects reduced motion and dark mode.
+
+## Already built: keep working
+These came from the first version. Fix bugs in them, but don't extend them during V1.
+
+- **Daily animals:** 50 animals, one new one a day, three cards and three questions. They become the second activity on Home, after missions.
+- **Animal quiz:** the old checkpoint, to be renamed. Five questions after every five animals, four correct to pass, 50 XP, unlimited retries.
+- **XP and levels:** 10 XP per correct answer, 20 per animal lesson, 10 bonus when the streak is 2 or more, 100 XP per level. Missions give no XP in V1.
+- **Also kept:** practice, badges, field log, backup and restore, offline use, dark mode.
+
+## V2: don't build yet, but don't block it
+Missed-question review for missions, animal sounds, field notes on missions, filters by season, time or habitat, indoor missions, weekly quests, and any extension of badges, XP, levels, backup, offline use or dark mode.
+
+## Later: recorded only
+Adaptive lessons, user photos, maps, location missions, friends, group challenges, leaderboards, accounts, syncing, reminders.
+
+## Never add
+AI photo ID, AR, ads, paid streak repairs, or exact locations of nests or sensitive species.
+
+## Rules
+- Reward noticing, not tapping.
+- Keep mission content in data files, separate from the code.
+- Never invent animal facts, sources or photo credits. Mark anything unverified "NEEDS REVIEW" and list it in `docs/CONTENT_REVIEW.md`.
+- Never lose existing species content or saved progress.
 
 The reasons behind these choices are in `docs/DOCUMENTATION.md`.
