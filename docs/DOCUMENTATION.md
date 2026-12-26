@@ -22,6 +22,7 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 | `src/data/species/` | The lessons and quizzes, grouped by animal type |
 | `src/data/animals.ts` | Puts all animals in play order |
 | `src/lib/progress.ts` | XP, streak, daily animal and checkpoint rules |
+| `src/lib/ideas.ts`, `src/components/Ideas.tsx` | Turn lessons into idea cards and show them |
 | `src/lib/questions.ts` | Shuffling, checkpoint quizzes and practice |
 | `src/lib/badges.ts` | The 17 badges |
 | `src/lib/storage.ts` | Saving, loading, backup checks and repair |
@@ -155,6 +156,7 @@ Decided December 26, 2026. Missions themselves are not built yet.
 | The look follows the season on the device's date | Matches what is outside. Each season can be changed alone in `src/seasons.css` | One look all year |
 | Seasons change on the first of the month, Northern Hemisphere | Simple, and right for the Mid-Atlantic region | |
 | Snow, petals, seeds and leaves drift continuously | Rakan's choice. Only position is animated, to go easy on the battery, and reduced motion turns it off | |
+| Lessons are idea cards: one idea each, main point first, swiped one at a time and listed on the animal's page | Easy to scan without dropping any information. `src/lib/ideas.ts` builds them from the existing lessons, and a test checks no words are lost | Three longer cards |
 | A field guide look: serif titles, flat buttons, muted plates, calmer wording | The first look read as a children's game, and the app is for all ages | Bold rounded titles, raised buttons, bright cards |
 | Titles use fonts already on the device | Suits the field guide look and downloads nothing. They vary slightly between phones | Bricolage Grotesque, now removed |
 | Mission days are stored apart from `lastDay` | `lastDay` also locks the daily animal, so sharing it would let a mission use up that day's animal | |

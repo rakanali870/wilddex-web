@@ -6,8 +6,8 @@ const DOUBLE_TAP_MS = 600;
 export interface Result { key: string; right: boolean }
 
 /** Shows questions one at a time. Used by lessons, checkpoints and practice. */
-export function Quiz({ questions, onStep, onDone, showAnimal = false }: {
-  questions: Asked[]; onStep?: (index: number) => void; onDone: (results: Result[]) => void; showAnimal?: boolean;
+export function Quiz({ questions, onDone, showAnimal = false }: {
+  questions: Asked[]; onDone: (results: Result[]) => void; showAnimal?: boolean;
 }) {
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
@@ -28,7 +28,7 @@ export function Quiz({ questions, onStep, onDone, showAnimal = false }: {
     } else if (performance.now() - checkedAt.current < DOUBLE_TAP_MS) {
       return; // the second half of a double-tap on Check must not skip the explanation
     } else if (index + 1 < questions.length) {
-      setIndex(index + 1); setPicked(null); setChecked(false); onStep?.(index + 1);
+      setIndex(index + 1); setPicked(null); setChecked(false);
     } else onDone(results);
   }
   return (

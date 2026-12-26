@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AnimalArt } from '../components/AnimalArt';
 import { Quiz, type Result } from '../components/Quiz';
-import { Bar, BigCard, Icon, plate, Title } from '../components/ui';
+import { IdeaDeck } from '../components/Ideas';
+import { BigCard, Icon, plate, statusName, Title } from '../components/ui';
 import { animalById, animals } from '../data/animals';
+import { animalIdeas } from '../lib/ideas';
 import { completeLesson, isDoneToday, liveStreak, todaysAnimal } from '../lib/progress';
 import { lessonQuiz, noteAnswers } from '../lib/questions';
 import { go } from '../lib/router';
 import { useStore } from '../lib/store';
-
-const kickers = ['Meet', 'Superpower', 'Survival'];
 
 export function Lesson({ id }: { id: string }) {
   const { progress: p, today, update } = useStore();
@@ -16,13 +16,11 @@ export function Lesson({ id }: { id: string }) {
   // Decided once, when the lesson opens. A replay never earns XP.
   const [daily] = useState(() => !isDoneToday(p, today) && todaysAnimal(p, animals, today).id === id);
   const allowed = !!animal && (daily || p.collected.includes(id));
-  const [step, setStep] = useState(0);
-  const [open, setOpen] = useState(false);
+  const [quiz, setQuiz] = useState(false);
   const [end, setEnd] = useState<{ gained: number; right: number; isNew: boolean; refused: boolean; streak: number } | null>(null);
   const questions = useMemo(() => (animal ? lessonQuiz(animal) : []), [animal]);
 
   useEffect(() => { if (!allowed) go('today'); }, [allowed]);
-  useEffect(() => { setOpen(false); scrollTo(0, 0); }, [step]);
   if (!animal || !allowed) return null;
 
   function finish(results: Result[]) {
@@ -48,33 +46,16 @@ export function Lesson({ id }: { id: string }) {
     </div>
   );
 
-  const total = animal.lessons.length + animal.quiz.length;
-  const card = animal.lessons[step];
   return (
     <div className="stack">
       <div className="topline">
         <button className="round" aria-label="Leave lesson" onClick={() => go('today')}><Icon name="close" /></button>
-        <Bar value={step} max={total} label="Lesson progress" />
+        {quiz ? <strong>{animal.name}</strong> : <Title quiet>{animal.name}</Title>}
       </div>
-      {card ? (
-        <>
+      {quiz ? <Quiz questions={questions} onDone={finish} /> : (
+        <IdeaDeck ideas={animalIdeas(animal, statusName[animal.iucn])} end="Start quiz" onEnd={() => setQuiz(true)}>
           <div className="strip plate" style={plate(animal)}><AnimalArt animal={animal} /></div>
-          <p className="kicker">{kickers[step]}: {animal.name}</p>
-          <Title key={step}>{card.title}</Title>
-          <p className="read">{card.body}</p>
-          {card.reveal && (
-            <div className={`reveal ${open ? 'open' : ''}`}>
-              <button aria-expanded={open} onClick={() => setOpen(!open)}><strong>{card.reveal.question}</strong>{!open && <span>Tap to reveal</span>}</button>
-              {open && <div>{card.reveal.big && <b className="big">{card.reveal.big}</b>}<p>{card.reveal.answer}</p></div>}
-            </div>
-          )}
-          <div className="dock"><div className="pair">
-            {step > 0 && <button className="button ghost" onClick={() => setStep(step - 1)}>Back</button>}
-            <button className="button" onClick={() => setStep(step + 1)}>{step === animal.lessons.length - 1 ? 'Start quiz' : 'Continue'}</button>
-          </div></div>
-        </>
-      ) : (
-        <Quiz questions={questions} onStep={(i) => setStep(animal.lessons.length + i)} onDone={finish} />
+        </IdeaDeck>
       )}
     </div>
   );

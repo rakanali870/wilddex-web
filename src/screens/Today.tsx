@@ -36,7 +36,7 @@ export function Today() {
         </>
       ) : (
         <>
-          <p>{missedDay ? 'Welcome back. Start a new streak with three short cards and three questions.' : 'Three short cards, three questions, about three minutes.'}</p>
+          <p>{missedDay ? 'Welcome back. Start a new streak with a short set of ideas and three questions.' : 'A few short ideas, three questions, about three minutes.'}</p>
           <button className="button" onClick={() => go('lesson', animal.id)}>Start lesson</button>
         </>
       )}

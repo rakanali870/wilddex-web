@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { AnimalArt } from '../components/AnimalArt';
+import { IdeaCard } from '../components/Ideas';
 import { Bar, BigCard, Icon, niceDay, number, plate, statusName, Title } from '../components/ui';
 import { animalById, animals } from '../data/animals';
+import { animalIdeas } from '../lib/ideas';
 import { go } from '../lib/router';
 import { useStore } from '../lib/store';
 import type { Group } from '../lib/types';
@@ -56,7 +58,8 @@ export function AnimalPage({ id }: { id: string }) {
         {[['Status', statusName[a.iucn]], ['Habitat', a.habitat], ['Range', a.range], ['Size', a.size]].map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
         {seen.length > 0 && <div><dt>Spotted by you</dt><dd>{seen.length} {seen.length === 1 ? 'time' : 'times'}, last {niceDay(seen.map((s) => s.day).sort().at(-1)!)}</dd></div>}
       </dl>
-      {a.lessons.map((l) => <section key={l.title}><h2>{l.title}</h2><p>{l.body}</p>{l.reveal && <p className="muted">{l.reveal.question} {l.reveal.big && <strong>{l.reveal.big}.</strong>} {l.reveal.answer}</p>}</section>)}
+      <h2>Key ideas</h2>
+      {animalIdeas(a, '').filter((i) => !i.facts).map((i) => <IdeaCard key={i.title} idea={i} />)}
       <section className="panel">
         <h2>{a.sources.length ? 'Key facts checked' : 'Not checked against sources yet'}</h2>
         {a.sources.length
