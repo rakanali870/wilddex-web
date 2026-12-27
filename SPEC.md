@@ -61,10 +61,100 @@ The next mission comes first, then streak and progress. New users get a short in
 - The drifting is continuous, behind all content.
 - Decoration stays close to the background color, never blocks taps, follows dark mode, and stops moving when the device asks for reduced motion.
 
+### 9. Safety
+**Status: proposed December 27, 2026. Not approved or built.**
+
+- Every mission says how to watch without disturbing the animal, and lists signs you're too close.
+- Every mission has a "Something's wrong" button on all of its steps. It opens one shared safety screen, which works offline and never changes the mission's progress.
+- The screen has four choices: "It looks hurt," "A baby is alone," "It's acting strangely" and "I was bitten or scratched."
+- **Bites and scratches come first on the screen.** Their steps always start with washing the wound with soap and water, then contacting a doctor.
+- Safety steps come only from the Virginia Department of Wildlife Resources (DWR) and the Virginia Department of Health (VDH). Each topic shows its links and a "last checked" date.
+- The app never diagnoses, and never tells anyone to catch, pick up, move or feed an animal. Some official pages do describe handling. The app leaves those steps out and sends people to a permitted wildlife rehabilitator or animal control.
+- A topic not checked in the last 12 months fails a test, so old phone numbers can't go unnoticed.
+
+**Proposed data format** (`src/data/safety.ts`, plus three new mission fields):
+
+```ts
+interface Source { title: string; url: string; checked: string } // "last checked," YYYY-MM-DD
+type Review = 'checked' | 'NEEDS REVIEW';
+
+interface SafetyTopic {
+  id: 'bite' | 'hurt' | 'baby' | 'strange'; // shown in this order
+  title: string;
+  steps: string[]; // in the order to do them
+  contacts: { name: string; phone?: string; hours?: string; url: string }[];
+  sources: Source[]; // dwr.virginia.gov or vdh.virginia.gov only; a test checks this
+  review: Review;
+}
+
+// Added to Mission. `watch` replaces today's `safety` text.
+watch: string[];    // how to watch without disturbing the animal
+tooClose: string[]; // signs you're too close
+watchReview: Review; // separate, so one unverified line doesn't mark the whole mission
+```
+
+**What the official pages say so far** (opened December 27, 2026):
+
+| Topic | Supported guidance | Source |
+|---|---|---|
+| Bitten | Wash right away with soap and water, and get medical care. Then report it to animal control, the local health department or police | [VDH animal bites](https://www.vdh.virginia.gov/animal-contact-human-health/animal-bite/) |
+| Hurt | Call the DWR wildlife helpline, 1-855-571-9003, Monday to Friday, 8:00 to 4:30. Never try to capture a sick or injured adult mammal | [DWR injured wildlife](https://dwr.virginia.gov/wildlife/injured/) |
+| Baby alone | Most don't need rescuing. A parent may be waiting for you to leave, so back away. If it still seems alone, call the helpline | [DWR injured wildlife](https://dwr.virginia.gov/wildlife/injured/) |
+| Acting strangely | Don't approach, even if it seems tame. Report it to animal control | [VDH rabies](https://www.vdh.virginia.gov/epidemiology/epidemiology-fact-sheets/rabies/) |
+
+**NEEDS REVIEW:**
+- **Scratches:** the VDH pages opened mention only bites.
+- **Signs you're too close:** none of the pages opened list any for wildlife. These lines need another official source, or they stay marked.
+- **After-hours help and emergencies:** the pages opened give no after-hours number and don't mention 911.
+- **Distance:** the only number found is 50 yards, for watching a fawn or rabbit. It isn't a general rule.
+
+## After the 10 missions work: Helper
+**Status: proposed December 27, 2026. Not approved or built.**
+
+A chat-style guide where people tap choices. There is no typing, AI, API key or internet use.
+
+- **Two paths:** "Why is it doing that?" and "Why can't I find it?"
+- Answers say "likely reasons," never certainty, and show their sources.
+- If nothing matches, it says: "I don't have an answer for that." Every list of choices includes "None of these."
+- Any choice about danger, injury or illness opens the safety screen instead of giving an answer.
+- Conversations aren't saved.
+
+**Proposed data format** (`src/data/helper/`, one file per path, separate from the code):
+
+```ts
+interface Step { id: string; ask: string; choices: Choice[] } // the app adds "None of these"
+type Choice = { label: string } & (
+  | { next: string }   // another Step
+  | { answer: string } // an Answer
+  | { safety: SafetyTopic['id'] } // opens the safety screen
+);
+interface Answer {
+  id: string;
+  reasons: string[]; // shown under "Likely reasons"
+  tryNext?: string;
+  mission?: string;  // a mission that teaches this
+  sources: Source[]; // at least one
+  review: Review;
+}
+```
+
+Tests would check that every choice leads somewhere, there are no loops, every answer has a source, and nothing marked NEEDS REVIEW is shown as fact.
+
+## Where these fit in the build order
+| Step | Work |
+|---|---|
+| 0 to 2 | Done |
+| **3a (new)** | Safety screen, "Something's wrong" button and new mission fields, starting with the squirrel mission |
+| 3b | Path: units 1 and 2. All ten missions are written with the safety fields from the start |
+| 4 to 7 | Collection, checkpoint, streak, then home and intro, as before |
+| **8 (new)** | Helper, after all ten missions work |
+
+Safety comes before the other nine missions so none of them has to be rewritten. Once this is approved, `docs/NEXT_STEPS.md` will be updated to match.
+
 ## Already built: keep working
 These came from the first version. Fix bugs in them, but don't extend them during V1.
 
-- **Daily animals:** 50 animals, one new one a day, short idea cards and three questions. They become the second activity on Home, after missions.
+- **Daily animals:** 50 animals with photos, one new one a day, short idea cards and three questions. They become the second activity on Home, after missions.
 - **Animal quiz:** the old checkpoint, to be renamed. Five questions after every five animals, four correct to pass, 50 XP, unlimited retries.
 - **XP and levels:** 10 XP per correct answer, 20 per animal lesson, 10 bonus when the streak is 2 or more, 100 XP per level. Missions give no XP in V1.
 - **Also kept:** practice, badges, field log, backup and restore, offline use, dark mode.
