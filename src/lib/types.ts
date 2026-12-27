@@ -27,3 +27,12 @@ export interface Animal {
   quiz: [Question, Question, Question];
   sources: string[]; // pages used to check key facts; empty means still a draft
 }
+export interface Photo {
+  src: string;
+  alt: string;
+  credit: string;
+  license: string;
+  licenseUrl: string;
+  page: string; // where the photo came from
+  note?: string; // shown with the credit when the picture needs explaining
+}

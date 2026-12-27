@@ -34,9 +34,9 @@ export function Collection() {
       <ul className="grid">
         {shown.map((a) => p.collected.includes(a.id) ? (
           <li key={a.id}><button className="mini plate" style={plate(a)} onClick={() => go('animal', a.id)}>
-            <AnimalArt animal={a} /><span className="small">Plate {number(a)}</span><strong>{a.name}</strong></button></li>
+            <AnimalArt animal={a} decorative /><span className="small">Plate {number(a)}</span><strong>{a.name}</strong></button></li>
         ) : (
-          <li key={a.id} className="mini locked"><AnimalArt animal={a} hidden /><span className="small"><Icon name="lock" size={14} /> Plate {number(a)}</span><strong>{a.group}</strong></li>
+          <li key={a.id} className="mini locked"><span className="art unseen"><Icon name="lock" size={24} /></span><span className="small">Plate {number(a)}</span><strong>{a.group}</strong></li>
         ))}
       </ul>
     </div>

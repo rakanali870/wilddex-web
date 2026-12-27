@@ -1,13 +1,5 @@
-import type { Question } from '../../lib/types';
+import type { Photo, Question } from '../../lib/types';
 
-export interface Photo {
-  src: string;
-  alt: string;
-  credit: string;
-  license: string;
-  licenseUrl: string;
-  page: string; // where the photo came from
-}
 export interface Mission {
   id: string; // permanent: saved progress will depend on it
   animal: string;

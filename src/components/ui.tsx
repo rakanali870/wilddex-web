@@ -1,6 +1,7 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
-import type { Animal, Iucn } from '../lib/types';
+import type { Animal, Iucn, Photo } from '../lib/types';
 import { animals } from '../data/animals';
+import { photos } from '../data/photos';
 import { AnimalArt } from './AnimalArt';
 
 export const statusName: Record<Iucn, string> = {
@@ -36,6 +37,11 @@ export const Bar = ({ value, max, label }: { value: number; max: number; label: 
 
 export const Status = ({ code }: { code: Iucn }) => <span className={`status ${code}`}>{statusName[code]}</span>;
 
+/** Who took a photo and under which license. The licenses require this wherever a photo is the main picture. */
+export const Credit = ({ photo }: { photo: Photo }) => (
+  <>{photo.note} Photo: <a href={photo.page} target="_blank" rel="noreferrer">{photo.credit}</a>, <a href={photo.licenseUrl} target="_blank" rel="noreferrer">{photo.license}</a>, cropped</>
+);
+
 /** The full-size animal card. */
 export const BigCard = ({ animal }: { animal: Animal }) => (
   <article className="card plate" style={plate(animal)}>
@@ -45,6 +51,7 @@ export const BigCard = ({ animal }: { animal: Animal }) => (
       <h2>{animal.name}</h2>
       <em>{animal.latin}</em>
       <Status code={animal.iucn} />
+      <p className="credit"><Credit photo={photos[animal.id]} /></p>
     </div>
   </article>
 );

@@ -30,7 +30,8 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 | `src/lib/store.tsx` | Shares progress with every screen and notices a new day |
 | `src/lib/season.ts`, `src/seasons.css` | Pick the season and its colors and decoration |
 | `src/lib/router.ts` | Gives every screen an address |
-| `src/components/` | Drawings, quiz and shared pieces |
+| `src/data/photos/` | One photo per daily animal, with credits in `index.ts` |
+| `src/components/` | Quiz and shared pieces |
 | `src/screens/` | One file per screen |
 | `scripts/sw.template.js` | Offline support |
 
@@ -65,9 +66,9 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 | Decision | Why |
 |---|---|
 | Colors and fonts from your prototype | You already chose that look, so the app stays yours |
-| Drawings made in code, not photos | No licensing or credits, tiny files, sharp at any size, works offline |
+| Real photos of the animals (December 27, 2026), replacing drawings made in code | The drawings looked childish, and people should see the real animal. All are openly licensed, credited on the card, cropped to 3:2 and about 2 MB together, so they still work offline |
 | One color per animal | Makes each card recognizable. A test checks that text on it stays readable |
-| Backdrop hints at habitat | Waves, peaks or hills give context without more text |
+| Locked animals show a lock, not a photo | Keeps the surprise without a distorted silhouette |
 | One phone-width column | Most use will be on phones, and one layout is easier to maintain |
 | Main button fixed at the bottom in lessons | Easy to reach with a thumb, and it never scrolls away |
 | No tabs during a lesson | Keeps attention on one thing |
@@ -137,7 +138,7 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 - 32 of 50 species have facts written from general knowledge and not yet checked against sources.
 - The other 18 were checked using extracts shown in search results, not by reading each page in full. Only their main claims were checked.
 - Conservation statuses change. Each card links to a Red List search.
-- Drawings are stylized and not for identification.
+- Photos show one individual each and are not for identification. Their species names come from Wikimedia Commons.
 - Progress doesn't move between devices by itself. Use the backup.
 - Lessons are in English only.
 
@@ -149,7 +150,7 @@ Decided December 26, 2026. The first mission is built and saved (December 27, 20
 |---|---|---|
 | Missions are the main activity, daily animals the second | The goal is now to get people outside to notice behavior | One animal a day as the whole app |
 | Missions sit beside the daily animals | Nobody loses content or progress | |
-| Mission photos, with credit and license | People need to know what the real animal looks like outside | "Drawings, not photos." Daily animals keep their drawings |
+| Mission photos, with credit and license | People need to know what the real animal looks like outside | "Drawings, not photos." |
 | One forgiven missed day a week, always shown | One busy day shouldn't end a habit, and an unexplained streak looks like a bug | "No streak freeze" |
 | "Didn't see it" can still finish a mission | Wildlife doesn't appear on demand, so honesty must not cost progress | |
 | Missions give no XP | The app can't verify a sighting, and points would reward tapping | |

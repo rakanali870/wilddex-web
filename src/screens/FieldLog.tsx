@@ -47,7 +47,7 @@ export function FieldLog({ id }: { id: string }) {
       <ul className="sightings">
         {list.map((s) => { const a = animalById(s.animalId); if (!a) return null; return (
           <li key={s.id}>
-            <span className="thumb plate" style={plate(a)}><AnimalArt animal={a} /></span>
+            <span className="thumb plate" style={plate(a)}><AnimalArt animal={a} decorative /></span>
             <div><strong>{a.name}</strong><span className="muted">{niceDay(s.day)}</span>{s.note && <p>{s.note}</p>}</div>
             <button className="text" onBlur={() => setAsking(null)} onClick={() => {
               if (asking !== s.id) return setAsking(s.id);

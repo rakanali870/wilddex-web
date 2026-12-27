@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { drawings } from '../components/drawings';
+import { photos } from '../data/photos';
 import { animals } from '../data/animals';
 import { badges } from './badges';
 import { checkpointDue, completeLesson, dayKey, daysBetween, finishMission, isClockBehind, isDoneToday, level, liveStreak, markSpotted, newProgress, passCheckpoint, setMissionRun, todaysAnimal, type Progress } from './progress';
@@ -181,7 +181,15 @@ describe('animal content', () => {
     expect(new Set(animals.map((a) => a.id)).size).toBe(50);
     expect(new Set(animals.map((a) => a.name)).size).toBe(50);
   });
-  it('has a drawing for every animal', () => expect(animals.filter((a) => !drawings[a.id])).toEqual([]));
+  it('has a credited photo for every animal', () => {
+    expect(Object.keys(photos).sort()).toEqual(animals.map((a) => a.id).sort());
+    for (const p of Object.values(photos)) {
+      for (const text of [p.src, p.alt, p.credit]) expect(text).toBeTruthy();
+      // Only licenses that allow reuse and cropping: no "NC" or "ND".
+      expect(p.license).toMatch(/^(CC0|CC BY(-SA)? [\d.]+( de)?|Public domain)$/);
+      for (const url of [p.page, p.licenseUrl]) expect(url).toMatch(/^https:\/\//);
+    }
+  });
   it.each(animals.map((a) => [a.id, a] as const))('%s is complete', (id, a) => {
     expect(id).toMatch(/^[a-z]+(-[a-z]+)*$/);
     expect(a.lessons).toHaveLength(3);

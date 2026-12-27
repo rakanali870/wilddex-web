@@ -38,6 +38,8 @@ First five unchecked animals, reviewed December 26, 2026 against pages that were
 
 The IUCN Red List pages were not opened, so every conservation status here rests on other sites.
 
+**Photo to replace: Volta's Electric Eel.** The only photo confirmed as this species is of a preserved museum specimen. The app shows a live electric eel labeled *E. electricus* on Wikimedia Commons, and its caption says the exact species isn't confirmed.
+
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered
 - [ ] **Peacock Mantis Shrimp** (*Odontodactylus scyllarus*), listed here as Not Evaluated

@@ -1,19 +1,19 @@
 import { useEffect, useRef, useState, type MouseEvent } from 'react';
 import { IdeaDeck } from '../components/Ideas';
 import { DOUBLE_TAP_MS, Quiz } from '../components/Quiz';
-import { Icon, Title } from '../components/ui';
+import { Credit, Icon, Title } from '../components/ui';
 import { missionById } from '../data/missions';
-import type { Photo } from '../data/missions/types';
 import { withLead } from '../lib/ideas';
 import { finishMission, markSpotted, setMissionRun, type MissionRun } from '../lib/progress';
 import { shuffle } from '../lib/questions';
 import { go } from '../lib/router';
 import { useStore } from '../lib/store';
+import type { Photo } from '../lib/types';
 
 const Figure = ({ photo }: { photo: Photo }) => (
   <figure className="photo">
     <img src={photo.src} alt={photo.alt} />
-    <figcaption>Photo: <a href={photo.page} target="_blank" rel="noreferrer">{photo.credit}</a>, <a href={photo.licenseUrl} target="_blank" rel="noreferrer">{photo.license}</a>, cropped</figcaption>
+    <figcaption><Credit photo={photo} /></figcaption>
   </figure>
 );
 

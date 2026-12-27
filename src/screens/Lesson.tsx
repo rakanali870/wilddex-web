@@ -2,8 +2,9 @@ import { useEffect, useMemo, useState } from 'react';
 import { AnimalArt } from '../components/AnimalArt';
 import { Quiz, type Result } from '../components/Quiz';
 import { IdeaDeck } from '../components/Ideas';
-import { BigCard, Icon, plate, statusName, Title } from '../components/ui';
+import { BigCard, Credit, Icon, plate, statusName, Title } from '../components/ui';
 import { animalById, animals } from '../data/animals';
+import { photos } from '../data/photos';
 import { animalIdeas } from '../lib/ideas';
 import { completeLesson, isDoneToday, liveStreak, todaysAnimal } from '../lib/progress';
 import { lessonQuiz, noteAnswers } from '../lib/questions';
@@ -62,7 +63,7 @@ export function Lesson({ id }: { id: string }) {
       </div>
       {quiz ? <Quiz questions={questions} onDone={finish} /> : (
         <IdeaDeck ideas={animalIdeas(animal, statusName[animal.iucn])} end="Start quiz" onEnd={() => setQuiz(true)}>
-          <div className="strip plate" style={plate(animal)}><AnimalArt animal={animal} /></div>
+          <figure className="photo"><div className="strip plate" style={plate(animal)}><AnimalArt animal={animal} /></div><figcaption><Credit photo={photos[animal.id]} /></figcaption></figure>
         </IdeaDeck>
       )}
     </div>
