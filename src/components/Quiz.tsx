@@ -5,8 +5,8 @@ import { Icon } from './ui';
 /** Missions aren't about one of the 50 animals, so `animal` is optional here. */
 type Item = Omit<Asked, 'animal'> & Partial<Pick<Asked, 'animal'>>;
 
-const DOUBLE_TAP_MS = 600;
-export interface Result { key: string; right: boolean }
+export const DOUBLE_TAP_MS = 600;
+export interface Result { key: string; right: boolean; picked: string }
 
 /** Shows questions one at a time. Used by lessons, checkpoints and practice. */
 export function Quiz({ questions, onDone, showAnimal = false }: {
@@ -24,10 +24,11 @@ export function Quiz({ questions, onDone, showAnimal = false }: {
   const right = picked === question.correct;
 
   function next(tappedAt: number) {
+    if (!picked) return;
     if (!checked) {
       checkedAt.current = tappedAt;
       setChecked(true);
-      setResults([...results, { key, right }]);
+      setResults([...results, { key, right, picked }]);
     } else if (tappedAt - checkedAt.current < DOUBLE_TAP_MS) {
       return; // the second half of a double-tap on Check must not skip the explanation. Tap times, not clock time, so a slow phone can't defeat it
     } else if (index + 1 < questions.length) {

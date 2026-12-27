@@ -143,7 +143,7 @@ Claude wrote the code, lessons, quizzes and drawings in Anthropic's cloud worksp
 
 ## 9. Missions update
 
-Decided December 26, 2026. The first mission is built. Saving, the path and checkpoints come next.
+Decided December 26, 2026. The first mission is built and saved (December 27, 2026). The path and checkpoints come next.
 
 | Decision | Why | Replaces |
 |---|---|---|
@@ -162,3 +162,7 @@ Decided December 26, 2026. The first mission is built. Saving, the path and chec
 | Titles use fonts already on the device | Suits the field guide look and downloads nothing. They vary slightly between phones | Bricolage Grotesque, now removed |
 | Three Claude Code agents (plan, build, review) run one at a time, with checks that block finishing while tests fail | Catches mistakes without the much higher token cost of agent teams. Setup is in `.claude/` | |
 | Mission days are stored apart from `lastDay` | `lastDay` also locks the daily animal, so sharing it would let a mission use up that day's animal | |
+| A mission saves the current run and the finished result separately | Replaying a mission can't erase its finished card | |
+| Once spotted, a mission stays spotted. There is no undo for a mistaken tap yet | A later walk without a sighting doesn't cancel an earlier one. Undo was left out to keep this step small | |
+| "Try again later" goes to Today, which shows "Continue mission" | The player is heading outside, and Today is where they come back | "Try again later" returned to the find screen |
+| Damaged mission data is repaired or dropped by itself | One bad mission must not cost the player the rest of the save | |

@@ -16,6 +16,16 @@ export interface Progress {
   missed: string[]; // questions to practice, as "animal-id:question-number"
   sightings: Sighting[];
   practiced: number; // practice questions answered
+  missions: Record<string, MissionRecord>; // the key is the mission id
+}
+
+export const missionSteps = ['learn', 'find', 'tips', 'answer'] as const;
+export interface MissionRun { step: (typeof missionSteps)[number]; seen: boolean }
+export interface MissionResult { spotted: boolean; choice: string; right: boolean }
+/** Kept apart so replaying a mission can't erase its finished card. */
+export interface MissionRecord {
+  run: MissionRun | null; // where the player is now
+  result: MissionResult | null; // the finished card
 }
 
 export interface Sighting {
@@ -36,7 +46,7 @@ export const CHECKPOINT_PASS = 4;
 export const newProgress = (): Progress => ({
   version: 1, xp: 0, streak: 0, bestStreak: 0, lastDay: null, lastAnimalId: null,
   collected: [], days: [], correct: 0, answered: 0, checkpointsPassed: 0,
-  missed: [], sightings: [], practiced: 0,
+  missed: [], sightings: [], practiced: 0, missions: {},
 });
 
 export function dayKey(d: Date): string {
@@ -106,4 +116,28 @@ export function passCheckpoint(p: Progress): Progress {
   return checkpointDue(p)
     ? { ...p, xp: p.xp + XP_CHECKPOINT, checkpointsPassed: p.checkpointsPassed + 1 }
     : p;
+}
+
+const withMission = (p: Progress, id: string, record: MissionRecord): Progress => ({ ...p, missions: { ...p.missions, [id]: record } });
+
+/** Moves the player to a step of a mission. An earlier result is kept. */
+export function setMissionRun(p: Progress, id: string, run: MissionRun): Progress {
+  const old = p.missions[id];
+  if (old?.run?.step === run.step && old.run.seen === run.seen) return p;
+  return withMission(p, id, { run, result: old?.result ?? null });
+}
+
+/** Records the answer. Only works at the answer step, so a second "Finish" changes nothing. Gives no XP. */
+export function finishMission(p: Progress, id: string, choice: string, right: boolean): Progress {
+  const old = p.missions[id];
+  if (old?.run?.step !== 'answer') return p;
+  // Once spotted, always spotted, even if a replay ends in "Didn't see it".
+  return withMission(p, id, { run: null, result: { spotted: old.run.seen || old.result?.spotted === true, choice, right } });
+}
+
+/** Turns a finished "Still to spot" mission into "Spotted". */
+export function markSpotted(p: Progress, id: string): Progress {
+  const old = p.missions[id];
+  if (!old?.result || old.result.spotted) return p;
+  return withMission(p, id, { ...old, result: { ...old.result, spotted: true } });
 }

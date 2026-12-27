@@ -1,6 +1,7 @@
 import { useState, type ChangeEvent } from 'react';
 import { Bar, Confirm, Icon, statusName, Title } from '../components/ui';
 import { animals } from '../data/animals';
+import { missions } from '../data/missions';
 import { badges } from '../lib/badges';
 import { level, liveStreak, newProgress, type Progress } from '../lib/progress';
 import { go } from '../lib/router';
@@ -41,7 +42,10 @@ export function ProgressScreen() {
     setMessage(''); setErasing(false);
     setBackup(next);
   }
-  const size = (x: Progress) => `${x.collected.length} ${x.collected.length === 1 ? 'animal' : 'animals'}, ${x.xp} XP`;
+  const size = (x: Progress) => {
+    const finished = missions.filter((m) => x.missions[m.id]?.result).length;
+    return `${x.collected.length} ${x.collected.length === 1 ? 'animal' : 'animals'}, ${finished} finished ${finished === 1 ? 'mission' : 'missions'}, ${x.xp} XP`;
+  };
   return (
     <div className="stack">
       <div><Title>Progress</Title><p className="muted">Level {level(p)}</p></div>

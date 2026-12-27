@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { drawings } from '../components/drawings';
 import { animals } from '../data/animals';
 import { badges } from './badges';
-import { checkpointDue, completeLesson, dayKey, daysBetween, isClockBehind, isDoneToday, level, liveStreak, newProgress, passCheckpoint, todaysAnimal, type Progress } from './progress';
+import { checkpointDue, completeLesson, dayKey, daysBetween, finishMission, isClockBehind, isDoneToday, level, liveStreak, markSpotted, newProgress, passCheckpoint, setMissionRun, todaysAnimal, type Progress } from './progress';
 import { ask, noteAnswers, practiceQuiz } from './questions';
 import { parseProgress, parseText } from './storage';
 
@@ -110,6 +110,61 @@ describe('saved progress', () => {
     const p = parseProgress({ version: 1, collected: ['okapi', 'okapi', 5], xp: 'lots', streak: -4, lastDay: 'yesterday', sightings: [{}, null] })!;
     expect([p.collected, p.xp, p.streak, p.lastDay, p.sightings]).toEqual([['okapi'], 0, 0, null, []]);
   });
+});
+
+describe('missions', () => {
+  const finish = (p: Progress, seen: boolean) => finishMission(setMissionRun(p, 'm', { step: 'answer', seen }), 'm', 'A', true);
+
+  it('loads an old save with every value unchanged and no missions', () => {
+    const old = {
+      version: 1, xp: 110, streak: 2, bestStreak: 4, lastDay: '2026-12-26', lastAnimalId: 'red-panda',
+      collected: ['okapi', 'red-panda'], days: ['2026-12-25', '2026-12-26'], correct: 6, answered: 6, checkpointsPassed: 0,
+      missed: ['okapi:1'], sightings: [{ id: 's1', animalId: 'okapi', day: '2026-12-26', note: 'At the zoo' }], practiced: 5,
+    };
+    expect(parseText(JSON.stringify(old))).toEqual({ ...old, missions: {} });
+  });
+  it('keeps a run and a result through a save and load', () => {
+    const p = setMissionRun(finish(play(january(2)), true), 'm', { step: 'find', seen: false });
+    expect(p.missions.m).toEqual({ run: { step: 'find', seen: false }, result: { spotted: true, choice: 'A', right: true } });
+    expect(parseText(JSON.stringify(p))).toEqual(p);
+  });
+  it('repairs damaged missions and keeps the rest of the save', () => {
+    const p = play(january(2));
+    for (const missions of [null, 'x', 5, []]) expect(parseProgress({ ...p, missions })).toEqual(p);
+    const missions = {
+      badRun: { run: { step: 'fly', seen: true }, result: { spotted: true, choice: 'A', right: true } },
+      badSeen: { run: { step: 'find', seen: 'yes' }, result: { spotted: false } },
+      badResult: { run: { step: 'tips', seen: false }, result: { spotted: 'yes', choice: 'A', right: true } },
+      neither: { run: null, result: {} },
+      notARecord: 7,
+    };
+    expect(parseProgress({ ...p, missions })).toEqual({ ...p, missions: {
+      badRun: { run: null, result: { spotted: true, choice: 'A', right: true } },
+      badSeen: { run: null, result: { spotted: false, choice: '', right: false } },
+      badResult: { run: { step: 'tips', seen: false }, result: null },
+    } });
+  });
+  it('finishes once, without touching XP, the streak or lesson days', () => {
+    const p = play(january(2));
+    const done = finish(p, false);
+    expect(done).toEqual({ ...p, missions: { m: { run: null, result: { spotted: false, choice: 'A', right: true } } } });
+    expect(finishMission(done, 'm', 'B', false)).toBe(done);
+    for (const step of ['learn', 'find', 'tips'] as const) {
+      const early = setMissionRun(p, 'm', { step, seen: true });
+      expect(finishMission(early, 'm', 'A', true), step).toBe(early);
+    }
+  });
+  it('stays spotted when a replay ends in "Didn\'t see it"', () => {
+    expect(finish(finish(newProgress(), true), false).missions.m.result?.spotted).toBe(true);
+  });
+  it('marks only a finished mission that is still to spot', () => {
+    const started = setMissionRun(newProgress(), 'm', { step: 'find', seen: false });
+    const spotted = finish(newProgress(), true);
+    for (const p of [newProgress(), started, spotted]) expect(markSpotted(p, 'm')).toBe(p);
+    const unspotted = finish(newProgress(), false);
+    expect(markSpotted(unspotted, 'm').missions.m.result).toEqual({ spotted: true, choice: 'A', right: true });
+  });
+  it('starts empty in a new or erased save', () => expect(newProgress().missions).toEqual({}));
 });
 
 describe('badges', () => {

@@ -1,16 +1,16 @@
 # Step 2 spec: saved progress for missions
 
-**Status: waiting for Rakan's review. Nothing here is built.** Written by `architect-designer` on December 26, 2026.
+**Status: Approved December 27, 2026. Built.** Written by `architect-designer` on December 26, 2026.
 
 ## Goal
 A mission survives a page reload, remembers whether the animal was seen and the answer, and can move from "Still to spot" to "Spotted."
 
 **Out of scope:** XP, `streak`, `lastDay`, `days`, mission dates, path, collection, checkpoints, home redesign, field notes, and remembering which lesson card was open.
 
-## Questions for Rakan
-1. **"Try again later":** go to Today (recommended), or keep returning to the find screen?
-2. **Replays:** once spotted, does a mission stay spotted even if a replay ends with "Didn't see it"? Recommended: yes.
-3. **Mistaken taps:** "I saw it" can't be undone except by erasing everything. Accept that for now (recommended), or add an undo?
+## Decisions
+1. **"Try again later"** goes to Today. The mission stays at the find step, so Today shows "Continue mission."
+2. **Replays:** once spotted, a mission stays spotted, even if a replay ends with "Didn't see it."
+3. **Mistaken taps:** there is no undo for a mistaken "I saw it" for now.
 
 ## Saved data
 `version` stays 1. One new field, `missions`, starts as `{}`:

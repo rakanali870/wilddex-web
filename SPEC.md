@@ -1,8 +1,8 @@
 # WildDex spec
 
-Updated December 26, 2026. This replaces the "one animal a day" spec, which is kept in the first Git commit.
+Updated December 27, 2026. This replaces the "one animal a day" spec, which is kept in the first Git commit.
 
-**Status:** the daily animals are built. The first outdoor mission is built but not saved yet. The build order is in `docs/NEXT_STEPS.md`.
+**Status:** the daily animals are built. The first outdoor mission is built and saved. The build order is in `docs/NEXT_STEPS.md`.
 
 ## Goal
 Teach curious beginners one animal behavior at a time, then send them outside to spot it.
@@ -30,6 +30,9 @@ Teach curious beginners one animal behavior at a time, then send them outside to
 
 ### 2. Saved progress
 Saved on the device. Reset asks first.
+- A mission remembers its step, whether the animal was seen, and the answer.
+- "Try again later" goes to Today, which then shows "Continue mission."
+- Once spotted, a mission stays spotted, even if a replay ends in "Didn't see it." There is no undo yet.
 
 ### 3. Path
 Two units of five missions each. Finishing a mission unlocks the next.

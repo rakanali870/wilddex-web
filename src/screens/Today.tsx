@@ -11,6 +11,7 @@ export function Today() {
   const animal = todaysAnimal(p, animals, today);
   const done = isDoneToday(p, today);
   const mission = missions[0];
+  const { run, result } = p.missions[mission.id] ?? { run: null, result: null };
   const behind = isClockBehind(p, today);
   const due = checkpointDue(p);
   const streak = liveStreak(p, today);
@@ -32,8 +33,9 @@ export function Today() {
         <div>
           <p className="kicker">Outdoor mission: {mission.animal}</p>
           <h2>{mission.behavior}</h2>
-          <p>A two-minute lesson, then go outside and look for it.</p>
-          <button className="button" onClick={() => go('mission', mission.id)}>Start mission</button>
+          {result && <p><strong>{result.spotted ? 'Spotted' : 'Still to spot'}</strong></p>}
+          {run ? <p>Pick up where you left off.</p> : !result && <p>A two-minute lesson, then go outside and look for it.</p>}
+          <button className="button" onClick={() => go('mission', mission.id)}>{run ? 'Continue mission' : result ? 'View mission' : 'Start mission'}</button>
         </div>
       </section>
       <h2>{behind ? 'Your latest animal' : done ? 'Collected today' : p.collected.length ? 'Today’s animal' : 'Meet your first animal'}</h2>
