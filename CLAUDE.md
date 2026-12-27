@@ -31,4 +31,6 @@ Agents cost extra tokens. For a small change, work directly. For an approved bui
 2. `builder` implements it.
 3. `reviewer` checks it. Send confirmed defects to `builder`, for two rounds at most, then report what is left.
 
+`playtester` uses the built app like a person would. Run it only when Rakan asks, or after a finished step that changes screens. Its opinions are for Rakan to decide on, not defects to fix.
+
 Run them one at a time. If agents ever need to edit at the same time, give each its own worktree. The main session commits, and Rakan approves each step.

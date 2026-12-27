@@ -162,6 +162,7 @@ Decided December 26, 2026. The first mission is built and saved (December 27, 20
 | A field guide look: serif titles, flat buttons, muted plates, calmer wording | The first look read as a children's game, and the app is for all ages | Bold rounded titles, raised buttons, bright cards |
 | Titles use fonts already on the device | Suits the field guide look and downloads nothing. They vary slightly between phones | Bricolage Grotesque, now removed |
 | Three Claude Code agents (plan, build, review) run one at a time, with checks that block finishing while tests fail | Catches mistakes without the much higher token cost of agent teams. Setup is in `.claude/` | |
+| A fourth agent, `playtester`, taps through the built app with `.claude/tools/play.mjs` | It catches problems that code review misses. The tool drives the Edge browser already on the computer, so the app gains no package. Its opinions never replace trying the app with people | |
 | Mission days are stored apart from `lastDay` | `lastDay` also locks the daily animal, so sharing it would let a mission use up that day's animal | |
 | A mission saves the current run and the finished result separately | Replaying a mission can't erase its finished card | |
 | Once spotted, a mission stays spotted. There is no undo for a mistaken tap yet | A later walk without a sighting doesn't cancel an earlier one. Undo was left out to keep this step small | |
