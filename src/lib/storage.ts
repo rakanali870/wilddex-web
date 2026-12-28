@@ -23,7 +23,8 @@ function missionRecords(v: unknown): Record<string, MissionRecord> {
   return Object.fromEntries(Object.entries(v)
     .map(([id, v]): [string, MissionRecord] => {
       const m = isObject(v) ? v : {};
-      return [id, { run: missionRun(m.run), result: missionResult(m.result), ...(isDay(m.missedOn) && { missedOn: m.missedOn }) }];
+      // Saves from December 2026 may hold `missedOn`, from when a wrong answer closed the question for a day. It is dropped here.
+      return [id, { run: missionRun(m.run), result: missionResult(m.result) }];
     })
     .filter(([, m]) => m.run || m.result));
 }

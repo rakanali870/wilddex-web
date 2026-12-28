@@ -20,7 +20,10 @@ export function Quiz({ questions, onDone, onCheck, wrongEnd = 'Finish', showAnim
   const [results, setResults] = useState<Result[]>([]);
   const checkedAt = useRef(0);
   const heading = useRef<HTMLHeadingElement>(null);
+  const feedback = useRef<HTMLDivElement>(null);
   useEffect(() => { heading.current?.focus({ preventScroll: true }); scrollTo(0, 0); }, [index]);
+  // On a phone the explanation can sit behind the button, so bring it into view.
+  useEffect(() => { if (checked) feedback.current?.scrollIntoView({ block: 'nearest' }); }, [checked]);
 
   const { question, options, key, animal } = questions[index];
   const right = picked === question.correct;
@@ -55,7 +58,7 @@ export function Quiz({ questions, onDone, onCheck, wrongEnd = 'Finish', showAnim
         })}
       </div>
       <div aria-live="polite">
-        {checked && <div className={`feedback ${right ? 'good' : 'bad'}`}><strong>{right ? 'Correct' : 'Not quite'}</strong><p>{question.explanation}</p></div>}
+        {checked && <div ref={feedback} className={`feedback ${right ? 'good' : 'bad'}`}><strong>{right ? 'Correct' : 'Not quite'}</strong><p>{question.explanation}</p></div>}
       </div>
       <div className="dock"><button className="button" disabled={!picked} onClick={(e) => next(e.timeStamp)}>{!checked ? 'Check' : index + 1 < questions.length ? 'Next question' : questions.length > 1 ? 'See results' : right ? 'Finish' : wrongEnd}</button></div>
     </div>

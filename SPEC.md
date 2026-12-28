@@ -24,7 +24,7 @@ Teach curious beginners one animal behavior at a time, then send them outside to
 - What to look for, where and when, plus a safety and distance note.
 - Two buttons: "I saw it" and "Didn't see it."
 - One question, with an explanation after every answer.
-- A right answer finishes the mission. A wrong answer returns it to the first lesson card, and the question stays closed until the next day. A sighting is kept.
+- A right answer finishes the mission. A wrong answer shows the explanation, then returns to the first lesson card. The player can try again right away, and a sighting is kept.
 - "Didn't see it" shows tips, then offers "Try again later" or "Answer and continue."
 - "Answer and continue" asks a question that can be answered from the lesson, never one about what the player saw. After a right answer, the mission counts as finished and its card says "Still to spot."
 - A "Still to spot" card can be updated later without redoing the lesson.
@@ -54,7 +54,7 @@ Each finished mission fills in one card.
 - The app shows when a rest day was used, so the streak doesn't look like a bug.
 
 ### 7. Home
-The next mission comes first, then streak and progress. New users get a short intro. Phone-friendly, readable and accessible.
+The next mission comes first, titled with a question about the behavior, such as "How does a squirrel find buried food?" The daily animal is a smaller second card, then streak and progress. Once the mission is finished, the daily animal's button becomes the main one. New users get a short intro. Phone-friendly, readable and accessible.
 
 ### 8. Seasonal look
 - The app's colors and decoration follow the season on the device's date: winter is December to February, spring March to May, summer June to August, fall September to November.
@@ -63,7 +63,7 @@ The next mission comes first, then streak and progress. New users get a short in
 - Decoration stays close to the background color, never blocks taps, follows dark mode, and stops moving when the device asks for reduced motion.
 
 ### 9. Safety
-**Status: proposed December 27, 2026. Not approved or built.**
+**Status: approved December 28, 2026. Not built yet.** It starts on the squirrel mission. Anything marked NEEDS REVIEW stays out of the app, which shows only what the official source supports.
 
 - Every mission says how to watch without disturbing the animal, and lists signs you're too close.
 - Every mission has a "Something's wrong" button on all of its steps. It opens one shared safety screen, which works offline and never changes the mission's progress.
@@ -110,7 +110,7 @@ watchReview: Review; // separate, so one unverified line doesn't mark the whole 
 - **Distance:** the only number found is 50 yards, for watching a fawn or rabbit. It isn't a general rule.
 
 ### 10. Auto location
-**Status: proposed December 28, 2026. Not approved or built.** This replaces any earlier "No GPS" rule, including version 1.0's "never asks for or stores location."
+**Status: postponed by Rakan on December 28, 2026. Don't build it.** If it is ever built, this replaces any earlier "No GPS" rule, including version 1.0's "never asks for or stores location."
 
 It needs the region picker and default path from local missions, which this spec doesn't describe yet.
 

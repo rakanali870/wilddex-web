@@ -1,8 +1,8 @@
 import { AnimalArt } from '../components/AnimalArt';
-import { Bar, BigCard, Icon, niceDay, plate, Title } from '../components/ui';
+import { Bar, Icon, niceDay, plate, Title } from '../components/ui';
 import { missions } from '../data/missions';
 import { animalById, animals } from '../data/animals';
-import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isClockBehind, isDoneToday, isQuestionClosed, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
+import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isClockBehind, isDoneToday, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
 import { go } from '../lib/router';
 import { devTools, useStore } from '../lib/store';
 
@@ -12,6 +12,7 @@ export function Today() {
   const done = isDoneToday(p, today);
   const mission = missions[0];
   const { run, result } = p.missions[mission.id] ?? { run: null, result: null };
+  const missionOpen = run !== null || !result; // it leads until it is finished, then the daily animal does
   const behind = isClockBehind(p, today);
   const due = checkpointDue(p);
   const streak = liveStreak(p, today);
@@ -32,28 +33,35 @@ export function Today() {
         <img src={mission.photo.src} alt={mission.photo.alt} />
         <div>
           <p className="kicker">Outdoor mission: {mission.animal}</p>
-          <h2>{mission.behavior}</h2>
+          <h2>{mission.asks}</h2>
           {result && <p><strong>{result.spotted ? 'Spotted' : 'Still to spot'}</strong></p>}
-          {run ? <p>{isQuestionClosed(p, mission.id, today) ? 'The question opens again tomorrow.' : 'Pick up where you left off.'}</p> : !result && <p>A two-minute lesson, then go outside and look for it.</p>}
-          <button className="button" onClick={() => go('mission', mission.id)}>{run ? 'Continue mission' : result ? 'View mission' : 'Start mission'}</button>
+          {run ? <p>Pick up where you left off.</p> : !result && <p>A two-minute lesson, then go outside and look for it.</p>}
+          <button className={missionOpen ? 'button' : 'button ghost'} onClick={() => go('mission', mission.id)}>{run ? 'Continue mission' : result ? 'View mission' : 'Start mission'}</button>
         </div>
       </section>
-      <h2>{behind ? 'Your latest animal' : done ? 'Collected today' : p.collected.length ? 'Today’s animal' : 'Meet your first animal'}</h2>
-      <BigCard animal={animal} />
-      {done ? (
-        <>
-          <p>{behind ? `Your device’s date is earlier than your last lesson (${niceDay(p.lastDay!)}). Your progress is safe. A new animal arrives the day after that date.` : `The ${animal.name} is in your collection. A new animal arrives tomorrow.`}</p>
-          <div className="pair">
-            <button className="button ghost" onClick={() => go('animal', animal.id)}>View card</button>
-            <button className="button" onClick={() => go('practice')}>Practice</button>
+      <section className="panel">
+        <div className="daily">
+          <span className="thumb plate" style={plate(animal)}><AnimalArt animal={animal} /></span>
+          <div>
+            <p className="kicker">{behind ? 'Your latest animal' : done ? 'Collected today' : p.collected.length ? 'Today’s animal' : 'Your first animal'}</p>
+            <h2>{animal.name}</h2>
           </div>
-        </>
-      ) : (
-        <>
-          <p>{missedDay ? 'Welcome back. Start a new streak with a short set of ideas and three questions.' : 'A few short ideas, three questions, about three minutes.'}</p>
-          <button className="button" onClick={() => go('lesson', animal.id)}>Start lesson</button>
-        </>
-      )}
+        </div>
+        {done ? (
+          <>
+            <p>{behind ? `Your device’s date is earlier than your last lesson (${niceDay(p.lastDay!)}). Your progress is safe. A new animal arrives the day after that date.` : `The ${animal.name} is in your collection. A new animal arrives tomorrow.`}</p>
+            <div className="pair">
+              <button className="button ghost" onClick={() => go('animal', animal.id)}>View card</button>
+              <button className="button ghost" onClick={() => go('practice')}>Practice</button>
+            </div>
+          </>
+        ) : (
+          <>
+            <p>{missedDay ? 'Welcome back. Start a new streak with a short set of ideas and three questions.' : 'A few short ideas, three questions, about three minutes.'}</p>
+            <button className={missionOpen ? 'button ghost' : 'button'} onClick={() => go('lesson', animal.id)}>Start lesson</button>
+          </>
+        )}
+      </section>
 
       {due && (
         <section className="panel due">

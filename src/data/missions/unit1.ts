@@ -8,6 +8,7 @@ const ccBy2 = { license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/l
 export const unit1: Mission[] = [
   {
     id: 'squirrel-buried-food', animal: 'Eastern Gray Squirrel', behavior: 'Finding buried food',
+    asks: 'How does a squirrel find buried food?',
     photo: {
       ...ccBy2, src: leaves, credit: 'Judy Gallagher',
       alt: 'A gray squirrel standing among dry brown leaves on the ground, its bushy tail raised behind it.',

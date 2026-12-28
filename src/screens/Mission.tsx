@@ -4,7 +4,7 @@ import { DOUBLE_TAP_MS, Quiz } from '../components/Quiz';
 import { Credit, Icon, Title } from '../components/ui';
 import { missionById } from '../data/missions';
 import { withLead } from '../lib/ideas';
-import { answerMission, isQuestionClosed, markSpotted, setMissionRun, type MissionRun } from '../lib/progress';
+import { answerMission, markSpotted, setMissionRun, type MissionRun } from '../lib/progress';
 import { shuffle } from '../lib/questions';
 import { go } from '../lib/router';
 import { useStore } from '../lib/store';
@@ -20,12 +20,14 @@ const Figure = ({ photo }: { photo: Photo }) => (
 /** Learn, find, answer. The step comes from the save, so a reload or a second tab shows the same place. */
 export function Mission({ id }: { id: string }) {
   const m = missionById(id);
-  const { progress, today, update } = useStore();
+  const { progress, update } = useStore();
   const { run, result } = progress.missions[id] ?? { run: null, result: null };
   // The answer is saved on "Check", which already moves the saved step. This keeps the explanation up until the player continues.
   const [explaining, setExplaining] = useState(false);
+  const [missed, setMissed] = useState(false); // answered wrong since opening this screen
   const step = explaining ? 'answer' : run ? run.step : result ? 'done' : 'learn';
-  const closed = isQuestionClosed(progress, id, today);
+  // After a wrong answer the lesson leads straight back to the question. A saved sighting means the same after a reload.
+  const retrying = missed || run?.seen === true;
   const status = useRef<HTMLParagraphElement>(null);
   const taps = useRef({ latest: 0, moved: -DOUBLE_TAP_MS });
   const [asked] = useState(() => m && [{ key: m.id, question: m.question, options: shuffle([m.question.correct, ...m.question.wrong]) }]);
@@ -52,9 +54,9 @@ export function Mission({ id }: { id: string }) {
         {step === 'learn' ? <Title quiet>{m.behavior}</Title> : <strong>{m.behavior}</strong>}
       </div>
 
-      {step === 'learn' && closed && <p className="muted">That answer wasn’t right. Read the lesson again, and the question opens tomorrow.</p>}
+      {step === 'learn' && retrying && <p className="muted">{run?.seen ? 'Your sighting is saved. ' : ''}Look through the lesson again, then try the question.</p>}
       {step === 'learn' && (
-        <IdeaDeck ideas={m.ideas.map((i) => ({ label: m.animal, title: i.title, ...withLead(i.text) }))} end="Go find it" onEnd={() => move('find')}>
+        <IdeaDeck ideas={m.ideas.map((i) => ({ label: m.animal, title: i.title, ...withLead(i.text) }))} end={retrying ? 'Try the question again' : 'Go find it'} onEnd={() => move(retrying ? 'answer' : 'find')}>
           <Figure photo={m.photo} />
         </IdeaDeck>
       )}
@@ -81,26 +83,18 @@ export function Mission({ id }: { id: string }) {
           <Title>Not every walk turns one up</Title>
           <p>Looking still counts. These can help next time:</p>
           <section className="idea"><ul className="points">{m.tips.map((t) => <li key={t}>{t}</li>)}</ul></section>
-          <p className="muted">{closed ? 'The question opens again tomorrow.' : 'You can also finish now with a question from the lesson, and keep looking later.'}</p>
+          <p className="muted">You can also finish now with a question from the lesson, and keep looking later.</p>
           <div className="dock stack tight">
             <button className="button" onClick={() => { move('find'); go('today'); }}>Try again later</button>
-            {!closed && <button className="button ghost" onClick={() => move('answer')}>Answer and continue</button>}
+            <button className="button ghost" onClick={() => move('answer')}>Answer and continue</button>
           </div>
         </>
       )}
 
-      {step === 'answer' && (explaining || !closed) && (
+      {step === 'answer' && (
         <Quiz questions={asked} wrongEnd="Back to the lesson"
-          onCheck={(r) => { setExplaining(true); update((p) => answerMission(p, id, r.picked, r.right, today)); }}
+          onCheck={(r) => { setExplaining(true); setMissed(!r.right); update((p) => answerMission(p, id, r.picked, r.right)); }}
           onDone={() => { moved(); setExplaining(false); }} />
-      )}
-
-      {step === 'answer' && !explaining && closed && (
-        <>
-          <Title>The question opens again tomorrow</Title>
-          <p>{run?.seen ? 'Your sighting is saved. ' : ''}Come back tomorrow to answer it and finish this mission.</p>
-          <button className="button" onClick={() => go('today')}>Back to Today</button>
-        </>
       )}
 
       {step === 'done' && result && (

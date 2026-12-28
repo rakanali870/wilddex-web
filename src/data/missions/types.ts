@@ -4,6 +4,7 @@ export interface Mission {
   id: string; // permanent: saved progress will depend on it
   animal: string;
   behavior: string;
+  asks: string; // the behavior as a question, used as the title on Today
   photo: Photo;
   lookForPhoto?: Photo; // shows the behavior itself
   ideas: { title: string; text: string }[]; // the two-minute lesson, one idea per card
