@@ -47,6 +47,8 @@ Started December 28, 2026. Every claim was matched to a quote from a page that w
 - **Arctic Tern:** Wikipedia gives about 48,700 km a year for the Netherlands terns, and the lesson says about 90,000 km (also listed above).
 - **Mimic Octopus:** National Geographic says Not Evaluated, and the app says Least Concern (also listed above). It has no Threats card, because the pages name no human threats.
 - **Kākāpō:** a page says it breeds every 2 to 5 years, and the lesson says 2 to 4.
+- **Peregrine Falcon:** the lesson and quiz give 320 km/h or more as fact. Wikipedia says some sources report it, but others say radar has never confirmed it, with 184 km/h the highest reliable reading.
+- **Wood Frog:** the app gives 4 to 8 cm. The pages give 5.1 to 7 cm and 3.5 to 7.6 cm.
 
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered

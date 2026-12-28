@@ -35,6 +35,23 @@ export const firstSeven: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'sunda-pangolin': {
+    cards: [
+      { topic: 'body', title: 'A keen nose and weak eyes', text: 'The Sunda pangolin has a sharp sense of smell but poor eyesight. It has no teeth, and its long, thin tongue is coated in sticky saliva. Thick, powerful claws dig into soil. The tail is prehensile, meaning it can grip, and it is used in climbing. Adults weigh up to 10 kg, and males are larger than females.' },
+      { topic: 'food', title: 'Built to feed on ants and termites', text: 'This pangolin has an extremely narrow diet built around ants and termites. Its claws tear into termite mounds, and its tongue, which can reach out about 25 cm, gathers the insects. By one estimate, an adult may eat about 70 million insects a year, which may help control their numbers. All that digging also helps let air into the soil.' },
+      { topic: 'behavior', title: 'Shy, mostly solitary and active at night', text: 'Sunda pangolins usually live alone, come out at night and behave timidly. They walk slowly on all fours, but when threatened they can move swiftly on their hind legs. They climb well and have been seen swimming. If curling into a ball fails to stop an attacker, a pangolin has a last resort: squirting a foul-smelling liquid.' },
+      { topic: 'family', title: 'Mothers raise the young alone', text: 'A female usually has one baby, rarely two, and only she seems to care for it. Newborns have soft scales that harden later. For about three months the mother stays in a much smaller area, foraging with her young. Mothers are extremely protective.' },
+      { topic: 'home', title: 'From forests to farmed land', text: 'Sunda pangolins live across much of Southeast Asia, in more than untouched forest. Their homes include regrown forest, scrub, open savanna, gardens and plantations of rubber or oil palm. They shelter in burrows that they dig or take over from earlier residents, and they spend time in trees.' },
+      { topic: 'threats', title: 'Poaching drives a rapid decline', text: 'Illegal international trade has caused this critically endangered species to decline rapidly. People hunt it for its scales, skin and meat. Habitat loss adds to the pressure. In Singapore, lost habitat and collisions with vehicles are the main dangers. Besides people, its main predators are tigers and clouded leopards.' },
+      { topic: 'people', title: 'Prized for scales, hard to study', text: 'People have used pangolins in medicine, clothing and charms. Some scales are made into rings believed to protect against rheumatic fever. Helping the animals is difficult: they are hard to study in the wild, and their strict diet makes rehabilitation (nursing them back to health) a challenge. Conservation work includes a national action plan and a mapped record of sightings, rescues and road deaths.' },
+    ],
+    recap: ['Smell guides a toothless hunter with a very long tongue.', 'Ants and termites are its specialty.', 'Mostly solitary, active at night and able to climb.', 'Mothers alone seem to care for the young.', 'Illegal trade and habitat loss have driven its decline.'],
+    sources: [
+      { title: 'Wikipedia: Sunda pangolin', url: 'https://en.wikipedia.org/wiki/Sunda_pangolin', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Manis javanica', url: 'https://animaldiversity.org/accounts/Manis_javanica/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'arctic-tern': {
     cards: [
       { topic: 'body', title: 'A light seabird with a forked tail', text: 'An Arctic tern weighs only about 100 g. It has long, narrow wings and a deeply forked tail. In the breeding season it is mainly gray and white, with a black cap, white cheeks and a blood-red bill and feet. Its legs are so short that it seems to crouch when standing. Males and females look similar.' },

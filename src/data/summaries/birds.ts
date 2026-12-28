@@ -19,4 +19,21 @@ export const birds: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'peregrine-falcon': {
+    cards: [
+      { topic: 'body', title: 'Long wings and a dark head', text: 'The peregrine is a large falcon, roughly the size of a crow in North America. It has long, tapered wings and a slim, short tail. The back is blue-gray, the pale underside is striped with bars, and the head is black. Females are larger than males. Size and color vary considerably among the 19 regional forms, called subspecies.' },
+      { topic: 'food', title: 'A hunter of many birds', text: 'Birds make up nearly all of a peregrine’s prey. Pigeons and doves are especially important, but the menu ranges from tiny hummingbirds to sandhill cranes of about 3 kg. Worldwide, an estimated 1,500 to 2,000 bird species are caught somewhere by these falcons. They often watch from a high perch, such as a cliff or tall tree, before taking off.' },
+      { topic: 'behavior', title: 'Striking from a steep dive', text: 'To hunt, a peregrine may soar high and then dive steeply onto its prey. It strikes one wing, which helps it avoid hurting itself on impact. These falcons are active by day and mostly live alone outside the breeding season. Some stay all year where winters are mild. Many Arctic breeders travel great distances, some from North America to Argentina and Chile.' },
+      { topic: 'family', title: 'Courtship with food passed in flight', text: 'Courting peregrines perform aerial acrobatics, including spirals and steep dives. The male may pass prey to the female in midair while she flies upside down to take it. Pairs often stay together over many breeding seasons and are strongly attached to past nesting sites. The first year is hard, but falcons that survive it live about 13 years on average.' },
+      { topic: 'home', title: 'At home from tundra to cities', text: 'Peregrines are among the most widespread birds of prey, found from Arctic tundra to the tropics. They favor open land, mountains, river valleys and coasts, and are rare in tropical habitats. Cliffs provide nest ledges. In cities, tall buildings can stand in for cliffs. Breeding pairs defend territories, and their nests are usually more than 1 km apart.' },
+      { topic: 'threats', title: 'Pesticides once caused a collapse', text: 'Pesticides, especially DDT, made peregrines endangered over much of their range from the 1950s to the 1970s. These chemicals built up in the falcons’ body fat and thinned their eggshells, so fewer eggs hatched. The birds disappeared from some areas, including Belgium. Natural enemies of adults include great horned owls, golden eagles and gyrfalcons, a larger kind of falcon.' },
+      { topic: 'people', title: 'Falconry partner and recovery success', text: 'People have flown peregrines in falconry, hunting with trained birds, for more than 3,000 years. When numbers crashed, recovery teams bred them and released young birds. Limits on DDT allowed those birds to breed successfully. The falcon left the US endangered list in 1999, and Canada declared it no longer at risk in 2017.' },
+    ],
+    recap: ['A widespread falcon with long wings and a dark head.', 'It mainly hunts birds, sometimes with a steep dive.', 'Courting pairs may pass food in midair.', 'Cliffs and tall buildings both offer nest sites.', 'Recovery followed captive breeding and limits on DDT.'],
+    sources: [
+      { title: 'Wikipedia: Peregrine falcon', url: 'https://en.wikipedia.org/wiki/Peregrine_falcon', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Falco peregrinus', url: 'https://animaldiversity.org/accounts/Falco_peregrinus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

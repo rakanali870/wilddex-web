@@ -18,4 +18,21 @@ export const reptilesAmphibians: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'wood-frog': {
+    cards: [
+      { topic: 'body', title: 'A masked frog of changing shades', text: 'Wood frogs are usually brown, tan or rust colored, though some show green or gray. An individual can vary its color, and sunlight makes the skin darken. Along with the dark mask, look for a white line on the upper lip. Females are larger than males. In studied places, wood frogs have been found to live about three to five years.' },
+      { topic: 'food', title: 'Lunging after small prey', text: 'A moving insect or other small animal can set off a wood frog’s feeding lunge. Adults eat spiders, beetles, moth caterpillars, slugs and snails, among other prey. Unlike some more water-loving relatives, they touch prey with just the tip of the tongue, much as a toad does. Tadpoles eat algae, decaying matter, and the eggs or young of amphibians.' },
+      { topic: 'behavior', title: 'How a body survives freezing', text: 'Two substances help a wood frog live through freezing: glucose, a sugar, and urea, a waste compound. Both limit how much ice forms and reduce harmful shrinking of cells. The frog can survive with 65 to 70 percent of its body water frozen, showing no detectable brain activity. In warmer months it is mostly active by day and usually lives alone.' },
+      { topic: 'family', title: 'A rush to breed in spring', text: 'Many wood frog populations finish all their mating within a single week. Males swim around the pool calling for females. Eggs are attached to underwater plants or branches, often beside other egg masses. They hatch in about 10 days to a month, faster in warmer water. Tadpoles can recognize their relatives, and they die if the pool dries before they become froglets.' },
+      { topic: 'home', title: 'Farther north than other frogs', text: 'This is the only North American frog found north of the Arctic Circle. It lives in forests, bogs, wet meadows, thickets and even tundra. Summers are often spent in moist woods or swamps. In fall, many move to higher ground and settle under fallen leaves for winter. Individuals often return to the same breeding area throughout their lives.' },
+      { topic: 'threats', title: 'Lost habitat and busy roads', text: 'The species is common overall, but farms, suburbs and logging can shrink local populations. Draining breeding pools does harm too, and many frogs are killed crossing roads to reach them. Road salt in fresh water hurts tadpole development. Natural predators include snakes, herons, raccoons and larger frogs, while diving beetles and water bugs hunt the tadpoles.' },
+      { topic: 'people', title: 'A clue to nature’s health', text: 'Wood frogs and other amphibians are good indicators of environmental health, so their declines deserve attention. They may also help control pests. Protecting them means saving both breeding wetlands and nearby woods. In the United States, small isolated wetlands are largely unprotected by federal law, which leaves much of the conservation work to individual states.' },
+    ],
+    recap: ['Color varies, but the dark mask helps identify it.', 'Sugar and urea help its cells survive freezing.', 'Breeding can be over within a week.', 'Its range reaches north of the Arctic Circle.', 'Both pools and nearby forests need protection.'],
+    sources: [
+      { title: 'Wikipedia: Wood frog', url: 'https://en.wikipedia.org/wiki/Wood_frog', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Lithobates sylvaticus', url: 'https://animaldiversity.org/accounts/Lithobates_sylvaticus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

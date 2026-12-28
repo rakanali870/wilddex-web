@@ -18,4 +18,21 @@ export const mammals: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  narwhal: {
+    cards: [
+      { topic: 'body', title: 'A stocky whale with a ridged back', text: 'Narwhals have a low ridge where many whales have a back fin. Adults measure 3 to 5.5 m and weigh 800 to 1,600 kg, with males much heavier than females. The snout is blunt and the flippers are small. A male’s hollow tusk grows throughout life. It may serve as a display, a weapon, a feeding tool or a sense organ.' },
+      { topic: 'food', title: 'A narrow menu from cold water', text: 'Narwhals have a specialized diet, and Arctic cod was the most common prey in one study. Greenland halibut and squid are also eaten. With few developed teeth, narwhals are believed to swim close and suck prey into their mouths. They tend to dive deeper while hunting. Stomach studies suggest they do not feed during summer.' },
+      { topic: 'behavior', title: 'Social whales that talk with sound', text: 'Narwhals usually travel in small groups that can merge into gatherings of hundreds. They make clicks, whistles and knocks. Clicks probably work as echolocation, using returning echoes to find prey. Males have been seen rubbing their tusks together. When chased by orcas or people, a group draws closer and travels more tightly.' },
+      { topic: 'family', title: 'Slow breeding and long lives', text: 'A narwhal pregnancy lasts more than a year. Mating takes place from March to May, and a female may have a calf about every two to three years. Narwhals are generally thought to live about 50 years. One dating method, based on the lens of the eye, suggests that some may live much longer, even past 100 years.' },
+      { topic: 'home', title: 'Coasts in summer, pack ice in winter', text: 'Narwhals move with the Arctic seasons and faithfully return to favorite summer waters. In summer they stay near coasts that are free of ice, often in shallow water. In winter they shift offshore to deep water under thick pack ice. There they surface through narrow cracks. In spring the cracks widen into channels leading back to coastal bays.' },
+      { topic: 'threats', title: 'Hunting and the danger of ice', text: 'People hunt narwhals for their skin, meat, teeth, tusks and bones, and some of these are traded. About 1,000 are killed each year in Canada and Greenland. Narwhals can also suffocate if the sea freezes over before they leave. The species as a whole is listed as least concern, with an estimated 123,000 adults in 2017.' },
+      { topic: 'people', title: 'Inuit food and unicorn legends', text: 'Inuit have long relied on narwhals, eating the meat, skin, blubber and organs. Muktuk, the raw skin with its fat, is a delicacy and an important source of vitamin C in the Arctic. In medieval Europe, people believed the tusks were unicorn horns and used them against poison and disease. That belief faded as modern science grew.' },
+    ],
+    recap: ['A ridged back and, in most males, a long tusk.', 'Fish and squid make up a specialized diet.', 'Sound helps these social whales communicate and hunt.', 'Their year follows the movement of Arctic ice.', 'People have valued narwhals for food and legend.'],
+    sources: [
+      { title: 'Wikipedia: Narwhal', url: 'https://en.wikipedia.org/wiki/Narwhal', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Monodon monoceros', url: 'https://animaldiversity.org/accounts/Monodon_monoceros/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };
