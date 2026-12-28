@@ -1,0 +1,198 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A coat that blends into mossy trees",
+   "text": "The red panda's colors appear to work as camouflage among red moss and trees covered in pale lichen. Long, coarse outer hairs lie over a soft, woolly undercoat. Dense hair covers the soles of the feet and lets it walk on snow. Curved claws that partly retract help with climbing.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The colouration appears to serve as camouflage in habitat with red moss and white lichen-covered trees."
+    },
+    {
+     "source": 2,
+     "quote": "Long, coarse guard hairs cover the body, and the undercoat is soft, dense, and woolly."
+    },
+    {
+     "source": 2,
+     "quote": "the soles of its feet are covered with dense, white hair"
+    },
+    {
+     "source": 1,
+     "quote": "The hair on the soles of the paws allows the animal to walk in snow."
+    },
+    {
+     "source": 1,
+     "quote": "It is well adapted to climbing due to its flexible joints and curved semi-retractile claws."
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Mostly bamboo, chewed with care",
+   "text": "Red pandas mostly eat bamboo, but also fruit, blossoms, acorns, eggs, birds and small mammals. Bamboo leaves may be the most plentiful food all year, and in winter they are the only food the animals can reach. A red panda bends bamboo down, holds the food in a front paw, and eats sitting, standing or even lying on its back. Each bite is chewed thoroughly before it is swallowed.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The red panda is largely herbivorous and feeds primarily on bamboo"
+    },
+    {
+     "source": 1,
+     "quote": "It also feeds on fruits, blossoms, acorns, eggs, birds and small mammals."
+    },
+    {
+     "source": 1,
+     "quote": "Bamboo leaves may be the most abundant food item year-round and the only food they can access during winter."
+    },
+    {
+     "source": 2,
+     "quote": "is bent down to bring the leaves within reach of the mouth"
+    },
+    {
+     "source": 2,
+     "quote": "Food is grasped in a forepaw and brought to the mouth while sitting, standing, or lying on the back."
+    },
+    {
+     "source": 2,
+     "quote": "inserted in the side of the mouth, sheared, then chewed extensively before it is swallowed"
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Loners of dusk and dawn",
+   "text": "Red pandas are most active at dusk, at dawn and during the night. Adults mostly live alone and mark their territory with urine, droppings and scent from glands. They have at least seven kinds of call, including barks, squeals, hoots and twitters. In heat they may stretch along a branch with legs dangling, and in cold they curl up with a hind leg over the face. If threatened, they may climb a tree or strike with their claws.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "are most active at dusk, dawn, and during the night"
+    },
+    {
+     "source": 1,
+     "quote": "stretched out prone on a branch with legs dangling when it is hot, and curled up with its hindlimb over the face when it is cold"
+    },
+    {
+     "source": 2,
+     "quote": "Red pandas engage in several leisure behaviors after awakening or eating. They lick the whole body and limbs, wash their face with a paw"
+    },
+    {
+     "source": 2,
+     "quote": "If threatened, red pandas climb a tree or strike out with their semi-retractile claws."
+    },
+    {
+     "source": 1,
+     "quote": "Adult pandas are generally solitary and territorial. Individuals mark their home range or territorial boundaries with urine, faeces and secretions from the anal and surrounding glands."
+    },
+    {
+     "source": 1,
+     "quote": "At least seven different vocalisations have been recorded from the red panda, comprising growls, barks, squeals, hoots, bleats, grunts and twitters."
+    },
+    {
+     "source": 1,
+     "quote": "Growling, barking, grunting and squealing are produced during fights and aggressive chasing. Hooting is made in response to being approached by another individual."
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Summer cubs in a padded den",
+   "text": "Pregnancy lasts about 134 days, and most cubs arrive in June. Days before giving birth, the mother carries sticks, grass and leaves to a chosen spot, such as a hollow tree or rock crevice. A litter has one to four young. As the breeding season begins, males and females rest and feed closer together.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "The gestation period of the red panda is approximately 134 days."
+    },
+    {
+     "source": 2,
+     "quote": "with most newborns arriving in June"
+    },
+    {
+     "source": 2,
+     "quote": "the female begins to carry nest materials (sticks, grass, leaves) to a suitable nest site. In the wild, a nest may be a hollow tree or a rock crevice."
+    },
+    {
+     "source": 2,
+     "quote": "Litters range from one to four young."
+    },
+    {
+     "source": 1,
+     "quote": "As the reproductive season begins, males and females interact more, and will rest, move, and feed near each other."
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Cool Himalayan forests with bamboo below",
+   "text": "Red pandas live from Nepal, India and Bhutan to northern Myanmar and southwestern China. They favor mild forests of leaf-shedding and cone-bearing trees, usually with hollow trees and a lower layer of bamboo.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The red panda inhabits Nepal; the states of Sikkim, West Bengal, and Arunachal Pradesh in India; Bhutan; northern Myanmar; and southern Tibet, Sichuan, and Yunnan in China."
+    },
+    {
+     "source": 2,
+     "quote": "Red pandas live in temperate climates in deciduous and coniferous forests. There is usually an understory of bamboo and hollow trees."
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Crowded out by livestock and traps",
+   "text": "Farm animals compete with red pandas for food, and their trampling holds back bamboo growth. Red pandas are also often caught in traps set for musk deer. Cutting down whole stands of forest can leave some bamboo species less able to regrow.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "Red pandas are also outcompeted by local livestock for food."
+    },
+    {
+     "source": 1,
+     "quote": "Trampling by livestock inhibits bamboo growth, and clearcutting decreases the ability of some bamboo species to regenerate."
+    },
+    {
+     "source": 2,
+     "quote": "it is often found in traps set for musk deer"
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Protected by law and by communities",
+   "text": "Red pandas are protected in every country where they live, and hunting them is illegal. In Nepal, an anti-poaching unit and community monitoring operate in Langtang National Park, and forest user groups guard habitat elsewhere. The red panda is also the national animal of Sikkim, a state in India. London Zoo received one in 1869, and a breed registry called the International Red Panda Studbook was set up in 1978.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "protected in all range countries; hunting is illegal"
+    },
+    {
+     "source": 1,
+     "quote": "A red panda anti-poaching unit and community-based monitoring have been established in Langtang National Park. Members of Community Forest User Groups also protect and monitor red panda habitats in other parts of Nepal."
+    },
+    {
+     "source": 2,
+     "quote": "They are the national animal of Sikkim"
+    },
+    {
+     "source": 1,
+     "quote": "The London Zoo received two red pandas in 1869 and 1876"
+    },
+    {
+     "source": 1,
+     "quote": "In 1978, a breed registry, the International Red Panda Studbook, was set up"
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Its coloring and hairy soles suit mossy, snowy forests.",
+  "Bamboo leaves are vital, especially in winter.",
+  "Adults mostly live alone and leave scent marks.",
+  "Livestock, traps and forest cutting all cause harm."
+ ],
+ "conflicts": [
+  "Elevation: 2,000 to 4,300 m (source 1) against 2,200 to 4,800 m (source 2). Left out.",
+  "Temperature: 18 to 24 C (source 1) against 10 to 25 C (source 2). Left out.",
+  "CITES listing: Appendix I (source 1) against Appendix II (source 2). Left out.",
+  "Mating season: January to March (source 1) against early winter (source 2). Left out.",
+  "Body and tail length ranges differ slightly between the sources. Left out."
+ ]
+}

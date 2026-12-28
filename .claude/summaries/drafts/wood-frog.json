@@ -1,0 +1,108 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A masked frog of changing shades",
+   "text": "Wood frogs are usually brown, tan or rust colored, though some show green or gray. An individual can vary its color, and sunlight makes the skin darken. Along with the dark mask, look for a white line on the upper lip. Females are larger than males. In studied places, wood frogs have been found to live about three to five years.",
+   "evidence": [
+    {"source": 2, "quote": "usually browns, tans and rust, but can also be found in shades of green and gray"},
+    {"source": 1, "quote": "Individual frogs are capable of varying their color"},
+    {"source": 1, "quote": "exposure to sunlight causes darkening"},
+    {"source": 2, "quote": "They are also known to have a white outline across the upper lip."},
+    {"source": 1, "quote": "Females are larger than males."},
+    {"source": 2, "quote": "expected to live to 4 or 5 years old for males and females, respectively, living in Quebec and southern Illinois"},
+    {"source": 2, "quote": "wood frogs live to be 3 to 4 years old"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Lunging after small prey",
+   "text": "A moving insect or other small animal can set off a wood frog's feeding lunge. Adults eat spiders, beetles, moth caterpillars, slugs and snails, among other prey. Unlike some more water-loving relatives, they touch prey with just the tip of the tongue, much as a toad does. Tadpoles eat algae, decaying matter, and the eggs or young of amphibians.",
+   "evidence": [
+    {"source": 1, "quote": "It is triggered by prey movement and consists of a bodily lunge"},
+    {"source": 2, "quote": "especially spiders"},
+    {"source": 2, "quote": "beetles (Order Coleoptera ), moth larvae"},
+    {"source": 2, "quote": "slugs (Order Stylommatophora ) and snails"},
+    {"source": 1, "quote": "The wood frog makes contact with the prey with just the tip of its tongue, much like a toad."},
+    {"source": 1, "quote": "differs markedly from more aquatic Lithobates species"},
+    {"source": 2, "quote": "Wood frog larvae consume algae, decaying plant and animal matter, and eggs or larvae of other amphibians."}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "How a body survives freezing",
+   "text": "Two substances help a wood frog live through freezing: glucose, a sugar, and urea, a waste compound. Both limit how much ice forms and reduce harmful shrinking of cells. The frog can survive with 65 to 70 percent of its body water frozen, showing no detectable brain activity. In warmer months it is mostly active by day and usually lives alone.",
+   "evidence": [
+    {"source": 1, "quote": "Both urea and glucose act as cryoprotectants to limit the amount of ice that forms and to reduce osmotic shrinkage of cells."},
+    {"source": 1, "quote": "tolerate the freezing of 65–70% of its total body water"},
+    {"source": 1, "quote": "or detectable brain activity"},
+    {"source": 1, "quote": "Wood frogs are mostly diurnal"},
+    {"source": 2, "quote": "these frogs are mostly solitary"}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "A rush to breed in spring",
+   "text": "Many wood frog populations finish all their mating within a single week. Males swim around the pool calling for females. Eggs are attached to underwater plants or branches, often beside other egg masses. They hatch in about 10 days to a month, faster in warmer water. Tadpoles can recognize their relatives, and they die if the pool dries before they become froglets.",
+   "evidence": [
+    {"source": 1, "quote": "many populations will conduct all mating in the span of a week"},
+    {"source": 1, "quote": "Males actively search for mates by swimming around the pool and calling."},
+    {"source": 1, "quote": "Females deposit eggs attached to submerged substrate, typically vegetation or downed branches."},
+    {"source": 1, "quote": "females deposit eggs adjacent to other egg masses"},
+    {"source": 2, "quote": "may take a month to hatch, whereas eggs laid later when water temperatures are warmer may take only 10 to 14 days"},
+    {"source": 2, "quote": "These tadpoles can recognize kin"},
+    {"source": 1, "quote": "If pools dry before tadpoles metamorphose into froglets, they die."}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Farther north than other frogs",
+   "text": "This is the only North American frog found north of the Arctic Circle. It lives in forests, bogs, wet meadows, thickets and even tundra. Summers are often spent in moist woods or swamps. In fall, many move to higher ground and settle under fallen leaves for winter. Individuals often return to the same breeding area throughout their lives.",
+   "evidence": [
+    {"source": 1, "quote": "It is the only North American frog that occurs north of the Arctic Circle."},
+    {"source": 2, "quote": "tundra, thickets, wet meadows, bogs, coniferous and deciduous forests"},
+    {"source": 1, "quote": "Adult wood frogs spend summer months in moist woodlands, forested swamps, ravines, or bogs."},
+    {"source": 1, "quote": "migrate to neighboring uplands to overwinter"},
+    {"source": 1, "quote": "under leaf litter"},
+    {"source": 2, "quote": "will often migrate within the same area throughout their lives"}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Lost habitat and busy roads",
+   "text": "The species is common overall, but farms, suburbs and logging can shrink local populations. Draining breeding pools does harm too, and many frogs are killed crossing roads to reach them. Road salt in fresh water hurts tadpole development. Natural predators include snakes, herons, raccoons and larger frogs, while diving beetles and water bugs hunt the tadpoles.",
+   "evidence": [
+    {"source": 2, "quote": "they are an abundant and widespread species"},
+    {"source": 2, "quote": "loss of habitat to agriculture and suburban development"},
+    {"source": 2, "quote": "Populations may decline if breeding ponds are drained or forest habitats are logged."},
+    {"source": 2, "quote": "Many migrating frogs are killed while crossing busy roads to access breeding ponds."},
+    {"source": 1, "quote": "negatively affected by road salt contaminating freshwater ecosystems"},
+    {"source": 2, "quote": "including larger frogs, garter snakes, ribbon snakes, water snakes, herons, raccoons"},
+    {"source": 2, "quote": "Tadpoles are preyed upon by diving beetles, water bugs"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "A clue to nature's health",
+   "text": "Wood frogs and other amphibians are good indicators of environmental health, so their declines deserve attention. They may also help control pests. Protecting them means saving both breeding wetlands and nearby woods. In the United States, small isolated wetlands are largely unprotected by federal law, which leaves much of the conservation work to individual states.",
+   "evidence": [
+    {"source": 2, "quote": "Wood frogs, along with other amphibians, are great indicators of environmental health."},
+    {"source": 2, "quote": "should be of great concern"},
+    {"source": 2, "quote": "Wood frogs may also help to control invertebrate pests."},
+    {"source": 1, "quote": "depends on multiple habitats, damp lowlands, and adjacent woodlands"},
+    {"source": 1, "quote": "these wetlands are largely unprotected by federal law, leaving it up to states"}
+   ]
+  }
+ ],
+ "recap": [
+  "Color varies, but the dark mask helps identify it.",
+  "Sugar and urea help its cells survive freezing.",
+  "Breeding can be over within a week.",
+  "Its range reaches north of the Arctic Circle.",
+  "Both pools and nearby forests need protection."
+ ],
+ "conflicts": [
+  "Body length: 5.1 to 7 cm (source 1), 3.5 to 7.6 cm (source 2), 4 to 8 cm (app). Left out.",
+  "Winter site: source 1 says usually within 65 m of breeding pools, source 2 says it may or may not be near. Left out."
+ ]
+}

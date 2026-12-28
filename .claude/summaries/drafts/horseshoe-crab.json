@@ -1,0 +1,67 @@
+{
+ "cards": [
+  {"topic": "body", "title": "Three body parts and nine eyes", "text": "The body has three main parts: a front section with the head, a rear section called the abdomen, and a spine-like tail. It has nine eyes, including two large compound eyes. The tail also carries organs that sense light. Females are typically 25 to 30 percent longer and wider than males.",
+   "evidence": [
+    {"source": 1, "quote": "Horseshoe crabs have three main parts to the body"},
+    {"source": 1, "quote": "making a total of nine eyes"},
+    {"source": 1, "quote": "A large compound eye with monochromatic vision is found on each side of the prosoma"},
+    {"source": 1, "quote": "the tail bears a series of light-sensing organs along its length"},
+    {"source": 1, "quote": "females are typically 25 to 30% larger than the male in length and width"}
+   ]},
+  {"topic": "food", "title": "Chewing with its legs, not jaws", "text": "A horseshoe crab has no jaws. It feeds at night on worms, small mollusks (soft-bodied animals), algae and bits of fish. Small limbs called chelicerae pick up food and pass it to bristles at the base of the legs, which \"chew\" it. A gizzard, a part of the gut holding sand and gravel, helps grind it.",
+   "evidence": [
+    {"source": 2, "quote": "The horseshoe crab feeds at night on worms, small molluscs, and algae. Food is picked up by the chelicerae and passed back to the bristle bases, where it is \"chewed.\""},
+    {"source": 1, "quote": "and bits of fish. Lacking jaws, they grind food with bristles on their legs and a gizzard that contains sand and gravel."}
+   ]},
+  {"topic": "behavior", "title": "A bottom walker that can swim upside down", "text": "Horseshoe crabs usually walk along the bottom in shallow water, but they can also swim, clumsily, on their backs by paddling with their flap-like gills. Barnacles, worms and snails often settle on their shells, and may block their view if they cover the eyes. The animal releases a sticky coating that makes the shell less inviting to these riders.",
+   "evidence": [
+    {"source": 2, "quote": "walks along the bottom of shallow water, but it can also swim awkwardly on its back by using its flap-like gills as paddles"},
+    {"source": 1, "quote": "Polychaetae worms, barnacles, bryozoans, bivalves, hydrozoans and gastropods, particularly slipper snails, often cover the horseshoe crab's carapace."},
+    {"source": 1, "quote": "if the animals cover its eyes, reducing much of its vision"},
+    {"source": 1, "quote": "secrete a viscous anti-fouling dermal exudate"}
+   ]},
+  {"topic": "family", "title": "Spawning follows the highest tides", "text": "Spawning, the release of eggs and sperm, tends to happen between the high and low tide lines, around the highest tides of the month. Good eyesight helps the animals find mates. Most northern groups breed from spring to autumn, while those in southern Florida and Mexico breed all year. Once mature, they stop molting, or shedding their shells.",
+   "evidence": [
+    {"source": 2, "quote": "The egg or sperm are released through this pore during spawning."},
+    {"source": 1, "quote": "Spawning tends to occur in the intertidal zone and to be correlated with spring tides (the highest tides of the month)."},
+    {"source": 1, "quote": "important for navigation and finding mates during spawning season"},
+    {"source": 1, "quote": "generally breed from the spring to the autumn, while southern populations (southern Florida and Yucatán Peninsula) breed year-round"},
+    {"source": 1, "quote": "since they stop molting once they reach sexual maturity"}
+   ]},
+  {"topic": "home", "title": "Shallow water over sand and mud", "text": "Atlantic horseshoe crabs live in shallow water with sandy or muddy bottoms, along the Atlantic coast of North America and in the Gulf of Mexico. Their range stretches from Nova Scotia to Mexico's Yucatán Peninsula. It is the only living horseshoe crab species native to the Americas. Its three living relatives are found in Asia.",
+   "evidence": [
+    {"source": 2, "quote": "in shallow water, over sandy or muddy bottoms"},
+    {"source": 1, "quote": "It is found in the Gulf of Mexico and along the Atlantic coast of North America."},
+    {"source": 2, "quote": "from Nova Scotia to the Yucatan"},
+    {"source": 1, "quote": "only extant (living) species of horseshoe crab native to the Americas"},
+    {"source": 1, "quote": "The Asian species are Tachypleus tridentatus, Tachypleus gigas and Carcinoscorpius rotundicauda."}
+   ]},
+  {"topic": "threats", "title": "Overharvesting and lost habitat", "text": "Taking too many animals and losing habitat are the main dangers. Horseshoe crabs are caught as fishing bait and for their blood. Animals bled for medical testing are returned to the sea, but an estimated 10 to 30 percent die. In nature, sea turtles eat young and adults. Some populations are rising, others are stable and some are declining.",
+   "evidence": [
+    {"source": 1, "quote": "due primarily to overharvesting and habitat loss"},
+    {"source": 1, "quote": "caught for use as fishing bait, in biomedicine"},
+    {"source": 1, "quote": "Horseshoe crabs are returned to the ocean after bleeding"},
+    {"source": 1, "quote": "between 10 and 30 percent of horseshoe crabs die after bleeding"},
+    {"source": 1, "quote": "the juveniles and adults being eaten by sea turtles"},
+    {"source": 1, "quote": "some populations increasing, some stable and some declining"}
+   ]},
+  {"topic": "people", "title": "From unwanted pest to research helper", "text": "People once wrongly believed horseshoe crabs harmed fisheries, and in the early 1900s Cape Cod paid five cents for each dead one. Studies of their eyes have advanced research on vision, contributing to research that won a Nobel Prize in 1967. Today, protections include harvest rules, protected spawning areas and population monitoring.",
+   "evidence": [
+    {"source": 1, "quote": "mistaken belief in some areas that horseshoe crabs were destructive to fisheries"},
+    {"source": 1, "quote": "On Cape Cod in the early 20th century five cents was offered for every dead horseshoe crab turned in."},
+    {"source": 1, "quote": "The Nobel Prize in Medicine was awarded in 1967 in part for research performed on the horseshoe crab eye."},
+    {"source": 1, "quote": "harvest regulations, protected spawning areas, and monitoring programs"}
+   ]}
+ ],
+ "recap": [
+  "Nine eyes, a spine-like tail, and larger females.",
+  "No jaws: bristles on the legs help chew food.",
+  "Spawns near the highest tides of the month.",
+  "Lives in shallow water from Nova Scotia to Mexico.",
+  "Overharvesting and habitat loss are the main threats."
+ ],
+ "conflicts": [
+  "Blood color: source 1 says it is grey-white to pale yellow inside the body and turns dark blue in air; the app says simply that it is blue. Left out.",
+  "Status wording: source 1 says IUCN Vulnerable, and also 'not presently endangered' in a United States section. Not a real contradiction; used neither phrase."
+ ]
+}

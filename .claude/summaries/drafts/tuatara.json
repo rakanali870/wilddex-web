@@ -1,0 +1,97 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A crest, no earholes and fused teeth",
+   "text": "Tuatara may be gray, olive or brick red. Males are larger than females and have a striking crest along the neck and back. There is no eardrum or earhole. Unlike other living toothed reptiles, their teeth are fused to the jawbone. Each eye can focus on its own, and a lost tail can slowly regrow.",
+   "evidence": [
+    {"source": 2, "quote": "Tuataras may be grey, olive, or brickish red in color."},
+    {"source": 1, "quote": "Tuatara are sexually dimorphic, males being larger."},
+    {"source": 2, "quote": "The male tuatara displays a striking crest down the back of the neck, and another down the middle of the back."},
+    {"source": 1, "quote": "There is no tympanum (eardrum) and no earhole"},
+    {"source": 2, "quote": "Unlike all other living toothed reptiles, the tuatara's teeth are fused to the jaw bone"},
+    {"source": 1, "quote": "The eyes can focus independently"},
+    {"source": 1, "quote": "the ability to break off its tail when caught by a predator, and then regenerate it. The regrowth takes a long time"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Small prey and infrequent meals",
+   "text": "Tuatara mostly eat invertebrates, animals without backbones, such as beetles, spiders, earthworms, snails and wētā, a cricket-like insect. They also take bird eggs, small birds, frogs and lizards, and occasionally young tuatara. Their metabolism, the rate at which the body uses energy, is low, so they eat much less often than other reptiles.",
+   "evidence": [
+    {"source": 1, "quote": "invertebrate populations on which tuatara predominantly prey, including beetles, crickets, spiders, wētā, earthworms, and snails"},
+    {"source": 2, "quote": "bird eggs, small birds, frogs, and lizards, and a native cricket-like insect the size of a mouse called a weta"},
+    {"source": 2, "quote": "Young tuataras are also occasionally cannibalized. Due to its low metabolic rate, the tuatara eats much less frequently than other reptiles."}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Night-active reptiles that prefer it cool",
+   "text": "Adults are most active at night but sometimes bask at their burrow entrance on sunny days. They live singly in burrows and sometimes defend them. Rival males puff up their bodies, raise their crests and darken the skin near the neck. They prefer a body temperature of about 16 to 21 °C, the lowest of any reptile.",
+   "evidence": [
+    {"source": 2, "quote": "Tuataras are most active at night, but occasionally bask at the entrance to their burrows if it is sunny."},
+    {"source": 2, "quote": "Tuataras live singly in burrows, which they sometimes defend. Males combat each other, inflating their bodies, elevating their crests, and darkening the skin between the shoulders and neck crest."},
+    {"source": 2, "quote": "Preferred body temperature is between 60 and 70 degrees, this is the lowest optimal body temperature of all reptiles."}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Slow to mature and slow to breed",
+   "text": "Tuatara take 10 to 20 years to become adults. A female lays about 5 to 18 eggs only once every four years. The eggs are laid in spring or early summer and take 12 to 15 months to hatch, pausing their growth in winter. Hatchlings are active by day and hide under logs and stones, likely because adults eat young.",
+   "evidence": [
+    {"source": 2, "quote": "It takes between 10 and 20 years for a tuatara to reach sexual maturity. The female, on average, lays between 5 and 18 eggs only once every 4 years"},
+    {"source": 2, "quote": "the eggs are laid the following spring or early summer (October-December). Incubation takes from 12 to 15 months, with the development of the embryo stopping during the winter months."},
+    {"source": 1, "quote": "Hatchlings hide under logs and stones, and are diurnal, likely because adults are cannibalistic."}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Windy islands shared with seabirds",
+   "text": "Today tuatara live on small islands off New Zealand that are often cliff-edged, windy, cool and damp. Many of these islands also host seabirds. Tuatara shelter in burrows made by birds such as petrels and shearwaters, or dig their own. The birds' droppings help feed the small creatures that tuatara hunt.",
+   "evidence": [
+    {"source": 2, "quote": "small, relatively inaccesible, islands off the coast of New Zealand"},
+    {"source": 2, "quote": "The islands are generally cliff-bound, frequently exposed to strong winds"},
+    {"source": 2, "quote": "The habitat is cold and damp"},
+    {"source": 2, "quote": "Most islands are also home to several species of sea birds"},
+    {"source": 1, "quote": "Burrowing seabirds such as petrels, prions, and shearwaters share the tuatara's island habitat"},
+    {"source": 1, "quote": "The tuatara use the birds' burrows for shelter when available, or dig their own. The seabirds' guano helps to maintain invertebrate populations on which tuatara predominantly prey"}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Rats, warming and lost mainland homes",
+   "text": "Tuatara were wiped out from New Zealand's main islands before European settlement and were long confined to offshore islands without mammals. Polynesian rats have had to be removed from some islands. Climate change may be upsetting the balance of males and females. Heat is also risky: most tuatara die if the temperature passes about 28 °C.",
+   "evidence": [
+    {"source": 1, "quote": "Wiped out from the main islands before European settlement, they were long confined to 32 offshore islands free of mammals."},
+    {"source": 1, "quote": "maintained in captivity to allow Polynesian rats to be eradicated on those islands"},
+    {"source": 1, "quote": "climate change may be skewing the male to female ratio of tuatara"},
+    {"source": 2, "quote": "most will die if the temperature exceeds 82 degrees"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Protected by law and bred with care",
+   "text": "The name tuatara comes from the Māori language and means \"peaks on the back\". New Zealand gave the species strict legal protection in 1895, and access to its islands is tightly controlled. Commercial international trade in wild tuatara is banned. Several breeding programs are active, and some animals have been moved to new islands.",
+   "evidence": [
+    {"source": 1, "quote": "The name tuatara is derived from the Māori language   and means \"peaks on the back\"."},
+    {"source": 2, "quote": "In 1895, the country of New Zealand awarded the tuatara strict legal protection."},
+    {"source": 2, "quote": "Access to the islands that the tuatara inhabit is strictly regulated"},
+    {"source": 1, "quote": "commercial international trade in wild sourced specimens is prohibited"},
+    {"source": 1, "quote": "Several tuatara breeding programmes are active in New Zealand."},
+    {"source": 1, "quote": "32 adult northern tuatara were moved from Moutoki Island to Moutohorā"}
+   ]
+  }
+ ],
+ "recap": [
+  "It has fused teeth, a crest and no earholes.",
+  "It eats mostly small creatures and prefers cool conditions.",
+  "Growing up and breeding both take many years.",
+  "It survived on islands that are often shared with seabirds.",
+  "Rats and a warming climate are concerns."
+ ],
+ "conflicts": [
+  "Lifespan: over 100 years is not uncommon (source 2) against about 60 common and some reaching a century (app). Left out.",
+  "Maximum length: up to 80 cm cited by a zoo (source 1) against about 40 to 60 cm (source 2) and up to 60 cm (app). Left out.",
+  "Island counts differ: 32 (source 1), about 30 (source 2), 29 for the northern form (source 1). Left out."
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "Long wings and a dark head",
+   "text": "The peregrine is a large falcon, roughly the size of a crow in North America. It has long, tapered wings and a slim, short tail. The back is blue-gray, the pale underside is striped with bars, and the head is black. Females are larger than males. Size and color vary considerably among the 19 regional forms, called subspecies.",
+   "evidence": [
+    {"source": 2, "quote": "In North America they are roughly crow sized"},
+    {"source": 1, "quote": "A large, crow-sized falcon, it has a blue-grey back, barred white underparts and a black head."},
+    {"source": 2, "quote": "peregrine falcons have long, tapered wings and a slim, short tail"},
+    {"source": 1, "quote": "females being considerably larger than males"},
+    {"source": 2, "quote": "There are 19 regional variants (subspecies) of peregrine falcon worldwide. They vary considerably in size and color."}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "A hunter of many birds",
+   "text": "Birds make up nearly all of a peregrine's prey. Pigeons and doves are especially important, but the menu ranges from tiny hummingbirds to sandhill cranes of about 3 kg. Worldwide, an estimated 1,500 to 2,000 bird species are caught somewhere by these falcons. They often watch from a high perch, such as a cliff or tall tree, before taking off.",
+   "evidence": [
+    {"source": 2, "quote": "Peregrine falcons prey almost exclusively on birds"},
+    {"source": 2, "quote": "The most important set of prey, by biomass, is Columbidae"},
+    {"source": 1, "quote": "pigeons and doves"},
+    {"source": 1, "quote": "hummingbirds (Selasphorus and Archilochus ssp.) to the 3.1 kg (6.8 lb) sandhill crane"},
+    {"source": 1, "quote": "it is estimated that between 1,500 and 2,000 bird species, or roughly a fifth of the world's bird species, are predated somewhere by these falcons"},
+    {"source": 2, "quote": "most frequently hunt from a perch with a high vantage point, such as a cliff or tall tree"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Striking from a steep dive",
+   "text": "To hunt, a peregrine may soar high and then dive steeply onto its prey. It strikes one wing, which helps it avoid hurting itself on impact. These falcons are active by day and mostly live alone outside the breeding season. Some stay all year where winters are mild. Many Arctic breeders travel great distances, some from North America to Argentina and Chile.",
+   "evidence": [
+    {"source": 1, "quote": "involves soaring to a great height and then diving steeply at very high speeds, hitting one wing of its prey so as not to harm itself on impact"},
+    {"source": 2, "quote": "Peregrine falcons are active during the day. When not breeding they are primarily solitary"},
+    {"source": 1, "quote": "In mild-winter regions, it is usually a permanent resident"},
+    {"source": 1, "quote": "Only populations that breed in Arctic climates typically migrate great distances"},
+    {"source": 2, "quote": "Northernmost populations breed in the tundra of Alaska and Canada, and migrate to central Argentina and Chile."}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Courtship with food passed in flight",
+   "text": "Courting peregrines perform aerial acrobatics, including spirals and steep dives. The male may pass prey to the female in midair while she flies upside down to take it. Pairs often stay together over many breeding seasons and are strongly attached to past nesting sites. The first year is hard, but falcons that survive it live about 13 years on average.",
+   "evidence": [
+    {"source": 1, "quote": "The courtship flight includes a mix of aerial acrobatics, precise spirals, and steep dives."},
+    {"source": 1, "quote": "The male passes prey it has caught to the female in mid-air. To make this possible, the female flies upside-down"},
+    {"source": 2, "quote": "monogamous pair bonds that often last throughout many breeding seasons"},
+    {"source": 2, "quote": "strong attachment to previous nesting sites"},
+    {"source": 2, "quote": "Though most peregrine falcons do not live to be 1 year old, a healthy falcon who survives lives an average of 13 years."}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "At home from tundra to cities",
+   "text": "Peregrines are among the most widespread birds of prey, found from Arctic tundra to the tropics. They favor open land, mountains, river valleys and coasts, and are rare in tropical habitats. Cliffs provide nest ledges. In cities, tall buildings can stand in for cliffs. Breeding pairs defend territories, and their nests are usually more than 1 km apart.",
+   "evidence": [
+    {"source": 1, "quote": "from the Arctic tundra to the tropics"},
+    {"source": 1, "quote": "the world's most widespread raptor"},
+    {"source": 2, "quote": "prefer open habitats"},
+    {"source": 1, "quote": "mountain ranges, river valleys, coastlines, and increasingly in cities"},
+    {"source": 2, "quote": "rare in sub-tropical and tropical habitats"},
+    {"source": 2, "quote": "They nest on cliff faces and crevices."},
+    {"source": 2, "quote": "tall buildings are suitable for nesting"},
+    {"source": 1, "quote": "the peregrine falcon is territorial; nesting pairs are usually more than 1 km (0.62 mi) apart"}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Pesticides once caused a collapse",
+   "text": "Pesticides, especially DDT, made peregrines endangered over much of their range from the 1950s to the 1970s. These chemicals built up in the falcons' body fat and thinned their eggshells, so fewer eggs hatched. The birds disappeared from some areas, including Belgium. Natural enemies of adults include great horned owls, golden eagles and gyrfalcons, a larger kind of falcon.",
+   "evidence": [
+    {"source": 1, "quote": "became an endangered species over much of its range because of the use of organochlorine pesticides, especially DDT, during the 1950s, '60s, and '70s"},
+    {"source": 1, "quote": "caused organochlorine to build up in the falcons' fat tissues"},
+    {"source": 1, "quote": "With thinner shells, fewer falcon eggs survived until hatching."},
+    {"source": 1, "quote": "such as the southeastern US and Belgium, this species became locally extinct"},
+    {"source": 2, "quote": "such as great horned owls"},
+    {"source": 2, "quote": "gyrfalcons ( Falco rusticolus ) and golden eagles"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Falconry partner and recovery success",
+   "text": "People have flown peregrines in falconry, hunting with trained birds, for more than 3,000 years. When numbers crashed, recovery teams bred them and released young birds. Limits on DDT allowed those birds to breed successfully. The falcon left the US endangered list in 1999, and Canada declared it no longer at risk in 2017.",
+   "evidence": [
+    {"source": 1, "quote": "has been used in falconry for more than 3,000 years"},
+    {"source": 1, "quote": "Peregrine falcon recovery teams breed the species in captivity."},
+    {"source": 1, "quote": "The widespread restriction of DDT use eventually allowed released birds to breed successfully."},
+    {"source": 1, "quote": "removed from the U.S. Endangered Species list on 25 August 1999"},
+    {"source": 1, "quote": "declared the species no longer at risk in December 2017"}
+   ]
+  }
+ ],
+ "recap": [
+  "A widespread falcon with long wings and a dark head.",
+  "It mainly hunts birds, sometimes with a steep dive.",
+  "Courting pairs may pass food in midair.",
+  "Cliffs and tall buildings both offer nest sites.",
+  "Recovery followed captive breeding and limits on DDT."
+ ],
+ "conflicts": [
+  "Dive speed: source 1 reports claims above 320 km/h but says radar has never confirmed them, with 184 km/h the highest reliable reading. The app states 320+ km/h as fact. Suggests the app text is overstated. Left out.",
+  "Pair bond: source 1 says mates for life, source 2 says often many seasons, possibly due to site attachment. Used the weaker claim.",
+  "Size difference: source 1 says females are considerably larger, source 2 slightly larger. Said only larger."
+ ]
+}

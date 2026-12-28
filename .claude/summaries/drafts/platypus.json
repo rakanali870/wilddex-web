@@ -1,0 +1,95 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "Waterproof fur, flat tail and webbed feet",
+   "text": "A platypus has a streamlined body covered in dense, waterproof fur that traps a layer of warming air. It has short legs, a broad flat tail like a beaver's and a bill covered in soft skin. The front feet are webbed, and the back feet partly so. Under ultraviolet light, which people cannot see, the fur glows blue-green.",
+   "evidence": [
+    {"source": 1, "quote": "streamlined body is covered with short, dense, brown fur that traps a layer of insulating air to keep the animal warm"},
+    {"source": 1, "quote": "The fur coat is waterproof"},
+    {"source": 2, "quote": "flat and broad tails resembling those of beavers"},
+    {"source": 2, "quote": "They have short limbs, naked soles, webbed forefeet and partially-webbed hind feet."},
+    {"source": 1, "quote": "a long snout and lower jaw which is covered in soft skin"},
+    {"source": 1, "quote": "glows cyan and green when under ultraviolet light"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Small water animals on the menu",
+   "text": "Platypuses mostly eat small water animals without backbones, found in streams and lakes, along with shrimp, fish eggs and little fish. The bill carries about 40,000 sensors for electricity, arranged in rows, plus touch sensors. Young platypuses have milk teeth, but adults have grinding plates instead. In one study, feeding dives lasted 35 seconds on average.",
+   "evidence": [
+    {"source": 2, "quote": "eat primarily aquatic invertebrates in streams and lakes. They also eat shrimp, fish eggs, and small fish."},
+    {"source": 1, "quote": "The 40,000 electroreceptors are arranged in rows in the skin of the bill from front to back, while mechanoreceptors for touch are uniformly distributed across the bill."},
+    {"source": 2, "quote": "The young have milk teeth while the adults have grinding plates."},
+    {"source": 1, "quote": "In one study, dives lasted on average thirty-five seconds"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Solitary swimmers, busiest after dark",
+   "text": "Platypuses live mostly solitary lives and are mainly active at night. When males' territories overlap, they change their feeding times to avoid each other. To swim, a platypus strokes with one front foot and then the other, steering with its hind feet and tail. It may spend half the day in water before retiring to a burrow dug into the bank.",
+   "evidence": [
+    {"source": 2, "quote": "Duck-billed platypuses are solitary, especially males. If the territories of males overlap, they change their foraging time to avoid each other."},
+    {"source": 1, "quote": "The species is mainly nocturnal"},
+    {"source": 1, "quote": "propelling itself by alternating strokes of each front foot, while the webbed hind feet and tail are used for steering"},
+    {"source": 1, "quote": "A platypus may spend half the day in water and then retreat into its burrow, which is constructed by digging into the bank."}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Eggs warmed against the mother's belly",
+   "text": "Females raise their young in burrows. The mother keeps her eggs warm by pressing them to her belly with her tail, usually for six to 10 days until they hatch. She then nurses the young for three to four months. Breeding is seasonal, and platypuses farther south breed later in the year than those farther north.",
+   "evidence": [
+    {"source": 2, "quote": "Female duck-billed platypuses build burrows in which to protect and nurse their young."},
+    {"source": 2, "quote": "the female platypus will incubate eggs by pressing the egg to her belly with her tail. The incubation period usually lasts for 6 to 10 days."},
+    {"source": 2, "quote": "Lactation lasts three to four months."},
+    {"source": 1, "quote": "Platypuses are seasonal breeders, with the more southerly populations breeding later in the year than those further north"}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Fresh water with sheltering banks",
+   "text": "Platypuses live wild only in Australia, in wetter parts of the east and in Tasmania. They need fresh water that lasts all year, such as rivers, streams and lagoons. They favor steep banks with roots, overhanging plants, reeds and logs. The rivers and streams they use are usually less than 5 m deep.",
+   "evidence": [
+    {"source": 2, "quote": "is restricted to the wetter regions of eastern Australia and Tasmania."},
+    {"source": 1, "quote": "requires permanent freshwater habitat"},
+    {"source": 2, "quote": "Duck-billed platypuses inhabit rivers, lagoons, and streams. They prefer areas with steep banks that contain roots, overhanging vegetation, reeds, and logs. The rivers and streams are usually less than 5 meters in depth."}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Past fur hunting and present dangers",
+   "text": "Platypuses were once hunted for their fur, and they still drown in the nets of inland fisheries. In 2016, scientists estimated that numbers had fallen by about 30 percent on average since European settlement, though some think the drop could be larger. Natural and introduced predators include snakes, birds of prey, large eels, foxes, dogs and feral cats.",
+   "evidence": [
+    {"source": 1, "quote": "The species was hunted for its fur until the early years of the 20th century."},
+    {"source": 1, "quote": "it continues to drown in the nets of inland fisheries"},
+    {"source": 1, "quote": "in 2016, based on estimates that numbers had fallen by about thirty percent on average since European settlement"},
+    {"source": 1, "quote": "numbers may have been reduced by as much as fifty percent"},
+    {"source": 2, "quote": "Predators of duck-billed platypuses include foxes, humans, and dogs. Others are snakes, birds of prey, feral cats, and large eels."}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Dreaming stories and legal protection",
+   "text": "The platypus appears in Aboriginal Australian Dreaming stories, and some held that it was a mix of a duck and a water rat. Aboriginal people also hunted it for food, especially its fatty tail. Later, many were killed for fur to make hats, slippers and rugs. Legal protection began in Victoria in 1890 and covered all of Australia by 1912.",
+   "evidence": [
+    {"source": 1, "quote": "The platypus has been a subject in the Dreamtime stories of Aboriginal Australians, some of whom believed the animal was a hybrid of a duck and a water rat."},
+    {"source": 1, "quote": "Aboriginal Australians hunted and ate platypuses, particularly for their fatty nutritious tails"},
+    {"source": 2, "quote": "skins were harvested by fur traders to make hats, slippers, and rugs"},
+    {"source": 1, "quote": "gained legal protections beginning in Victoria in 1890 and throughout Australia by 1912"}
+   ]
+  }
+ ],
+ "recap": [
+  "Waterproof fur keeps it warm in and out of water.",
+  "Eats small water animals, sensed with its bill.",
+  "Mostly solitary and active at night.",
+  "Mothers warm eggs in a burrow, then nurse the young.",
+  "Protected by law, but still faces dangers."
+ ],
+ "conflicts": [
+  "Status: source 1 says Near Threatened (2016); source 2 says populations are healthy and not listed. Used source 1, which matches the app.",
+  "First breeding age of females: two years (source 1) against most not until four (source 2). Left out.",
+  "Burrow: source 1 says a nesting burrow 'made of grass' can be 30 m long, which reads garbled. Length left out."
+ ]
+}

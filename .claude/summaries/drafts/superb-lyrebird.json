@@ -1,0 +1,185 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "Strong legs, but weak wings",
+   "text": "The superb lyrebird is built for life on the ground. Its short, rounded wings allow only weak flight, mostly for balance or gliding down from trees. Its powerful legs can run quickly, and its feet can shift branches up to 10 cm thick. The body is mainly dark brown above and grayish brown below, with reddish flight feathers.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The wings are short and round, and are only capable of weak flight, being mainly used for balance or for gliding from trees to the ground."
+    },
+    {
+     "source": 1,
+     "quote": "The legs are powerful, capable of running quickly, and the feet are strong enough to move branches up to 10 cm in diameter."
+    },
+    {
+     "source": 1,
+     "quote": "mainly dark brown on the upper body, with greyish-brown underparts and red-tinged flight feathers"
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Scratching for a meal in leaf litter",
+   "text": "Lyrebirds mostly eat small animals from the forest floor, such as worms, insects and spiders. They may also eat fungi and, now and then, seeds. To find food, a bird scratches hard with its feet through soil and fallen leaves. Damp forest with open, simple low plant growth makes good feeding ground, since the litter is easy to reach.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "feed on insects, spiders, worms and, occasionally, seeds"
+    },
+    {
+     "source": 1,
+     "quote": "There is also evidence that the birds are mycophagists, meaning that they eat fungi."
+    },
+    {
+     "source": 1,
+     "quote": "forage by scratching vigorously in the upper soil layers, disturbing the topsoil and leaf litter"
+    },
+    {
+     "source": 1,
+     "quote": "most likely to forage in damp rainforest vegetation"
+    },
+    {
+     "source": 1,
+     "quote": "where the bottom vegetation strata is open and low in complexity, allowing good access to food sources"
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Females are skilled mimics too",
+   "text": "Copying sounds is not only a male skill. Females also sing and imitate, including while they feed and defend their nests, which suggests mimicry may help ward off predators and rivals. Adults usually live alone in their own territory, while young birds without one may gather in small groups. At night, lyrebirds roost, or rest, in trees.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "Females also sing, regularly producing both lyrebird-specific song and vocal mimicry."
+    },
+    {
+     "source": 1,
+     "quote": "females also produced mimetic vocalisations while foraging and during nest defence, suggesting that mimicry has a function in deterring predators and conspecific rivals"
+    },
+    {
+     "source": 1,
+     "quote": "Adults usually live singly in territories, but young birds without territories may associate in small groups"
+    },
+    {
+     "source": 3,
+     "quote": "but roosts in trees at night"
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Better mimics win more attention",
+   "text": "Females visit several males before choosing, and prefer those whose copied songs are more accurate and varied. One male may mate with several females. Breeding runs from about April to October. After mating, the female does all the parenting: she alone builds the nest, keeps the eggs warm and cares for the young.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "females visiting the territories of several different males and choosing the most desirable males"
+    },
+    {
+     "source": 1,
+     "quote": "Females prefer males that produce more accurate mimicry and that have a greater diversity of mimetic songs in their repertoire."
+    },
+    {
+     "source": 2,
+     "quote": "The male will mate with several females. The female alone builds the nest, incubates the eggs and cares for the young."
+    },
+    {
+     "source": 2,
+     "quote": "breed in April to October each year"
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Moist forests with a long history",
+   "text": "Superb lyrebirds live in moist forests in southeastern Australia, from southern Victoria to southeastern Queensland, and in southern Tasmania. They stay put, rarely moving large distances, and may spend their whole lives in the same area. Lyrebirds as a group are ancient: fossils in an Australian museum date back about 15 million years.",
+   "evidence": [
+    {
+     "source": 3,
+     "quote": "It is a ground-dwelling species in moist forests"
+    },
+    {
+     "source": 1,
+     "quote": "ranging from southern Victoria to southeastern Queensland"
+    },
+    {
+     "source": 2,
+     "quote": "South-eastern Australian mainland and southern Tasmania."
+    },
+    {
+     "source": 3,
+     "quote": "Birds are sedentary, rarely moving large distances"
+    },
+    {
+     "source": 1,
+     "quote": "often remaining within the same area for their entire lifespans"
+    },
+    {
+     "source": 1,
+     "quote": "The Australian Museum contains fossils of lyrebirds dating back to about 15 million years ago."
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Roads, foxes and birds of prey",
+   "text": "Because lyrebirds live on the ground, collisions with vehicles are a particular danger. Near towns and roads, they may also be disturbed by pets and hunted by red foxes, a species introduced to Australia. Native birds of prey, such as the collared sparrowhawk and gray goshawk, hunt them too, and nests are especially at risk. Loud calls can expose adults. Even so, the species is still common.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "vulnerable to native predatory birds such as the collared sparrowhawk, gray goshawk"
+    },
+    {
+     "source": 1,
+     "quote": "Nests are particularly vulnerable to predation, but adults are also vulnerable due to their loud calls."
+    },
+    {
+     "source": 1,
+     "quote": "the lyrebird is common"
+    },
+    {
+     "source": 1,
+     "quote": "superb lyrebirds are particularly threatened by vehicle collisions"
+    },
+    {
+     "source": 1,
+     "quote": "disturbance from domestic animals and predation by introduced species such as the red fox, which is often associated with urban areas"
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "A move to Tasmania and a famous voice",
+   "text": "Between 1934 and 1954, people brought superb lyrebirds to southern Tasmania, fearing the mainland birds might die out. That fear was unfounded, but the Tasmanian birds are now thriving. The bird's voice has also earned a place in the national record: in 2013, a recording of its mimicry joined the Sounds of Australia collection.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The bird was introduced to southern Tasmania in 1934–54, amid ill-founded fears the species was becoming threatened with extinction in its mainland populations."
+    },
+    {
+     "source": 1,
+     "quote": "The Tasmania population is thriving and even growing."
+    },
+    {
+     "source": 1,
+     "quote": "was added to the National Film and Sound Archive's Sounds of Australia registry in 2013"
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A weak flier with strong legs and feet.",
+  "Scratches through leaf litter for worms, insects and more.",
+  "Both sexes mimic, and females judge the males' songs.",
+  "Females raise the young alone.",
+  "Common in moist southeastern forests and Tasmania."
+ ],
+ "conflicts": [
+  "Range size: sources 2 and 3 give a home range about 10 km across, source 1 says territories are generally small. Left out.",
+  "Share of song that is mimicry: 70 to 80 percent of male calls (source 1) against about 80 percent (sources 2 and 3). Left out.",
+  "The 2019-20 bushfire claim in the app is not covered by these sources; neither confirmed nor contradicted."
+ ]
+}

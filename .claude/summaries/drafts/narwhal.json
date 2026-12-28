@@ -1,0 +1,107 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A stocky whale with a ridged back",
+   "text": "Narwhals have a low ridge where many whales have a back fin. Adults measure 3 to 5.5 m and weigh 800 to 1,600 kg, with males much heavier than females. The snout is blunt and the flippers are small. A male's hollow tusk grows throughout life. It may serve as a display, a weapon, a feeding tool or a sense organ.",
+   "evidence": [
+    {"source": 1, "quote": "a shallow ridge in place of a dorsal fin"},
+    {"source": 1, "quote": "Adults measure 3.0 to 5.5 m (9.8 to 18.0 ft) in length and weigh 800 to 1,600 kg"},
+    {"source": 1, "quote": "more than 75% heavier than females"},
+    {"source": 1, "quote": "a short, blunt snout, small upcurved flippers"},
+    {"source": 1, "quote": "The tusk grows throughout the animal's life"},
+    {"source": 1, "quote": "It is hollow"},
+    {"source": 1, "quote": "thought to function as a secondary sexual characteristic, a weapon, a tool for feeding, or a sensory organ"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "A narrow menu from cold water",
+   "text": "Narwhals have a specialized diet, and Arctic cod was the most common prey in one study. Greenland halibut and squid are also eaten. With few developed teeth, narwhals are believed to swim close and suck prey into their mouths. They tend to dive deeper while hunting. Stomach studies suggest they do not feed during summer.",
+   "evidence": [
+    {"source": 1, "quote": "Narwhals have a restricted and specialised diet."},
+    {"source": 1, "quote": "found Arctic cod (Boreogadus saida) to be the most commonly consumed prey, followed by Greenland halibut"},
+    {"source": 1, "quote": "armhook squid"},
+    {"source": 1, "quote": "Due to the lack of well-developed dentition, narwhals are believed to feed by swimming close to prey and sucking them into the mouth."},
+    {"source": 2, "quote": "while hunting narwhals tend to dive deeper"},
+    {"source": 2, "quote": "they do not appear to feed during the summer"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Social whales that talk with sound",
+   "text": "Narwhals usually travel in small groups that can merge into gatherings of hundreds. They make clicks, whistles and knocks. Clicks probably work as echolocation, using returning echoes to find prey. Males have been seen rubbing their tusks together. When chased by orcas or people, a group draws closer and travels more tightly.",
+   "evidence": [
+    {"source": 2, "quote": "Narwhals are a highly social species"},
+    {"source": 1, "quote": "Narwhals normally congregate in groups of three to eight individuals."},
+    {"source": 2, "quote": "groups of several hundred members are possible"},
+    {"source": 1, "quote": "through clicks, whistles and knocks"},
+    {"source": 2, "quote": "These calls are likely used as a type of echolocation"},
+    {"source": 1, "quote": "Male narwhals have been observed rubbing each other's tusks"},
+    {"source": 2, "quote": "getting closer together and traveling in a tighter group"},
+    {"source": 2, "quote": "being chased by an orca"}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Slow breeding and long lives",
+   "text": "A narwhal pregnancy lasts more than a year. Mating takes place from March to May, and a female may have a calf about every two to three years. Narwhals are generally thought to live about 50 years. One dating method, based on the lens of the eye, suggests that some may live much longer, even past 100 years.",
+   "evidence": [
+    {"source": 1, "quote": "The average gestation period lasts 15 months"},
+    {"source": 2, "quote": "Following a fourteen month gestation"},
+    {"source": 2, "quote": "thought to mate between March and May"},
+    {"source": 1, "quote": "Female narwhals have a birth interval of around 2–3 years."},
+    {"source": 2, "quote": "It is generally accepted that narwhals live for about fifty years in the wild."},
+    {"source": 1, "quote": "amino acid dating from the lens of the eyes suggest that female narwhals can reach 115 ± 10 years"}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Coasts in summer, pack ice in winter",
+   "text": "Narwhals move with the Arctic seasons and faithfully return to favorite summer waters. In summer they stay near coasts that are free of ice, often in shallow water. In winter they shift offshore to deep water under thick pack ice. There they surface through narrow cracks. In spring the cracks widen into channels leading back to coastal bays.",
+   "evidence": [
+    {"source": 1, "quote": "with a high fidelity of return to preferred ice-free summering grounds, usually in shallow waters"},
+    {"source": 1, "quote": "In summer months, they move closer to the coast"},
+    {"source": 1, "quote": "In the winter, they move to deeper waters offshore, under thick pack ice, surfacing in narrow fissures"},
+    {"source": 1, "quote": "these leads open up into channels and the narwhals return to the coastal bays"}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Hunting and the danger of ice",
+   "text": "People hunt narwhals for their skin, meat, teeth, tusks and bones, and some of these are traded. About 1,000 are killed each year in Canada and Greenland. Narwhals can also suffocate if the sea freezes over before they leave. The species as a whole is listed as least concern, with an estimated 123,000 adults in 2017.",
+   "evidence": [
+    {"source": 1, "quote": "Narwhals are hunted for their skin, meat, teeth, tusks and carved vertebrae, which are commercially traded."},
+    {"source": 1, "quote": "About 1,000 narwhals are killed per year: 600 in Canada and 400 in Greenland."},
+    {"source": 1, "quote": "Death by suffocation often occurs when narwhals fail to migrate before the Arctic freezes over"},
+    {"source": 1, "quote": "listed as a species of least concern by the IUCN Red List. As of 2017, the global population is estimated to be 123,000 mature individuals"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Inuit food and unicorn legends",
+   "text": "Inuit have long relied on narwhals, eating the meat, skin, blubber and organs. Muktuk, the raw skin with its fat, is a delicacy and an important source of vitamin C in the Arctic. In medieval Europe, people believed the tusks were unicorn horns and used them against poison and disease. That belief faded as modern science grew.",
+   "evidence": [
+    {"source": 1, "quote": "Almost all parts of the narwhal—the meat, skin, blubber and organs—are consumed."},
+    {"source": 1, "quote": "Muktuk, the raw skin and attached blubber, is considered a delicacy."},
+    {"source": 1, "quote": "The skin is an important source of vitamin C"},
+    {"source": 1, "quote": "a medieval belief that narwhal tusks were the horns of the legendary unicorn"},
+    {"source": 1, "quote": "narwhal tusks were used to counter poisoning, and all sorts of diseases"},
+    {"source": 1, "quote": "The rise of modern science towards the end of the 17th century led to a decreased belief in magic"}
+   ]
+  }
+ ],
+ "recap": [
+  "A ridged back and, in most males, a long tusk.",
+  "Fish and squid make up a specialized diet.",
+  "Sound helps these social whales communicate and hunt.",
+  "Their year follows the movement of Arctic ice.",
+  "People have valued narwhals for food and legend."
+ ],
+ "conflicts": [
+  "Sound frequencies: 0.3 to 125 hertz (source 1) against 12 to 20 kHz (source 2). Left out.",
+  "Maturity age, birth months, mating location and gestation (15 against 14 months) differ between sources. Kept only shared points.",
+  "Group makeup: source 1 describes groups sorted by age and sex, source 2 sees no pattern. Left out.",
+  "Conservation status: source 2 says near threatened (older), source 1 and the app say least concern."
+ ]
+}

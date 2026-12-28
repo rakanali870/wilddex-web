@@ -1,0 +1,98 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A plump body on eight stubby legs",
+   "text": "A tardigrade has a short, plump body made of segments, with four pairs of legs that have no joints. Depending on the species, each leg ends in claws, discs or sticky pads. A thin outer layer called the cuticle covers the body, and it is shed as the animal grows. Two simple eyespots are often present, though not always.",
+   "evidence": [
+    {"source": 1, "quote": "a short plump body with four pairs of hollow unjointed legs"},
+    {"source": 1, "quote": "segmented micro-animals"},
+    {"source": 2, "quote": "terminating in adhesive pads, discs, or claws"},
+    {"source": 2, "quote": "Their bodies are covered by a thin cuticle"},
+    {"source": 3, "quote": "tardigrades have to shed their cuticles in order to grow"},
+    {"source": 2, "quote": "Two eyespots, made up of five cells, one of which is light sensitive and pigmented, are often, though not always, present."}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Piercing cells and sipping the contents",
+   "text": "Many tardigrades feed by piercing cells with a pair of sharp, needle-like mouthparts called stylets, then pumping out the fluid. Their foods include algae, bacteria, mosses, fungi and decaying plant matter. Larger species are known to eat tiny animals, including roundworms, rotifers and smaller tardigrades. New stylets are made each time the animal sheds its cuticle.",
+   "evidence": [
+    {"source": 1, "quote": "A pair of stylets composed of the mineral aragonite pierce the prey; the pharynx muscles then pump the fluids from the prey into the gut."},
+    {"source": 2, "quote": "Food items include bacteria, algae, protozoa, bryophytes, fungi, and decaying plant matter. Larger species are known to feed on protozoa, nematodes, rotifers, and smaller tardigrades."},
+    {"source": 1, "quote": "produce replacement stylets each time the animal moults"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Slow walkers that can seal themselves away",
+   "text": "Tardigrades walk with a slow, lumbering gait, using their claws to grip and to keep from slipping. Some freshwater species can also form a cyst, a resting state in which body processes slow greatly. The animal pulls in its legs, gets rid of extra water and makes a double protective wall. It can survive this way for over a year.",
+   "evidence": [
+    {"source": 3, "quote": "move by shuffling their stubby legs in a “ lumbering gait ,”"},
+    {"source": 1, "quote": "The claws help to stop the legs sliding during walking, and are used for gripping."},
+    {"source": 2, "quote": "Encystment is a type of anabiosis, a state of dormancy in which metabolic activity is greatly reduced; it is common in freshwater tardigrades"},
+    {"source": 2, "quote": "can survive for over a year. During encystment, the animal pulls in its legs, excretes excess body water, and secretes a double-walled cuticle to protect itself."}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Several ways to make new water bears",
+   "text": "Most tardigrade species have males and females, but some individuals in other species carry both sexes and fertilize themselves. Some species appear to have no males, so females likely reproduce alone. Egg-laying females produce 1 to 30 eggs at a time. In water, some lay them inside the cuticle they have just shed, which surrounds the eggs.",
+   "evidence": [
+    {"source": 1, "quote": "Some species are hermaphroditic and self-fertilizing, but most tardigrade species have both male and female individuals"},
+    {"source": 1, "quote": "Some species appear to have no males, suggesting that parthenogenesis is common."},
+    {"source": 2, "quote": "females lay anywhere from 1 to 30 fertilized eggs at a time"},
+    {"source": 2, "quote": "In aquatic species, eggs are laid in the female’s shed cuticle or glued to a nearby object"}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "From ocean depths to the Himalaya",
+   "text": "As a group, tardigrades live on land, in fresh water and in the sea, from the Arctic to the Antarctic. Active ones have been collected 4,690 m deep in the ocean and above 6,000 m in the Himalaya. Individual species are choosier about where they live. Wind or the feet of other animals can carry their tough eggs long distances.",
+   "evidence": [
+    {"source": 2, "quote": "are found in terrestrial, marine, and freshwater environments from the Arctic to the Antarctic"},
+    {"source": 2, "quote": "at depths of up to 4,690 m"},
+    {"source": 2, "quote": "in the Himalaya Mountains at altitudes over 6,000 m"},
+    {"source": 1, "quote": "Individual species have more specialised distributions"},
+    {"source": 1, "quote": "Their eggs and resistant life-cycle stages (cysts and tuns) are small and durable enough to enable long-distance transport, whether on the feet of other animals or by the wind."}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Tiny hunters, fungi and pollution",
+   "text": "Plenty of small creatures eat tardigrades, including roundworms, snails, mites, spiders and springtails (tiny jumping animals), and fungi may prey on them too. Pollution may also harm them. Poor air, acid rain and heavy metals building up where mosses grow have led to declines in some populations. No conservation efforts focus on any particular tardigrade species.",
+   "evidence": [
+    {"source": 2, "quote": "nematodes, snails, mites, oligochaetes, spiders, springtails and insect larvae"},
+    {"source": 2, "quote": "They may also be prey to fungal predators."},
+    {"source": 2, "quote": "pollution may adversely affect their populations, as poor air quality, acid rain, and concentrations of heavy metals in bryophyte habitats have led to decreases in some populations"},
+    {"source": 2, "quote": "there are no conservation initiatives focused on any specific tardigrade species"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Little water bears under the microscope",
+   "text": "A German scientist, J.A.E. Goeze, described tardigrades in 1773 and called them \"little water bear\" in German. Their name, Tardigrada, means \"slow walkers\". Students and hobbyists can find them in moss and view them with a simple microscope. Researchers are also studying a tardigrade protein that may help protect healthy cells in people receiving radiation treatment for cancer.",
+   "evidence": [
+    {"source": 1, "quote": "They were first described by the German zoologist Johann August Ephraim Goeze in 1773, who called them Kleiner Wasserbär 'little water bear'."},
+    {"source": 1, "quote": "Tardigrada, which means \"slow walkers\""},
+    {"source": 1, "quote": "can readily be collected and viewed under a low-power microscope"},
+    {"source": 1, "quote": "accessible to beginning students and amateur scientists"},
+    {"source": 3, "quote": "researchers are studying a protein tardigrades produce that may help protect healthy cells in cancer patients receiving radiation therapy"}
+   ]
+  }
+ ],
+ "recap": [
+  "Eight unjointed legs and a cuticle shed during growth.",
+  "Many pierce cells and pump out the fluid.",
+  "Some freshwater species can rest for long periods in cysts.",
+  "As a group, they live almost all over Earth.",
+  "Small predators and pollution can affect them."
+ ],
+ "conflicts": [
+  "Lifespan: 3 to 30 months (source 2) against up to 30 years (source 3). Left out.",
+  "Time without water: several years (source 1) against up to 30 years (source 3). Left out.",
+  "Extremophiles: source 3 calls them extremophiles; source 1 says they only endure extremes. Left out; the app agrees with source 1.",
+  "Egg development: usually within 14 days (source 2) against around 40 days (source 3). Left out.",
+  "Size: source 1 gives a largest of 1.3 mm; the app's size line says up to 1.5 mm."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A keen nose and weak eyes",
+   "text": "The Sunda pangolin has a sharp sense of smell but poor eyesight. It has no teeth, and its long, thin tongue is coated in sticky saliva. Thick, powerful claws dig into soil. The tail is prehensile, meaning it can grip, and it is used in climbing. Adults weigh up to 10 kg, and males are larger than females.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The Sunda pangolin has poor eyesight, but a highly developed sense of smell."
+    },
+    {
+     "source": 2,
+     "quote": "the mouth lacks teeth. They have extremly long, thin tongues"
+    },
+    {
+     "source": 2,
+     "quote": "covered with a sticky saliva"
+    },
+    {
+     "source": 1,
+     "quote": "It has thick and powerful claws to dig into the soils"
+    },
+    {
+     "source": 2,
+     "quote": "with the aid of its prehensile tail. The tail is also used when climbing trees."
+    },
+    {
+     "source": 1,
+     "quote": "its weight is up to 10 kg (22 lb). Males are larger than females."
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Built to feed on ants and termites",
+   "text": "This pangolin has an extremely narrow diet built around ants and termites. Its claws tear into termite mounds, and its tongue, which can reach out about 25 cm, gathers the insects. By one estimate, an adult may eat about 70 million insects a year, which may help control their numbers. All that digging also helps let air into the soil.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "they are extreme specialist (myrmecophages)"
+    },
+    {
+     "source": 1,
+     "quote": "to tear into termite mounds"
+    },
+    {
+     "source": 1,
+     "quote": "its long, sticky tongue serves to collect ants and termites"
+    },
+    {
+     "source": 2,
+     "quote": "capable of extending about 25 cm"
+    },
+    {
+     "source": 2,
+     "quote": "It is estimated that an adult pangolin may consume about 70 million insects annually."
+    },
+    {
+     "source": 2,
+     "quote": "Scaly anteaters may be important in controlling insect populations."
+    },
+    {
+     "source": 2,
+     "quote": "these animals also aid in soil aeration"
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Shy, mostly solitary and active at night",
+   "text": "Sunda pangolins usually live alone, come out at night and behave timidly. They walk slowly on all fours, but when threatened they can move swiftly on their hind legs. They climb well and have been seen swimming. If curling into a ball fails to stop an attacker, a pangolin has a last resort: squirting a foul-smelling liquid.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "normally they are solitary, nocturnal, and behave timidly"
+    },
+    {
+     "source": 2,
+     "quote": "They move slowly on all four feet unless threatened. Under threat, a pangolin can move swiftly on hindfeet alone"
+    },
+    {
+     "source": 2,
+     "quote": "they are known to be agile climbers"
+    },
+    {
+     "source": 2,
+     "quote": "They have been observed swimming."
+    },
+    {
+     "source": 2,
+     "quote": "the animal will curl up into a tight ball"
+    },
+    {
+     "source": 2,
+     "quote": "its last resort is to squirt a foul-smelling liquid"
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Mothers raise the young alone",
+   "text": "A female usually has one baby, rarely two, and only she seems to care for it. Newborns have soft scales that harden later. For about three months the mother stays in a much smaller area, foraging with her young. Mothers are extremely protective.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "One or rarely two offspring may be produced."
+    },
+    {
+     "source": 2,
+     "quote": "Parental care seems to be the responsibility only of females."
+    },
+    {
+     "source": 2,
+     "quote": "Newborn pangolins have soft scales, which harden after birth"
+    },
+    {
+     "source": 1,
+     "quote": "In these three months, the range of the mother Pangolin drastically decreases as she travels and forages with her offspring."
+    },
+    {
+     "source": 2,
+     "quote": "Mother pangolins are extremly protective."
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "From forests to farmed land",
+   "text": "Sunda pangolins live across much of Southeast Asia, in more than untouched forest. Their homes include regrown forest, scrub, open savanna, gardens and plantations of rubber or oil palm. They shelter in burrows that they dig or take over from earlier residents, and they spend time in trees.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "It is native to Southeast Asia"
+    },
+    {
+     "source": 1,
+     "quote": "It prefers forested primary, secondary and scrub forest habitats, but also lives in rubber and palm oil plantations."
+    },
+    {
+     "source": 2,
+     "quote": "open savannah country"
+    },
+    {
+     "source": 2,
+     "quote": "cultivated areas such as gardens and plantations"
+    },
+    {
+     "source": 2,
+     "quote": "either excavated with their huge claws or borrowed from previous residents"
+    },
+    {
+     "source": 2,
+     "quote": "spend time within trees resting or searching for food"
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Poaching drives a rapid decline",
+   "text": "Illegal international trade has caused this critically endangered species to decline rapidly. People hunt it for its scales, skin and meat. Habitat loss adds to the pressure. In Singapore, lost habitat and collisions with vehicles are the main dangers. Besides people, its main predators are tigers and clouded leopards.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "an illegal international trade, largely driven by Chinese buyers, has led to a rapid decrease in population"
+    },
+    {
+     "source": 1,
+     "quote": "The Sunda pangolin is currently considered to be critically endangered."
+    },
+    {
+     "source": 1,
+     "quote": "the Sunda pangolin is hunted for its skin, scales, and meat"
+    },
+    {
+     "source": 1,
+     "quote": "Pangolins are also facing habitat loss which has accelerated their population decline."
+    },
+    {
+     "source": 1,
+     "quote": "habitat loss and vehicle collisions are their main dangers in Singapore"
+    },
+    {
+     "source": 1,
+     "quote": "The Sunda pangolin's main predators are humans, tigers, and the clouded leopard."
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Prized for scales, hard to study",
+   "text": "People have used pangolins in medicine, clothing and charms. Some scales are made into rings believed to protect against rheumatic fever. Helping the animals is difficult: they are hard to study in the wild, and their strict diet makes rehabilitation (nursing them back to health) a challenge. Conservation work includes a national action plan and a mapped record of sightings, rescues and road deaths.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "used in both clothing manufacturing and traditional medicine"
+    },
+    {
+     "source": 1,
+     "quote": "Scales are made into rings as charms believed to protect against rheumatic fever"
+    },
+    {
+     "source": 1,
+     "quote": "it is difficult for scientists to study them within their natural habitat"
+    },
+    {
+     "source": 1,
+     "quote": "Pangolins are typically difficult to rehabilitate due to their strict diet requirements."
+    },
+    {
+     "source": 1,
+     "quote": "the creation of the Sunda Pangolin National Conservation Strategy and Action Plan, and a georeferenced database of pangolin sightings, rescues and roadkills"
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Smell guides a toothless hunter with a very long tongue.",
+  "Ants and termites are its specialty.",
+  "Mostly solitary, active at night and able to climb.",
+  "Mothers alone seem to care for the young.",
+  "Illegal trade and habitat loss have driven its decline."
+ ],
+ "conflicts": [
+  "Conservation status: source 2 says near threatened (an old assessment), source 1 and the app say critically endangered. Used source 1.",
+  "Weaning: about three months (source 2) against about 130 days in captivity (source 1). Left out.",
+  "Lifestyle: source 1 calls it largely tree-living, source 2 calls it a ground animal that climbs. Said only that it spends time in trees."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "cards": [
+  {"topic": "body", "title": "A stocky cat built for the cold", "text": "Snow leopards have thick fur, with hairs 5 to 12 cm long, and large nasal cavities inside a short muzzle. They are stocky and short-legged, standing about 56 cm at the shoulder. Males average 45 to 55 kg and females 35 to 40 kg. Small rounded ears and broad paws also help them live in cold mountains.",
+   "evidence": [
+    {"source": 1, "quote": "The fur is thick with hairs measuring 5 to 12 cm"},
+    {"source": 1, "quote": "Its muzzle is short, its forehead domed, and its nasal cavities are large."},
+    {"source": 1, "quote": "They are stocky, short-legged"},
+    {"source": 1, "quote": "reaching a shoulder height of 56 cm"},
+    {"source": 1, "quote": "Males average 45 to 55 kg"},
+    {"source": 1, "quote": "and females 35 to 40 kg"},
+    {"source": 1, "quote": "Its small rounded ears, broad paws, and thick tails are adaptations for living in cold, mountainous environments."}
+   ]},
+  {"topic": "food", "title": "A hunter of mountain sheep and goats", "text": "This cat is a meat eater that can kill animals over three times its own weight. Wild sheep and goats, such as blue sheep, ibex and argali, are important prey. It also catches much smaller animals, including marmots and pikas. What it eats changes with the place, the season and what is available.",
+   "evidence": [
+    {"source": 2, "quote": "They are capable of killing animals more than three to four times their own weight"},
+    {"source": 3, "quote": "the cat’s main prey are ibex, argali and blue sheep"},
+    {"source": 1, "quote": "also hunts smaller mammals such as Himalayan marmot (Marmota himalayana), pika and vole species"},
+    {"source": 1, "quote": "Its diet depends on prey availability and varies across its range and season."}
+   ]},
+  {"topic": "behavior", "title": "Alone, and busiest at dawn and dusk", "text": "Snow leopards usually live alone and are most active around dawn and dusk. By day they often rest near cliffs and ridges. They may move their resting spot several times a day. Instead of roaring, they make sounds such as meows, grunts and high yowls. A soft puff through the nose serves as a greeting when two come close.",
+   "evidence": [
+    {"source": 2, "quote": "most active during dawn and dusk"},
+    {"source": 3, "quote": "the snow leopard is usually solitary"},
+    {"source": 2, "quote": "Cliffs and major ridgelines are preferred for daytime resting."},
+    {"source": 2, "quote": "shift their bedding site multiple times during a day"},
+    {"source": 2, "quote": "snow leopards do not roar. Instead, they emit a high-pitched yowl"},
+    {"source": 1, "quote": "vocalizations include meowing, grunting, prusten and moaning"},
+    {"source": 2, "quote": "could be described as their means of greeting"}
+   ]},
+  {"topic": "family", "title": "Mothers raise the cubs on their own", "text": "Mating usually happens in late winter, and cubs are born between April and June after about three months of pregnancy. The mother gives birth in a rocky den lined with fur shed from her belly. A litter usually has two or three cubs. She raises them by herself for about 18 months.",
+   "evidence": [
+    {"source": 1, "quote": "They usually mate in late winter"},
+    {"source": 1, "quote": "Females have a gestation period of 90–100 days, and the cubs are born between April and June."},
+    {"source": 1, "quote": "The female gives birth in a rocky den or crevice lined with fur shed from her underside."},
+    {"source": 1, "quote": "A litter usually consists of two to three cubs"},
+    {"source": 3, "quote": "for about 18 months, females raise their cubs"}
+   ]},
+  {"topic": "home", "title": "High, steep country across Asia", "text": "Snow leopards range across Asian mountains, including the Himalayas, the Tibetan Plateau, southern Siberia and Mongolia. They mostly live between 3,000 and 4,500 m, in steep, broken, often dry and bare country. In winter they may follow their prey down to lower slopes. Some have home ranges as large as 1,000 square km.",
+   "evidence": [
+    {"source": 1, "quote": "ranging from eastern Hindu Kush, the Himalayas and the Tibetan Plateau to southern Siberia, Mongolia and western China"},
+    {"source": 2, "quote": "generally at altitudes between 3,000 and 4,500 meters"},
+    {"source": 2, "quote": "Steep, rocky and broken terrain"},
+    {"source": 3, "quote": "primarily lives in arid, barren mountain areas"},
+    {"source": 2, "quote": "In the winter they may migrate to lower elevations of 900 meters, following their preferred prey."},
+    {"source": 3, "quote": "some snow leopards have home ranges of up to 1,000 square kilometers"}
+   ]},
+  {"topic": "threats", "title": "People are the main danger", "text": "Human activity is the main reason snow leopard numbers have fallen. The cats are poached, meaning killed illegally, for a trade in their skins and body parts, including bones used in traditional medicine. They also suffer when their habitat and wild prey disappear, and when people persecute them. Adults have few natural predators.",
+   "evidence": [
+    {"source": 2, "quote": "The main factor affecting the population decline of the snow leopard is human activity."},
+    {"source": 1, "quote": "Major threats to the population include poaching and illegal trade of its skins and body parts."},
+    {"source": 1, "quote": "bones are used in traditional Chinese and Mongolian medicine"},
+    {"source": 2, "quote": "declined by at least 20% due to habitat loss, prey loss, poaching and persecution"},
+    {"source": 2, "quote": "they have few natural predators other than humans"}
+   ]},
+  {"topic": "people", "title": "A shy neighbor protected by law", "text": "Snow leopards generally avoid people and are not known to have ever attacked a human in the wild. Several countries protect them by law, and Nepal has done so since 1973. Scientists see them as a sign of a healthy environment. Their appeal can also encourage people to protect high mountain nature as a whole.",
+   "evidence": [
+    {"source": 2, "quote": "generally avoid humans and are not known to have ever attacked a human in the wild"},
+    {"source": 1, "quote": "In Nepal, it has been legally protected since 1973"},
+    {"source": 1, "quote": "Hunting of the snow leopard has been prohibited in Kyrgyzstan since the 1950s."},
+    {"source": 2, "quote": "snow leopards are an important indicator of the health of the environment"},
+    {"source": 2, "quote": "they can help motivate the general public to support the conservation of high-altitude ecosystems"}
+   ]}
+ ],
+ "recap": [
+  "Thick fur and broad paws suit cold mountain life.",
+  "Hunts wild sheep, goats and smaller animals.",
+  "Lives mostly alone, active at dawn and dusk.",
+  "Mothers raise cubs alone for about 18 months.",
+  "Human activity is the main threat."
+ ],
+ "conflicts": [
+  "Status: sources 2 and 3 call it endangered, app says Vulnerable. Left status out. Check the app against a current IUCN listing.",
+  "Lifespan: source 1 gives 15 to 18 years in the wild and up to 25 in captivity, source 2 says wild lifespan is hard to know and gives 21 in captivity. Left out.",
+  "Body length: source 2's nose-to-tail and tail figures look inconsistent with source 1. Left out.",
+  "Population estimates differ between sources 2 and 3 and carry no year. Left out."
+ ]
+}

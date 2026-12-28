@@ -1,0 +1,98 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A deep blue fish built for dim water",
+   "text": "African coelacanths are large blue fish marked with white speckles, a pattern unique to each individual. They average about 45 kg and 1.5 m, and females can reach 2 m. Large eyes help them see in dark water. An organ in the snout is thought to sense electricity. Like sharks, they rely on fat to help them float.",
+   "evidence": [
+    {"source": 2, "quote": "Their bodies are covered in blue scales, which turn brown after death, with a white speckling that is unique to each individual."},
+    {"source": 1, "quote": "averages around 45 kg (99 lb) and 1.5 metres (4 ft 11 in) long"},
+    {"source": 1, "quote": "2 metres (6 ft 7 in) total length for females"},
+    {"source": 1, "quote": "large eyes aid seeing in dark water"},
+    {"source": 2, "quote": "a rostral organ in their snouts that is believed to have an electroperceptive function"},
+    {"source": 2, "quote": "usually found in Chondricthyes (their reliance on fat for buoyancy"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Night hunters that take what they find",
+   "text": "Coelacanths are opportunistic feeders, which means they eat the prey that is available, including various fish. They hunt at night, drifting on their own. Some have been seen doing \"headstands\" to slurp prey out of cracks in underwater lava caves. They can move both the upper and lower jaw, unusual for a backboned animal with a bony skeleton.",
+   "evidence": [
+    {"source": 1, "quote": "Coelacanths are opportunistic in their feeding. Some of their known prey species are fish"},
+    {"source": 2, "quote": "At night, they drift hunt individually."},
+    {"source": 1, "quote": "Some individuals have been seen performing \"headstands\" as feeding behaviour, allowing coelacanth to slurp prey from crevices within lava caves."},
+    {"source": 1, "quote": "ability to move both its upper and lower jaw, which is a unique trait in extant vertebrates that have bone skeletons"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Quiet days gathered in caves",
+   "text": "By day, coelacanths gather in underwater caves, and at night they head out to feed. Although several may share a cave, no social interaction has been observed among them, and any touching appears accidental and peaceful. An individual may use different caves from one night to the next, yet sometimes return to the same cave over many years.",
+   "evidence": [
+    {"source": 2, "quote": "During daylight hours, coelacanths gather in caves"},
+    {"source": 1, "quote": "use the surrounding feeding grounds at night"},
+    {"source": 2, "quote": "there has been no observation of social interactions of any kind among coelacanths in their aggregations. Any physical contact appears to be accidental and non-aggressive."},
+    {"source": 2, "quote": "Individual coelacanths have been observed staying in different caves from night to night, but also will sporadically revisit the same cave over many years."}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Pups that develop inside the mother",
+   "text": "Coelacanth eggs hatch inside the mother, and the young are born fully formed. Yolk from the egg feeds each one as it grows. Pregnant females have been found carrying five to 26 fully developed young. Because pregnancy is so long, females may breed only every two or more years. Mating itself has not been directly observed.",
+   "evidence": [
+    {"source": 1, "quote": "retaining their eggs internally until they hatch"},
+    {"source": 2, "quote": "Embryo development is supported by yolk provisioned by the female."},
+    {"source": 2, "quote": "Gravid females have been found bearing between five and 26 fully developed young at a time."},
+    {"source": 2, "quote": "The long gestation time suggests that females may reproduce at intervals of two or more years."},
+    {"source": 2, "quote": "direct observations of mating behavior are lacking"}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Thinly spread around the western Indian Ocean",
+   "text": "African coelacanths live along the rim of the western Indian Ocean, from South Africa north to Kenya, and around the Comoros and Madagascar. They are widely but very thinly spread, seemingly in small colonies. Their underwater caves lie far below the surface. In the Comoros, the fish's scale patterns resemble the cave walls, which may help them hide.",
+   "evidence": [
+    {"source": 1, "quote": "widely but very sparsely distributed around the rim of the western Indian Ocean, from South Africa northward along the East African coast"},
+    {"source": 1, "quote": "to Kenya, the Comoros, and Madagascar, seemingly occurring in small colonies"},
+    {"source": 1, "quote": "tend to reside in underwater caves"},
+    {"source": 2, "quote": "The scale color patterns of coelacanths resemble the walls of the caves in the Comoros where they spend their daytime hours and may play a role in crypsis."}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Caught by accident in fishing gear",
+   "text": "The greatest cause of coelacanth deaths appears to be bycatch, meaning animals caught by accident while fishing for something else. Gill nets (walls of netting) and deep fishing near shore are involved. People are their only known predator, though coelacanths are considered unfit to eat. In 1998, the whole population was estimated at 500 or fewer.",
+   "evidence": [
+    {"source": 2, "quote": "The greatest source of coelacanth mortality appears to be as bycatch from gill nets or near-shore, deep water fishing."},
+    {"source": 2, "quote": "Humans are the only known predator of coelacanths. They are considered unfit for eating"},
+    {"source": 1, "quote": "In 1998, the total population of the West Indian Ocean coelacanth was estimated to have been 500 or fewer"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Known to fishers before science",
+   "text": "Fishers in the Comoros, where the fish is called gombessa, knew it long before scientists identified one from South Africa in 1938. Since 1989, an international treaty called CITES has banned commercial trade in coelacanths between countries. Other trade, such as sending specimens to museums, needs permits. Some low-value illegal local trade in dead fish still occurred, one researcher noted.",
+   "evidence": [
+    {"source": 1, "quote": "historically known by fishermen around the Comoro Islands (where it is known as gombessa)"},
+    {"source": 1, "quote": "first scientifically recognised from a specimen collected in South Africa in 1938"},
+    {"source": 1, "quote": "was added to Appendix I (threatened with extinction) in 1989. The treaty forbids international trade for commercial purposes and regulates all trade, including sending specimens to museums, through a system of permits."},
+    {"source": 1, "quote": "Convention on International Trade of Endangered Species"},
+    {"source": 2, "quote": "Fricke notes that there does exist some low-value, illegal local trade in dead coelacanths"}
+   ]
+  }
+ ],
+ "recap": [
+  "Each blue coelacanth has its own white speckle pattern.",
+  "Drifts and hunts alone at night.",
+  "Shelters by day in underwater caves.",
+  "Young develop inside the mother through a long pregnancy.",
+  "Accidental catches are a serious danger to a small population."
+ ],
+ "conflicts": [
+  "Pregnancy length: about 12 months (source 1) against 13 months to three years, estimates of 13 months and roughly 3 years (source 2). The app says about 5 years and longest of any backboned animal, which neither source supports.",
+  "Female maturity and lifespan: source 1 says little is known about maturity and source 2 says lifespan is not known for certain (estimates 48 to over 100 years). The app states both firmly. Left out.",
+  "Depth: caves and usual depth 70 to 140 m (source 1) against 100 to 200 m (source 2). Left out.",
+  "Predators: source 2 says people are the only known predator; source 1 says caves likely protect them from predators. Used source 2's 'known'.",
+  "Living fossil: source 2 says form stayed static; source 1 says discoveries show early variety. Left out."
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A slender body with changeable skin",
+   "text": "The mimic octopus is small, reaching about 60 cm including its arms, which are at their widest about as thick as a pencil. A small horn sticks out from each eye. Its natural color is light brown, but it often shows bold white and brown stripes to scare predators. Reflective skin helps it blend in, although it is colorblind.",
+   "evidence": [
+    {"source": 1, "quote": "growing to a total length of about 60 cm (2 ft), including arms, with a diameter approximately that of a pencil at their widest. Small horns protrude from each eye."},
+    {"source": 1, "quote": "natural color is light brown/beige, but it usually takes on a more noticeable hue of striped white and brown to scare off predators"},
+    {"source": 1, "quote": "While colorblind, their bodies are quite reflective, which is what allows them to blend in with their surroundings"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Gliding, reaching and grabbing for prey",
+   "text": "This meat eater pushes out a jet of water through a tube called a siphon to glide over the sand in search of food. Its slender arms reach into holes in sand and cracks in coral, where suction cups grab small crustaceans, such as crabs. It also eats small fish and worms, and sometimes stalks fish.",
+   "evidence": [
+    {"source": 2, "quote": "Diet : Carnivore"},
+    {"source": 1, "quote": "using a jet of water through its siphon to glide over the sand while searching for prey, and using its slender arms to reach into crevices in coral, as well as holes in the sand, and use its suction cups to grab small crustaceans"},
+    {"source": 1, "quote": "mostly consists of small fish, crabs, and worms"},
+    {"source": 1, "quote": "observed and recorded the octopus having the ability to stalk prey and hunt down small fish"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Disguises that may fit the moment",
+   "text": "It can switch between up to 18 animal disguises by changing color, shape and behavior. To look like a jellyfish, it puffs up its mantle, the main body, and trails its arms. It may choose a disguise to suit the situation: one bothered by damselfish copied a sea snake that eats them. Mimicry can also help it approach wary prey.",
+   "evidence": [
+    {"source": 1, "quote": "the mimic octopus can switch between various disguises: up to 18 different marine animals. They do this not by just changing their color, but also their shape and behavior."},
+    {"source": 1, "quote": "jellyfish (by inflating its mantle and trailing its arms behind it)"},
+    {"source": 2, "quote": "into the main body, or the mantle"},
+    {"source": 1, "quote": "The octopus may be able to intelligently use its mimicry based on the situation. For example, a mimic octopus which was being harassed by damselfish mimicked a banded sea snake, a known damselfish predator."},
+    {"source": 1, "quote": "it also uses aggressive mimicry to approach wary prey"}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Parents die after mating and egg laying",
+   "text": "During mating, the male holds the female and uses a special arm to place a packet of sperm inside her mantle. She keeps it for a few months. When she lays her eggs, the stored sperm fertilizes them on their way out. The male dies a few months after mating, and the female dies shortly after laying.",
+   "evidence": [
+    {"source": 2, "quote": "the males hold onto the females and use their mating arm, called a hectocotylus, to insert a sperm sac, called a spermatophore, into the main body, or the mantle, of the female. The sac is placed in a holding area for a few months later when the female lays its eggs"},
+    {"source": 2, "quote": "which have been fertilized by the sperm in the packet on their way out of the female’s body. The male dies a few months after mating and the female dies a short time after laying eggs."}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Shallow sand and mud in warm seas",
+   "text": "Mimic octopuses live in the Indo-Pacific, from the Red Sea to New Caledonia, with most recorded sightings in Indonesia. They mainly use sand or silt, which is very fine mud, in water less than 15 m deep. Unlike many octopuses that favor reefs, they prefer river mouths and estuaries. At night they hide in a burrow.",
+   "evidence": [
+    {"source": 1, "quote": "ranging from the Red Sea and Gulf of Oman in the west to New Caledonia in the east"},
+    {"source": 1, "quote": "Most documented observations are from Indonesia. It is primarily found in areas with sand or silt at depths of less than 15 m (49 ft)."},
+    {"source": 1, "quote": "It prefers river mouths and estuaries, as opposed to reefs which are usually preferred as shelter by other types of octopus."},
+    {"source": 2, "quote": "At night, it hides in a burrow."}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "What researchers have noticed so far",
+   "text": "Scientists first found this octopus in 1998, off the Indonesian island of Sulawesi. In a study from 2008, one individual was seen copying a flatfish nearly 500 times over five days, suggesting this may be a favorite disguise. DNA research also indicates that its long arms and flatfish-like way of swimming developed at the same time.",
+   "evidence": [
+    {"source": 2, "quote": "The mimic octopus was discovered in 1998 off the coast of Sulawesi, Indonesia."},
+    {"source": 1, "quote": "a 2008 study showed that over a period of 5 days, nearly 500 instances of flatfish mimicry were seen by a single individual"},
+    {"source": 1, "quote": "The octopus' mimicry of flatfish may be its preferred guise"},
+    {"source": 1, "quote": "According to DNA sequence analysis, the second evolved trait was the simultaneous development of its lengthy arms and its flatfish-like swimming ability."}
+   ]
+  }
+ ],
+ "recap": [
+  "A small octopus with slender arms and reflective skin.",
+  "It forages over sand for fish and crustaceans.",
+  "It can copy many animals, possibly to suit the situation.",
+  "Both parents die within months of mating.",
+  "It favors shallow sand and mud in the Indo-Pacific."
+ ],
+ "conflicts": [
+  "Red List status: 'Not evaluated' (source 2) against Least Concern (app). The app status needs checking. Left out.",
+  "Source 3 is an unrelated paper on population noise, not about this octopus. Not used.",
+  "No threats card: the sources give no human threats and only note exposure to predators while foraging."
+ ]
+}

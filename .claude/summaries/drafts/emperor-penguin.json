@@ -1,0 +1,99 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "Built to hold heat and dive deep",
+   "text": "Emperor penguins are the tallest and heaviest living penguins, weighing 22 to 45 kg. Black backs and heads contrast with white bellies and yellow to orange ear patches. Dense feathers and a layer of fat protect against cold. Their solid bones help them withstand the pressure of deep dives, and their heart rate slows to save oxygen.",
+   "evidence": [
+    {"source": 1, "quote": "the tallest and heaviest of all living penguin species"},
+    {"source": 1, "quote": "weighing from 22 to 45 kg (49 to 99 lb)"},
+    {"source": 1, "quote": "Feathers of the head and back are black and sharply delineated from the white belly, pale-yellow breast and bright-yellow ear patches."},
+    {"source": 2, "quote": "patches of orange and yellow"},
+    {"source": 1, "quote": "Dense feathers provide 80–90% of its insulation and it has a layer of sub-dermal fat"},
+    {"source": 1, "quote": "The bones of the penguin are solid rather than air-filled, which eliminates the risk of mechanical barotrauma."},
+    {"source": 1, "quote": "heart rate is reduced to as low as 15–20 beats per minute"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Fish first, with krill and squid",
+   "text": "Emperor penguins catch their food in the ocean, mainly fish, shelled animals such as krill, and squid. Fish are usually the most important, especially the Antarctic silverfish, though the menu varies from one population to another. A rough, spiky tongue helps them hold slippery prey. Birds hunting together may coordinate when they dive and surface.",
+   "evidence": [
+    {"source": 1, "quote": "The emperor penguin's diet consists mainly of fish, crustaceans and cephalopods, although its composition varies from population to population. Fish are usually the most important food source, and the Antarctic silverfish"},
+    {"source": 1, "quote": "as well as Antarctic krill"},
+    {"source": 1, "quote": "the glacial squid"},
+    {"source": 2, "quote": "Emperor penguins have a rough and spiky-textured tongue, which helps them catch and eat slippery fish and squids more easily."},
+    {"source": 1, "quote": "birds hunting together may coordinate their diving and surfacing"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Social birds that know voices",
+   "text": "Emperor penguins are social both at the breeding colony and while hunting. They have no fixed nest site to mark where a partner or chick is, so they recognize each other by voice. Their calls use two pitches at once and differ from bird to bird more than in any other penguin. Chicks whistle to beg for food and contact parents.",
+   "evidence": [
+    {"source": 1, "quote": "The emperor penguin is a social animal in its nesting and its foraging behaviour"},
+    {"source": 1, "quote": "As the species has no fixed nesting sites that individuals can use to locate their own partner or chick, emperor penguins must rely on vocal sounds alone for identification."},
+    {"source": 1, "quote": "displaying the widest variation in individual calls of all penguin species. Calling emperor penguins use two frequency bands simultaneously."},
+    {"source": 1, "quote": "Chicks use a frequency-modulated whistle to beg for food and to contact parents."}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "A long walk to start a family",
+   "text": "Breeding begins as the Antarctic winter sets in, around March and April. Adults travel to their colonies, often walking 50 to 120 km from the edge of the sea ice. Courtship can last up to six weeks. A pair has one mate at a time, and partners spend most of the breeding season apart, finding each other again by calling.",
+   "evidence": [
+    {"source": 1, "quote": "at the start of the Antarctic winter, in March and April, when all mature emperor penguins travel to colonial nesting areas, often walking 50 to 120 km (31 to 75 mi) inland from the edge of the pack ice"},
+    {"source": 2, "quote": "A long courtship period begins, lasting up to 6 weeks"},
+    {"source": 2, "quote": "Emperor penguins have a monogamous mating system."},
+    {"source": 2, "quote": "Mates rely on these specialized vocal calls during the breeding seasons to locate each other, because they spend the majority of their time apart."}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Coastal sea ice around Antarctica",
+   "text": "Emperor penguins live around Antarctica and almost always breed on stable sea ice near the coast. Ice cliffs and icebergs often give their colonies some shelter from the wind, which may reach 144 km per hour. Air temperatures can fall to minus 40 degrees Celsius. From January to March, the birds spread out into the ocean.",
+   "evidence": [
+    {"source": 1, "quote": "It almost always breeds on stable pack ice near the coast"},
+    {"source": 1, "quote": "Breeding colonies are usually in areas where ice cliffs and icebergs provide some protection from the wind."},
+    {"source": 1, "quote": "air temperatures may reach −40 °C (−40 °F), and wind speeds may reach 144 km/h (89 mph)"},
+    {"source": 1, "quote": "the species disperses into the oceans from January to March"},
+    {"source": 1, "quote": "The emperor penguin has a circumpolar distribution in the Antarctic"}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Melting sea ice and hungry hunters",
+   "text": "Loss and early break-up of sea ice, driven by climate change, is the main reason numbers are projected to halve by the 2080s. Natural predators add to the danger. Southern giant petrels, large seabirds, cause over a third of chick deaths in some colonies. In the water, killer whales and leopard seals can prey on emperor penguins.",
+   "evidence": [
+    {"source": 1, "quote": "projections that its population would halve by the 2080s, primarily because of the loss and early break-up of Antarctic sea ice"},
+    {"source": 2, "quote": "due to climate change"},
+    {"source": 1, "quote": "Southern giant petrels (Macronectes giganteus) are the predominant land predator of chicks, responsible for over one-third of chick deaths in some colonies"},
+    {"source": 2, "quote": "Because of their large size, emperor penguins may be unfavorable to killer whales and leopard seals, provided smaller penguins are abundant."},
+    {"source": 2, "quote": "are also marine predators of penguins, and have been observed to kill emperor penguins"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "A subject for science and film",
+   "text": "Scientists study emperor penguins to learn how bodies and behavior cope with extreme cold. In 1971, the American researcher Gerry Kooyman published results from recording devices attached to the birds, which transformed the study of how penguins hunt at sea. The 2005 French film released in English as March of the Penguins brought their breeding cycle to wide audiences.",
+   "evidence": [
+    {"source": 2, "quote": "Researchers study emperor penguins in order to understand the physical and behavioral adaptations that allow them to withstand extremely cold temperatures."},
+    {"source": 1, "quote": "The American physiologist Gerry Kooyman revolutionised the study of penguin foraging behaviour in 1971 when he published his results from attaching automatic dive-recording devices to emperor penguins."},
+    {"source": 1, "quote": "Widely distributed in cinemas in 2005, the French documentary La Marche de l'empereur, which was also released with the English title March of the Penguins, told the story of the penguins' reproductive cycle."}
+   ]
+  }
+ ],
+ "recap": [
+  "The biggest living penguin, insulated by feathers and fat.",
+  "Hunts fish, krill and squid in the ocean.",
+  "Partners and chicks know each other by voice.",
+  "Breeds in winter, mostly on coastal sea ice.",
+  "Loss of sea ice is the main danger ahead."
+ ],
+ "conflicts": [
+  "Date of Endangered listing: source 1 says December 2026; the app says April 2026 and cites an April IUCN release. Source 1 looks wrong. Date left out.",
+  "Status: source 2 still says Near Threatened and projects a 27% decline; outdated against source 1. Used source 1.",
+  "Height: 100 to 120 cm body length and a measured maximum standing height of 1.08 m (source 1) against 101 to 132 cm standing (source 2). The app says 1.1 to 1.2 m tall, which may be too high. Left out.",
+  "Calls after pairing: source 2 says bonded pairs stop vocalizing, yet also says mates locate each other by calls. Silence claim left out."
+ ]
+}

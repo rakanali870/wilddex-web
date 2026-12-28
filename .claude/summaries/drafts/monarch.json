@@ -1,0 +1,94 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "Bright colors that send a warning",
+   "text": "A monarch's orange wings warn predators that it is poisonous. Black borders and veins cross the wings. Females have thicker veins, while males carry a small dark patch of scent scales on each hind wing, used in courtship. From a distance, a monarch can blend into its surroundings, and its spots can sometimes look like a larger animal's eyes.",
+   "evidence": [
+    {"source": 2, "quote": "Orange is considered a warning color, which will warn predators that monarchs are poisonous"},
+    {"source": 2, "quote": "bright orange with black borders and black veins. The veins on the female are thicker than those of the male."},
+    {"source": 1, "quote": "small, black, fuzzy spots on their hind wings, which are scent glands used for courtship"},
+    {"source": 2, "quote": "From a distance, monarchs can blend into their surroundings. Sometimes, their spots will appear to be the eyes of a larger animal"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Leaves first, then flower nectar",
+   "text": "A monarch's diet changes completely as it grows up. Caterpillars eat milkweed and store its cardiac glycosides, natural chemicals that protect them from predators. Adults drink nectar from many kinds of flowers. They prefer sturdy plants with fairly flat blooms, such as sunflowers and asters, or long clusters of many small flowers.",
+   "evidence": [
+    {"source": 1, "quote": "Although monarch larvae eat only milkweed, adult monarchs and other pollinators feed on the nectar of many plants"},
+    {"source": 2, "quote": "they acquire and store cardiac glycosides, secondary plant compounds that protect them from predation"},
+    {"source": 1, "quote": "Adult monarchs prefer to feed on sturdy plants that have relatively flat surfaces (sunflowers, asters) or long multi-flowering inflorescences"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Two North American migration routes",
+   "text": "North America has two distinct monarch populations that travel to different winter homes. Those breeding in the East spend winter in the volcanic mountains of central Mexico. Western breeders head to the California coast. No single butterfly makes the whole yearly round trip. Each one covers only part of a journey that takes several generations and carries many risks.",
+   "evidence": [
+    {"source": 2, "quote": "There are two distinct populations in the North America, those that breed in the East and those that breed in the West."},
+    {"source": 2, "quote": "overwinters in the volcanic mountains of eastern Michoacan in central Mexico. The Western breeders spend their winters along the California coast."},
+    {"source": 1, "quote": "long-distance journeys that are fraught with risks. This is a multi-generational migration, with individual monarchs only making part of the full journey."}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "From one egg to a butterfly",
+   "text": "A female lays her eggs one at a time, usually under a young milkweed leaf. The caterpillar grows through five stages, shedding its skin after each. It then forms a chrysalis, a protective case where its body transforms. The trip from egg to adult takes as little as 25 days in warmth, or up to seven weeks in cool spring weather.",
+   "evidence": [
+    {"source": 1, "quote": "Female monarchs lay eggs singly, most often on the underside of a young leaf of a milkweed plant"},
+    {"source": 1, "quote": "has five stages (instars), molting at the end of each instar"},
+    {"source": 2, "quote": "forms a case around itself called a chrysalis. Inside the chrysalis it changes its body"},
+    {"source": 1, "quote": "in as little as 25 days, extending to as many as seven weeks during cool spring conditions"}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Open country and sheltering trees",
+   "text": "Monarchs mostly live in open country, where breeding depends on finding milkweed. Frost is a danger to them, and in winter they need dense tree cover. Many California winter sites are in eucalyptus trees, which were brought from Australia. Beyond the Americas, the monarch species also lives in places such as Australia, New Zealand and Western Europe.",
+   "evidence": [
+    {"source": 2, "quote": "predominantly open country, frost intolerant species whose range of breeding habitats is greatly dependent upon the presence of asclepiad flora (milkweeds)"},
+    {"source": 2, "quote": "The monarch requires dense tree cover for overwintering"},
+    {"source": 2, "quote": "the majority of the present sites in California are associated with Eucalyptus trees"},
+    {"source": 2, "quote": "These trees were introduced from Australia"},
+    {"source": 2, "quote": "North and South America and the Caribbean to Australia, New Zealand"},
+    {"source": 2, "quote": "Western Europe"}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Shrinking winter colonies",
+   "text": "Far fewer monarchs now gather at winter sites than in the 1990s. A 2014 comparison found drops of more than 90 percent east of the Rocky Mountains and more than 50 percent in the West. Milkweed losses have been linked to crops engineered to survive weed killers. Weather and road traffic also take a toll. Natural predators are not blamed for the long decline.",
+   "evidence": [
+    {"source": 1, "quote": "Based on a 2014 20-year comparison, the overwintering numbers west of the Rocky Mountains have dropped more than 50% since 1997 and the overwintering numbers east of the Rockies have declined by more than 90% since 1995."},
+    {"source": 1, "quote": "Declines in milkweed abundance and monarch populations between 1999 and 2010 are correlated with the adoption of herbicide-tolerant genetically modified (GM) corn and soybeans"},
+    {"source": 1, "quote": "Climate variations during the fall and summer affect butterfly reproduction."},
+    {"source": 1, "quote": "monarchs crossing roads are hit by traffic"},
+    {"source": 1, "quote": "none of these is suspected of causing harm to the overall population, or are the cause of the long-term declines in winter colony sizes"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "A butterfly many people champion",
+   "text": "The monarch is the state insect of seven US states. It was also the first butterfly to have its genome, its full set of genetic instructions, sequenced. Concern over falling winter numbers has inspired conservation work. Efforts include asking farm companies and others to leave unsprayed areas for breeding, and creating flower habitat along roads and power lines.",
+   "evidence": [
+    {"source": 1, "quote": "The monarch is the state insect of Alabama, Idaho, Illinois, Minnesota, Texas, Vermont, and West Virginia."},
+    {"source": 1, "quote": "The monarch was the first butterfly to have its genome sequenced."},
+    {"source": 1, "quote": "reports of declining numbers of overwintering butterflies have inspired efforts to conserve the species"},
+    {"source": 1, "quote": "Agriculture companies and other organizations are being asked to set aside unsprayed areas to allow monarchs to breed."},
+    {"source": 1, "quote": "help establish and maintain pollinator habitats along corridors containing power lines and roadways"}
+   ]
+  }
+ ],
+ "recap": [
+  "Orange wings warn that this butterfly is poisonous.",
+  "Caterpillars need milkweed, while adults drink flower nectar.",
+  "Eastern and western monarchs winter in different places.",
+  "Winter colonies have shrunk sharply since the 1990s.",
+  "Unsprayed land and flower habitat can help."
+ ],
+ "conflicts": [
+  "Chrysalis time: about two weeks (source 1) against 9 to 15 days (source 2). Left out.",
+  "Source 1 says eastern breeding numbers have not declined while winter colonies have. Described only the winter colonies; the app text about harm to the species is not contradicted."
+ ]
+}

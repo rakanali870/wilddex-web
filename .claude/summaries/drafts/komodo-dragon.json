@@ -1,0 +1,99 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A giant lizard with serrated teeth",
+   "text": "The Komodo dragon is the largest living lizard. Wild adults usually weigh around 70 kg. Rough scales cover a sturdy body with strong limbs and a powerful tail, and adults are a dull brown to grayish red. Its teeth are flattened, curved backward and serrated, or edged like a saw, much like those of many extinct meat-eating dinosaurs.",
+   "evidence": [
+    {"source": 1, "quote": "It is the largest extant species of lizard"},
+    {"source": 1, "quote": "In the wild, adult Komodo dragons usually weigh around 70 kg (150 lb)"},
+    {"source": 2, "quote": "Adults dull and uniform in color, from brown to grayish red. Their robust bodies are uniformly covered in rough scales. They have strong limbs and a powerful, muscular tail."},
+    {"source": 1, "quote": "teeth that are laterally flattened, recurved, and with serrated tooth crowns"},
+    {"source": 1, "quote": "This is the same type of dentition observed in many extinct theropod dinosaurs."}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "A top predator that also scavenges",
+   "text": "Komodo dragons hunt live animals and also eat carrion, meaning animals that are already dead. A hunting dragon may wait in ambush, then charge suddenly. Its tongue tip is its main scent detector. When several gather at food, the largest males eat first, then smaller males and females. Juveniles come last, and they also hunt small prey such as grasshoppers and geckos.",
+   "evidence": [
+    {"source": 2, "quote": "often scavenges for food, but individuals can also run quickly and hunt stealthily"},
+    {"source": 1, "quote": "When suitable prey arrives near a dragon's ambush site, it will suddenly charge at the animal at high speeds"},
+    {"source": 2, "quote": "the tip of its tongue is its primary scent detector"},
+    {"source": 2, "quote": "the largest males are always first to eat, followed by smaller males and females, and then by juveniles"},
+    {"source": 2, "quote": "Juveniles feed on grasshoppers, beetles, small geckos, eggs, birds, and eventually small mammals."},
+    {"source": 1, "quote": "Komodo dragons are apex predators."}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Solitary roamers that dig burrows",
+   "text": "Komodo dragons mostly live alone, coming together to breed and to eat. They are most active by day, roaming home ranges that can overlap with those of others. At night and in very hot weather, they retreat into burrows they have dug. They can sprint up to 20 km per hour and dive up to 4.5 m.",
+   "evidence": [
+    {"source": 1, "quote": "Komodo dragons are solitary, coming together only to breed and eat."},
+    {"source": 1, "quote": "it is most active in the day"},
+    {"source": 2, "quote": "They do not defend these home ranges, so ranges can overlap"},
+    {"source": 2, "quote": "digs burrows that it retreats into at night and when the weather is very hot"},
+    {"source": 1, "quote": "They are capable of running rapidly in brief sprints up to 20 km/h (12 mph), diving up to 4.5 m (15 ft)"}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Wrestling males and tree-climbing young",
+   "text": "Males wrestle upright for the chance to mate. Females lay up to 30 eggs, bury them in the ground and may lie on the nest, but give no care after hatching. The young climb into trees, partly to avoid being eaten by adults. In captivity, some females have produced young without a male, from unfertilized eggs.",
+   "evidence": [
+    {"source": 2, "quote": "They wrestle in an upright position to try to throw the loser to the ground"},
+    {"source": 2, "quote": "Females lay up to thirty eggs about a month later"},
+    {"source": 2, "quote": "The eggs are buried in the earth"},
+    {"source": 2, "quote": "They then lie on the nest while the eggs are incubating, but there is no evidence of any parental care once the eggs hatch."},
+    {"source": 2, "quote": "Young Komodo dragons live in trees to avoid falling prey to older members of the species."},
+    {"source": 1, "quote": "Flora, a captive Komodo dragon living in the Chester Zoo in England, was the second known Komodo dragon to have laid unfertilised eggs: she laid 11 eggs, and seven of them hatched"}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Open lowlands on a few islands",
+   "text": "Wild Komodo dragons live only on certain Indonesian islands, including Komodo, Rinca and Flores. They prefer hot, dry, low places. Adults mainly use tropical savanna, which is grassland with scattered trees, especially open areas with tall grass and bushes. They also turn up on beaches, ridge tops and dry riverbeds, while the youngest live in forest.",
+   "evidence": [
+    {"source": 1, "quote": "endemic to the Indonesian islands of Komodo, Rinca, Flores, Gili Dasami, and Gili Motang"},
+    {"source": 1, "quote": "prefers hot and dry places"},
+    {"source": 2, "quote": "Adult Komodo dragons live mainly in tropical savannah forests. They prefer open lowland areas with tall grasses and bushes"},
+    {"source": 2, "quote": "such as beaches, ridge tops, and dry riverbeds"},
+    {"source": 2, "quote": "Young Komodo dragons are arboreal and live in forested regions until they are eight months old."}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Less prey, poaching and lost habitat",
+   "text": "People are behind the main pressures that have left Komodo dragons Endangered. These are a shrinking supply of prey, poaching (illegal hunting) and human activity spreading into their habitat. Adults have no predators. Young dragons are far more exposed, and often fall prey to adult dragons, larger mammals and birds.",
+   "evidence": [
+    {"source": 2, "quote": "This status is the result of a combination of prey depletion, poaching, and habitat encroachment by humans."},
+    {"source": 2, "quote": "Adult Komodo dragons are at the top of their food chain and do not have any predators. Juveniles often fall prey to adults, larger mammals, and birds."}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Respected neighbors, protected by a park",
+   "text": "A traditional belief of the Komodo people holds that they share a spiritual mother with the dragons. Attacks on people are rare but can be deadly: the national park reported 24 attacks, five fatal, from 1974 to 2012. That park was founded in 1980 to protect the dragons, which also draw many visitors interested in nature.",
+   "evidence": [
+    {"source": 1, "quote": "a traditional belief by the Komodo people that they share the same spiritual mother as the dragons"},
+    {"source": 1, "quote": "Attacks on humans are rare"},
+    {"source": 1, "quote": "between 1974 and 2012, there were 24 reported attacks on humans, five of them fatal"},
+    {"source": 1, "quote": "Komodo National Park was founded in 1980 to protect Komodo dragon populations"},
+    {"source": 2, "quote": "Komodo dragons are an important ecotourism draw."}
+   ]
+  }
+ ],
+ "recap": [
+  "The largest living lizard, with saw-edged teeth.",
+  "Hunts by ambush and also eats animals already dead.",
+  "Lives mostly alone and shelters in burrows.",
+  "Young climb trees to stay clear of adults.",
+  "Human pressures have left it Endangered."
+ ],
+ "conflicts": [
+  "Saliva bacteria: source 1 cites 2013 research that the mouth bacteria are ordinary; source 2 says bacteria-rich saliva infects prey. Left out; the app agrees with source 1.",
+  "Diet: source 2 says mainly carrion; source 1 says newer research shows frequent ambush of live prey. Said only that they do both.",
+  "Mating months: May to August (source 1) against July and August (source 2). Left out."
+ ]
+}

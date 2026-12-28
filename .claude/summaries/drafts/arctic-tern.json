@@ -1,0 +1,99 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A light seabird with a forked tail",
+   "text": "An Arctic tern weighs only about 100 g. It has long, narrow wings and a deeply forked tail. In the breeding season it is mainly gray and white, with a black cap, white cheeks and a blood-red bill and feet. Its legs are so short that it seems to crouch when standing. Males and females look similar.",
+   "evidence": [
+    {"source": 1, "quote": "weigh around 100 g"},
+    {"source": 1, "quote": "the Arctic tern has high aspect ratio wings and a tail with a deep fork"},
+    {"source": 1, "quote": "In the breeding season they are mainly grey and white, with a blood-red beak and feet, a black crown and nape, and white cheeks."},
+    {"source": 2, "quote": "Their legs are so short that the birds appear to be crouched when standing."},
+    {"source": 1, "quote": "Both sexes are similar in appearance."}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Diving for small fish",
+   "text": "Small fish are the most important food, including young herring, cod, sand eels and capelin. Terns also eat krill and other crustaceans, which are relatives of crabs, and sometimes insects or berries. A tern may hover over the water, then dive with a splash, often going right under. It may also startle other birds into dropping their catch.",
+   "evidence": [
+    {"source": 1, "quote": "Fish species comprise the most important part of the diet"},
+    {"source": 1, "quote": "Prey species are immature (1–2-year-old) shoaling species such as herring, cod, sandlances, and capelin."},
+    {"source": 2, "quote": "sand eel, and small crustaceans"},
+    {"source": 1, "quote": "Among the marine crustaceans eaten are amphipods, crabs and krill. Sometimes, these birds also eat molluscs, marine worms, or berries, and on their northern breeding grounds, insects."},
+    {"source": 2, "quote": "Arctic terns hover 30-40 feet over the water on beating wings and then dive suddenly into the water with a splash, often completely submerging"},
+    {"source": 1, "quote": "occasionally engage in kleptoparasitism by swooping at birds so as to startle them into releasing their catches"}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Social travelers that chase the daylight",
+   "text": "Each year Arctic terns fly from their northern breeding grounds to the Antarctic and back, seeing more daylight than any other creature. Even the shortest distance between the two areas is 19,000 km. One chick marked with a leg ring in England in 1982 reached Australia just three months after learning to fly. Terns are very sociable and utter shrill calls.",
+   "evidence": [
+    {"source": 1, "quote": "it flies from its Arctic breeding grounds to the Antarctic and back again each year. The shortest distance between these areas is 19,000 km (12,000 mi)."},
+    {"source": 1, "quote": "more daylight than any other creature on the planet"},
+    {"source": 1, "quote": "an Arctic tern ringed as an unfledged chick on the Farne Islands in Northumberland, UK, in the northern summer of 1982 that reached Melbourne, Australia, in October, just three months after fledging"},
+    {"source": 2, "quote": "utter a shrill \"kee-kee\" or \"kee-kahr\""},
+    {"source": 2, "quote": "Terns are very sociable and nest in large colonies"}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Fish gifts and partners for life",
+   "text": "Arctic terns mate for life and start breeding around their third or fourth year. In courtship a female chases a male high into the air, and later the male offers her fish. Both choose and defend the nest site, often a simple hollow in sand or moss. Usually two eggs hatch after about three weeks, and chicks fly some weeks later.",
+   "evidence": [
+    {"source": 1, "quote": "Breeding begins around the third or fourth year. Arctic terns mate for life"},
+    {"source": 1, "quote": "a female will chase the male to a high altitude and then slowly descend. This display is followed by \"fish flights\", where the male will offer fish to the female."},
+    {"source": 1, "quote": "Both sexes agree on a site for a nest, and both will defend the site."},
+    {"source": 2, "quote": "The nest usually consists of a hollow in sand, gravel or moss."},
+    {"source": 1, "quote": "It lays from one to three eggs per clutch, most often two."},
+    {"source": 2, "quote": "are incubated for 21-22 days. Young fly about 21-28 days after hatching"}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Northern coasts and southern icy seas",
+   "text": "Arctic terns breed all around the far north, in Europe, Asia and North America. Their colonies are on coasts and islands, and sometimes inland on tundra, the treeless northern land, near water. During the southern summer they are found at sea, reaching the northern edge of the Antarctic ice.",
+   "evidence": [
+    {"source": 1, "quote": "This bird has a circumpolar breeding distribution covering the Arctic and subarctic regions of Europe"},
+    {"source": 1, "quote": "Asia, and North America"},
+    {"source": 1, "quote": "Breeding takes place in colonies on coasts, islands and occasionally inland on tundra near water."},
+    {"source": 1, "quote": "During the southern summer, it can be found at sea, reaching the northern edge of the Antarctic ice."}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Hunting, poisons and scarce fish",
+   "text": "Around 1900, hunters killed tens of thousands of terns for feathers for women's hats, and the insecticide DDT later killed many. Hunting has greatly reduced Arctic terns in western Greenland since 1950. In Iceland, a crash in sand eels led to the bird being listed as vulnerable there in 2018. Gulls, foxes and rats take terns or their eggs.",
+   "evidence": [
+    {"source": 2, "quote": "In the last decade of the 19th century and in the first decade of the present one, plume hunters killed tens of thousands of terns for their plumage for women's hats."},
+    {"source": 2, "quote": "Massive spraying of marshes with insecticides (DDT) for mosquito control has killed many terns"},
+    {"source": 1, "quote": "Exploitation continues in western Greenland, where the population of the species has been reduced greatly since 1950. In Iceland, the Arctic tern has been regionally uplisted to vulnerable as of 2018, due to the crash of sand eel"},
+    {"source": 2, "quote": "Foxes, raccoons, weasels, rats, gulls, and other seabirds are all predators of terns and their eggs."}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Bold nest guards and a satellite namesake",
+   "text": "Arctic terns defend their nests fiercely and will strike people on the head, sometimes drawing blood, though they cannot seriously injure someone. They appear on stamps from places including Canada and Iceland. A European group of weather satellites, EPS-Sterna, is named for their long journeys. Researchers can also compare them with other birds when studying climate change.",
+   "evidence": [
+    {"source": 1, "quote": "It will attack humans and large predators, usually striking the top or back of the head. Although it is too small to cause serious injury to an animal of a human's size, it is still capable of drawing blood"},
+    {"source": 1, "quote": "Countries include Canada, Finland, Iceland, and Cuba."},
+    {"source": 1, "quote": "A European constellation of weather satellites in polar orbits is named EPS-Sterna in reference to the bird's long migrations."},
+    {"source": 1, "quote": "can be used as a control to investigate the effect of climate change on breeding species"}
+   ]
+  }
+ ],
+ "recap": [
+  "A light bird with a forked tail and red bill.",
+  "It mostly eats small fish, often caught by diving.",
+  "Pairs mate for life and guard their nests fiercely.",
+  "It travels between the Arctic and Antarctic each year.",
+  "Hunting and food shortages have hurt some populations."
+ ],
+ "conflicts": [
+  "Yearly distance for Netherlands birds: about 48,700 km (source 1) against about 90,000 km (app). Worth checking the app lesson. All yearly figures left out.",
+  "Body length: 33 to 36 cm (source 1 and app) against 36 to 43 cm (source 2). Left out.",
+  "Colony site: most return to the same colony (source 1) against colonies not always in the same area (source 2). Left out."
+ ]
+}

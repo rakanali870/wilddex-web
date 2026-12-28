@@ -1,0 +1,93 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "Small wings on a heavy parrot",
+   "text": "Compared with body size, kākāpō wings are the smallest of any parrot, with short, rounded feathers. Males average about 2 kg and females 1.5 kg, though males can reach 4 kg. The bird has an owl-like face and a waddling walk. It is possibly the longest-lived bird species, with a life of 60 to 90 years.",
+   "evidence": [
+    {"source": 1, "quote": "it has the smallest relative wing size of any parrot. Its wing feathers are shorter, more rounded"},
+    {"source": 1, "quote": "Males are significantly heavier than females with an average weight of 2 kg (4.4 lb) compared with just 1.5 kg (3.3 lb) for females."},
+    {"source": 2, "quote": "with males weighing up to 4 kg"},
+    {"source": 2, "quote": "with an owl-like face and a waddling gait"},
+    {"source": 2, "quote": "and possibly the longest"},
+    {"source": 2, "quote": "bird species, living 60&ndash;90 years"}
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "A plant eater with a grinding beak",
+   "text": "Kākāpō eat no animals. Their menu includes green shoots, leaf buds, roots, tubers (swollen underground parts), seeds, nuts, berries and other fruit. They also take pollen, moss, fungi and even tree bark. The beak is shaped to grind food finely. That may be why the gizzard, a part of the stomach that grinds food, is very small for a bird this size.",
+   "evidence": [
+    {"source": 1, "quote": "It is entirely herbivorous, eating green shoots, leaf buds, roots, rhizomes and tubers of native plants, as well as seeds, nuts, berries, other fruits, pollen, moss, fungi and even the bark and sapwood of trees."},
+    {"source": 1, "quote": "The beak of the kākāpō is adapted for grinding food finely. For this reason, the kākāpō has a very small gizzard compared to other birds of their size."}
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Night walkers that climb to treetops",
+   "text": "Kākāpō are mainly active at night. During the day they roost, or rest, under cover in trees or on the ground. After dark they move around their territories. Although they cannot fly, they are excellent climbers that can reach the tops of the tallest trees, often using their wings for balance.",
+   "evidence": [
+    {"source": 1, "quote": "The kākāpō is primarily nocturnal; it roosts under cover in trees or on the ground during the day and moves around its territories at night."},
+    {"source": 1, "quote": "Though the kākāpō cannot fly, it is an excellent climber, ascending to the crowns of the tallest trees. While climbing, it frequently uses its wings for balance."}
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Males display and females choose",
+   "text": "Kākāpō are the only parrot that breeds in a lek, a loose gathering where males compete for attention. Females listen to the displays and choose a mate by their quality. No pairs form, and the two meet only to mate. Hatching is a struggle: 61 percent of eggs fail, one result of inbreeding, or breeding among close relatives.",
+   "evidence": [
+    {"source": 2, "quote": "the world&rsquo;s only lek"},
+    {"source": 1, "quote": "Males loosely gather in an arena and compete with each other to attract females."},
+    {"source": 1, "quote": "They choose a mate based on the quality of his display"},
+    {"source": 1, "quote": "No pair bond is formed; males and females meet only to mate."},
+    {"source": 1, "quote": "they are extremely inbred and have low genetic diversity. This manifests in lower disease resistance and infertility problems: 61% of kākāpō eggs fail to hatch."}
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Once widespread, now in protected refuges",
+   "text": "Before people arrived, kākāpō lived throughout both main islands of New Zealand, in places such as tussock grassland, scrub and coastal areas. Today they live only on protected offshore islands and in a fenced sanctuary on the mainland. In the 1980s birds were moved to islands without predators, partly to avoid spreading harmful diseases.",
+   "evidence": [
+    {"source": 1, "quote": "Before the arrival of humans, the kākāpō was widely distributed throughout both main islands of New Zealand."},
+    {"source": 1, "quote": "Kākāpō lived in a variety of habitats, including tussocklands, scrublands and coastal areas."},
+    {"source": 2, "quote": "Today, kākāpō live only on protected offshore islands and in a fenced mainland sanctuary."},
+    {"source": 1, "quote": "In the 1980s the kākāpō were translocated to islands with no predators to maintain their genetic diversity, to avoid spreading harmful diseases"}
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Hunting, predators and disease",
+   "text": "Numbers plunged after people arrived, because of hunting, predators and lost habitat. Predators, disease and poor hatching remain problems. Of 21 chicks hatched from 1981 to 1994, nine were killed by rats, or died and were then eaten by them. In 2019, a fungal disease called aspergillosis infected 21 birds on one island and led to nine deaths.",
+   "evidence": [
+    {"source": 2, "quote": "numbers plummeted after human arrival due to hunting, predators and habitat loss"},
+    {"source": 2, "quote": "Threats: Predators, disease, low hatching success"},
+    {"source": 1, "quote": "Of 21 chicks that hatched between 1981 and 1994, nine were either killed by rats or died and were subsequently eaten by rats."},
+    {"source": 1, "quote": "In 2019 an outbreak of the fungal disease aspergillosis among kākāpō on the island of Whenua Hou infected 21 individuals and led to 9 deaths"}
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "From food and folklore to rescue",
+   "text": "Māori hunted kākāpō for food and linked their irregular breeding to years of heavy fruit, crediting the bird with foretelling the future. In 1894 the government appointed Richard Henry to care for an island reserve, and he moved more than 200 birds there. Today rangers, scientists, volunteers and Māori communities work together, and each bird carries a radio transmitter.",
+   "evidence": [
+    {"source": 1, "quote": "when the bird was widespread, hunted it for food"},
+    {"source": 1, "quote": "The bird's irregular breeding cycle was understood to be associated with heavy fruiting or \"masting\" events of particular plant species such as the rimu, which led Māori to credit the bird with the ability to tell the future."},
+    {"source": 1, "quote": "In 1894, the government appointed Richard Henry as caretaker."},
+    {"source": 1, "quote": "In six years, he moved more than 200 kākāpō to Resolution Island."},
+    {"source": 3, "quote": "combines the efforts of iwi, rangers, volunteers, scientists and supporters"},
+    {"source": 1, "quote": "each bird is equipped with a radio transmitter"}
+   ]
+  }
+ ],
+ "recap": [
+  "Tiny wings, but a skilled climber that moves at night.",
+  "Eats only plant foods, mosses and fungi.",
+  "Males display, females choose, and many eggs fail.",
+  "Hunting, predators and disease have taken a heavy toll.",
+  "Protected refuges and close care support its recovery."
+ ],
+ "conflicts": [
+  "Breeding interval: once every two to five years (source 1) against two to four years (app). Left out.",
+  "Lek breeding: source 1 calls it the only flightless bird with a lek system, source 2 the only lek-breeding parrot. Used source 2."
+ ]
+}

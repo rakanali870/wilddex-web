@@ -1,0 +1,208 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A velvety coat that sheds water",
+   "text": "Okapis stand about 1.5 m tall at the shoulder and weigh 200 to 350 kg. Their reddish brown coat feels velvety and is very oily, which helps water run off in the rainforest. Females are a little taller and slightly redder than males. Males carry short, hair-covered horn-like structures on their heads, called ossicones.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The okapi stands about 1.5 m (4 ft 11 in) tall at the shoulder"
+    },
+    {
+     "source": 1,
+     "quote": "Its weight ranges from 200 to 350 kg"
+    },
+    {
+     "source": 2,
+     "quote": "dark reddish-brown with a velvety texture. The coats of okapis are extremely oily, which helps them wick water"
+    },
+    {
+     "source": 1,
+     "quote": "with females 4.2 cm (1.7 in) taller on average, slightly redder"
+    },
+    {
+     "source": 1,
+     "quote": "Male okapis have short, hair-covered horn-like structures called ossicones"
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Browsing over 100 kinds of plants",
+   "text": "Okapis are plant eaters that browse, or pick at, leaves, buds and branches low in the forest, and also eat fruit, ferns and fungi. They feed on over 100 plant species, some poisonous to people. They are ruminants, which means they chew their food a second time. They also eat a sulfur-rich clay for minerals.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "feeding on tree leaves and buds, branches, grasses, ferns, fruits, and fungi"
+    },
+    {
+     "source": 1,
+     "quote": "feeds solely on understory vegetation"
+    },
+    {
+     "source": 1,
+     "quote": "feed on over 100 species of plants, some of which are known to be poisonous to humans"
+    },
+    {
+     "source": 2,
+     "quote": "Okapis are ruminants"
+    },
+    {
+     "source": 2,
+     "quote": "Okapis supplement their diets with sulfurous clay for minerals."
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Solitary animals with plenty to say",
+   "text": "Okapis mostly live alone and are mainly active by day, sometimes for a few hours after dark. They are very vocal, using chuffs, moans and bleats. A chuff, a short puffing sound, is used when two meet for the first time. Males mark their areas with urine. Though usually calm, an okapi can kick or butt with its head.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "Okapis are primarily diurnal, but may be active for a few hours in darkness. They are essentially solitary"
+    },
+    {
+     "source": 2,
+     "quote": "Okapis are very vocal animals, mainly communicating with chuffs, moans, and bleats. Chuffs are used when two okapis meet for the first time."
+    },
+    {
+     "source": 1,
+     "quote": "Males often mark territories and bushes with their urine"
+    },
+    {
+     "source": 1,
+     "quote": "Although generally tranquil, the okapi can kick and butt with its head to show aggression."
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "A long pregnancy and usually one calf",
+   "text": "Adults come together only to breed, which can happen in any season. Courtship includes circling, smelling and licking each other. Pregnancy lasts about 440 to 450 days, well over a year, and usually produces a single calf weighing 14 to 30 kg. The mother grooms her newborn thoroughly. Young okapis may bleat to tell their mothers they are alarmed.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "coming together only to breed"
+    },
+    {
+     "source": 1,
+     "quote": "does not depend on the season"
+    },
+    {
+     "source": 1,
+     "quote": "The male and the female begin courtship by circling, smelling, and licking each other."
+    },
+    {
+     "source": 1,
+     "quote": "The gestational period is around 440 to 450 days long, following which usually a single calf is born, weighing 14–30 kg"
+    },
+    {
+     "source": 1,
+     "quote": "extensively grooms the infant"
+    },
+    {
+     "source": 2,
+     "quote": "Bleats are typically used by young okapis to alert their mothers to show stress or alarm."
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "High-canopy rainforest in one country",
+   "text": "Okapis live only in the Democratic Republic of the Congo, in forests with a tall canopy, or leafy roof. These lie about 500 to 1,500 m above sea level. Most are north and east of the Congo River, including the Ituri rainforest. Sunny gaps left by fallen trees are favorite feeding spots. They do not use swamp forest or places disturbed by human settlements. Okapis are now extinct in Uganda.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The okapi inhabits canopy forests at elevations of 500–1,500 m"
+    },
+    {
+     "source": 1,
+     "quote": "where it occurs north and east of the Congo River"
+    },
+    {
+     "source": 2,
+     "quote": "Okapis range from the Maiko Forest to the Ituri Forest."
+    },
+    {
+     "source": 1,
+     "quote": "They prefer to feed in treefall gaps."
+    },
+    {
+     "source": 1,
+     "quote": "does not occur in gallery forests, swamp forests, and habitats disturbed by human settlements"
+    },
+    {
+     "source": 1,
+     "quote": "It is extinct in Uganda."
+    },
+    {
+     "source": 1,
+     "quote": "endemic to the northeast Democratic Republic of the Congo"
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Forest loss, hunting and armed conflict",
+   "text": "Forest is being cleared for homes, farming, logging, oil drilling and other uses. Hunting for meat and skin, and illegal mining, have also reduced numbers. Illegal armed groups near protected areas make it harder to guard and study okapis. Leopards are their main natural predators. The species is endangered and fully protected under Congolese law.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "This includes residential and commercial development, expansion of agriculture, oil drilling, logging, and military exercises."
+    },
+    {
+     "source": 1,
+     "quote": "Extensive hunting for bushmeat and skin and illegal mining have also led to population declines."
+    },
+    {
+     "source": 1,
+     "quote": "the presence of illegal armed groups around protected areas, inhibiting conservation and monitoring actions"
+    },
+    {
+     "source": 2,
+     "quote": "the primary predators of okapis are leopards"
+    },
+    {
+     "source": 1,
+     "quote": "The IUCN Red List classifies the okapi as endangered. It is fully protected under Congolese law."
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "The rumored African unicorn",
+   "text": "Europeans in Africa once heard tales of an animal they called the African unicorn. The explorer Henry Morton Stanley wrote of a kind of donkey that local people called the atti, later identified as the okapi. In zoos, breeding programs now work to keep the captive population genetically diverse, meaning not too closely related. Antwerp Zoo in Belgium was the first to display an okapi, in 1919.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "had heard of an animal that they came to call the African unicorn"
+    },
+    {
+     "source": 1,
+     "quote": "Stanley mentioned a kind of donkey that the natives called the atti, which scholars later identified as the okapi"
+    },
+    {
+     "source": 1,
+     "quote": "a breeding program that works to ensure genetic diversity in the captive population"
+    },
+    {
+     "source": 1,
+     "quote": "Antwerp Zoo in Belgium, which was the first zoo to have an Okapi on display (in 1919)"
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "An oily, velvety coat helps water run off.",
+  "Browses more than 100 kinds of plants.",
+  "Mostly solitary, but vocal.",
+  "Usually one calf after over a year of pregnancy.",
+  "Forest loss, hunting and mining endanger it."
+ ],
+ "conflicts": [
+  "Tongue length: 46 cm (source 1) against over 12 inches, about 30 cm (source 2). Left out.",
+  "Grasses: source 1 lists grasses but also says monocots (the group including grasses) are not eaten regularly. Left grasses out."
+ ]
+}
