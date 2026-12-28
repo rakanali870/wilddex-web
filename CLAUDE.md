@@ -26,11 +26,13 @@ React, TypeScript, Vite, Vitest, plain CSS, one self-hosted font. Progress is sa
 10. Commit after each working step with a short, clear message.
 
 ## Agents
-Agents cost extra tokens. For a small change, work directly. For an approved build step that touches several files:
-1. `architect-designer` writes the spec. Bring its questions to Rakan before building.
-2. `builder` implements it.
-3. `reviewer` checks it. Send confirmed defects to `builder`, for two rounds at most, then report what is left.
+Agents cost extra tokens: one run of `summary-writer` or `fact-checker` used about 70,000 to 126,000. Work directly unless the job fits a line below.
+- **Small change:** no agent. Run the tests and check it yourself.
+- **Approved step that touches several files:** `architect-designer` writes the spec, and its questions go to Rakan before `builder` starts. `reviewer` then checks the result. Send confirmed defects back to `builder` for two rounds at most, then report what is left.
+- **`reviewer` alone:** a direct change to saved progress, dates or streaks.
+- **`playtester`:** when Rakan asks, or after a finished step that changes screens. Its opinions are for Rakan to decide on, not defects to fix.
+- **`summary-writer`:** only when Rakan adds animals or asks for a rewrite. Up to five animals a run.
+- **`fact-checker`:** on new summary drafts, or before changing lesson facts. Up to five animals a run.
+- **`market-researcher`:** only when Rakan asks.
 
-`playtester` uses the built app like a person would. Run it only when Rakan asks, or after a finished step that changes screens. Its opinions are for Rakan to decide on, not defects to fix.
-
-Run them one at a time. If agents ever need to edit at the same time, give each its own worktree. The main session commits, and Rakan approves each step.
+Run them one at a time. Tell Rakan the tokens used after each run, and ask first if a job needs more than two runs of the same agent. The main session commits, and Rakan approves each step.
