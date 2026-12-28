@@ -19,6 +19,23 @@ export const birds: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  shoebill: {
+    cards: [
+      { topic: 'body', title: 'Tall, blue-gray and big footed', text: 'Shoebills are very tall birds, usually standing 110 to 140 cm. Their wings spread 230 to 260 cm and suit soaring. Adults are blue-gray, and males are larger than females. Very large feet likely help them stand on floating plants while hunting. The huge bill ends in a sharp hook.' },
+      { topic: 'food', title: 'Fish and other swamp animals', text: 'Shoebills eat mostly fish, especially lungfish, catfish and others found in swamps. They also take frogs, water snakes, monitor lizards and young crocodiles. Sight is important when they hunt, and about 60 percent of strikes catch something. Water with little oxygen helps, because fish there must come up to breathe more often.' },
+      { topic: 'behavior', title: 'A quiet bird that keeps to itself', text: 'Shoebills live and feed alone, though food shortages can bring them closer. They are usually silent. At the nest they clatter their bills, and adults may also give a cow-like moo. In flight the neck is pulled back, and they often soar above their territory by day. Some make seasonal moves as conditions change.' },
+      { topic: 'family', title: 'Two parents on a floating nest', text: 'A breeding pair builds a nest of water plants, often on a floating platform. There are usually two eggs, which hatch after about 30 days. Both parents guard, shade and feed the young, and on hot days carry water in their bills to cool the eggs. Often only one chick survives.' },
+      { topic: 'home', title: 'Swamps from South Sudan to Zambia', text: 'Shoebills live in freshwater swamps in central and East Africa. Strongholds include South Sudan, Uganda, western Tanzania and northern Zambia. Their range largely matches that of papyrus, a swamp plant, and lungfish. A breeding pair defends a large territory of a few square kilometers, unlike many wading birds that nest in crowded colonies.' },
+      { topic: 'threats', title: 'Lost swamps, disturbance and capture', text: 'Habitat loss, disturbance, hunting and illegal capture are all adding to the decline of shoebills. Farming and cattle pasture have taken much habitat, fires destroy more, and some swamps in Sudan are being drained for a canal. Eggs and chicks are taken for food and trade, and demand from zoos is another concern. Adults have few natural predators, though nest raiders may take young.' },
+      { topic: 'people', title: 'Folklore, birdwatchers and zoos', text: 'Shoebills are calm around people and attract wildlife watchers. Birdwatchers rank them among the most wanted birds in Africa, and river tours bring tourism money. Local folklore protects them, and people are taught to respect and even fear them. Shoebills are often kept in zoos, but breeding there is rarely reported.' },
+    ],
+    recap: ['A tall blue-gray wader with huge feet and a hooked bill.', 'Hunts fish and other swamp animals, usually alone.', 'Both parents care for the chicks on a plant nest.', 'Habitat loss, disturbance, hunting and capture threaten it.'],
+    sources: [
+      { title: 'Wikipedia: Shoebill', url: 'https://en.wikipedia.org/wiki/Shoebill', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Balaeniceps rex', url: 'https://animaldiversity.org/accounts/Balaeniceps_rex/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'emperor-penguin': {
     cards: [
       { topic: 'body', title: 'Built to hold heat and dive deep', text: 'Emperor penguins are the tallest and heaviest living penguins, weighing 22 to 45 kg. Black backs and heads contrast with white bellies and yellow to orange ear patches. Dense feathers and a layer of fat protect against cold. Their solid bones help them withstand the pressure of deep dives, and their heart rate slows to save oxygen.' },
@@ -33,6 +50,23 @@ export const birds: Record<string, Summary> = {
     sources: [
       { title: 'Wikipedia: Emperor penguin', url: 'https://en.wikipedia.org/wiki/Emperor_penguin', checked: '2026-12-28' },
       { title: 'Animal Diversity Web, University of Michigan: Aptenodytes forsteri', url: 'https://animaldiversity.org/accounts/Aptenodytes_forsteri/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+  hummingbird: {
+    cards: [
+      { topic: 'body', title: 'Green back, slim bill, short legs', text: 'Ruby-throated hummingbirds are metallic green above and pale below, with a long, straight, slim bill. Females are slightly larger than males and have a dull grayish throat and a square, white-tipped tail. Males have a brilliant red throat and a forked tail. Their legs are so short that along a branch they can only shuffle.' },
+      { topic: 'food', title: 'Nectar plus insects and spiders', text: 'Nectar is a main food, but so are small insects and spiders, which supply protein, minerals and vitamins. The birds reach into flowers with a long, stretchable tongue. They catch insects in the air or pick them from leaves, bark and spider webs. When nectar is scarce, they also drink tree sap.' },
+      { topic: 'behavior', title: 'Loners that fuel up to migrate', text: 'These hummingbirds live alone and defend their space, chasing off others of their kind. They are active by day. Each year they migrate, and some cross the Gulf of Mexico without stopping. Before that crossing they can double their body fat, then live on it for about 20 hours with no food or water.' },
+      { topic: 'family', title: 'Mothers raise the chicks alone', text: 'Males court with looping dives, then leave soon after mating. The female builds the nest, often on a small tree branch, from bud scales, spider silk and soft fibers, with lichen outside. She usually lays two eggs and warms them for 10 to 14 days. The young leave after 18 to 22 days.' },
+      { topic: 'home', title: 'Summers north, winters south', text: 'In summer these birds breed in the eastern United States and southern Canada. They use forests and their edges, orchards and gardens. Most spend the winter in Florida, southern Mexico, Central America and the West Indies. Winter homes include tropical forests, citrus groves, hedgerows, riverbanks, marshes and old fields.' },
+      { topic: 'threats', title: 'Cats and swift hunting birds', text: 'House cats and swift birds, such as hawks and kites, are among this hummingbird’s main predators. They likely ambush it while it sits, because a flying adult is too nimble for most hunters. The species is listed as least concern, but a census reported in 2021 found a 17 percent decline after earlier growth.' },
+      { topic: 'people', title: 'Pollinators once hunted by collectors', text: 'Ruby-throated hummingbirds help people and plants by pollinating many native and farmed plants, carrying pollen between flowers. In the 1800s they were hunted for collections because of their small size and bright feathers, yet the species never became threatened. Today a treaty between the United States and Canada protects them.' },
+    ],
+    recap: ['A tiny green bird with a long bill and short legs.', 'Eats nectar, insects, spiders and sometimes tree sap.', 'Stores fat before crossing the Gulf of Mexico.', 'Females build the nest and raise the young alone.', 'Cats and swift birds hunt it, and 2021 showed a decline.'],
+    sources: [
+      { title: 'Wikipedia: Ruby-throated hummingbird', url: 'https://en.wikipedia.org/wiki/Ruby-throated_hummingbird', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Archilochus colubris', url: 'https://animaldiversity.org/accounts/Archilochus_colubris/', checked: '2026-12-28' },
     ],
     review: 'checked',
   },

@@ -1,0 +1,181 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "Wrinkled skin and tiny eyes",
+      "text": "Naked mole-rats are built for life in dark tunnels. Their wrinkled skin is almost bare, with short sensitive hairs, and their small eyes see poorly. Thin, short legs still move them quickly, backward as fast as forward. Their skin also feels no pain from acid or a chemical called capsaicin.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "The skin is naked or hairless and wrinkled with very short, sensitive, fringe-like hairs on the body."
+        },
+        {
+          "source": 1,
+          "quote": "Their eyes are quite small, and their visual acuity is poor."
+        },
+        {
+          "source": 1,
+          "quote": "Their legs are thin and short; however, they are highly adept at moving underground and can move backward as fast as they can move forward."
+        },
+        {
+          "source": 1,
+          "quote": "the naked mole-rats feel no pain when they are exposed to acid or capsaicin"
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "Giant tubers that keep growing",
+      "text": "Naked mole-rats eat underground plant parts, mainly very large tubers. They find them by digging. A colony may live on one tuber for months or even years, eating the inside and leaving the outside so it can grow back. Wet soil can stop their search, and stored food helps then.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Naked mole-rats feed primarily on very large tubers"
+        },
+        {
+          "source": 1,
+          "quote": "A single tuber can provide a colony with a long-term source of food, lasting for months, or even years, as they eat the inside but leave the outside, allowing the tuber to regenerate."
+        },
+        {
+          "source": 2,
+          "quote": "they are unable to maneuver through soils that are wet or moist. This is when stored foods is utilized"
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "Jobs, chirps and no daily rhythm",
+      "text": "With no daylight underground, most individuals are active both day and night, taking short sleeps in between. They may talk with soft chirps. Smaller workers mostly gather food and care for tunnels, while larger ones dig and defend. A worker that finds a new tuber gives a special call on the way back to the nest.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "most individuals possess a free-running activity pattern and are active both day and night, sleeping for short periods several times in between"
+        },
+        {
+          "source": 2,
+          "quote": "may use antiphonal vocalizations, also known as soft, acoustic chirps to communicate"
+        },
+        {
+          "source": 1,
+          "quote": "Smaller workers focus on acquiring food and maintaining tunnels, while the larger workers react strongly to disturbances."
+        },
+        {
+          "source": 1,
+          "quote": "Larger workers function primarily as tunnellers"
+        },
+        {
+          "source": 1,
+          "quote": "Workers that find new food sources (tubers) in their vast subterranean burrow systems give a special call on their way back to the nest"
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "Big litters fed by one mother",
+      "text": "The queen mates with one to three males and carries her young for about 70 days. A litter is usually 3 to 12 pups, born blind and weighing about 2 grams. She nurses them for the first month, with pups taking turns. Colony mates then feed them special droppings until they can eat solid food.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "The queen mates with 1 to 3 male breeders"
+        },
+        {
+          "source": 1,
+          "quote": "Gestation lasts about 70 days. Litter size is typically 3 to 12 pups"
+        },
+        {
+          "source": 1,
+          "quote": "The young are born blind and weigh about 2 grams (0.07 oz)."
+        },
+        {
+          "source": 1,
+          "quote": "The queen nurses them for the first month, after which the other members of the colony feed them faecal pap until they are old enough to eat solid food."
+        },
+        {
+          "source": 1,
+          "quote": "young take turns nursing from the same mammary"
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Long tunnels under East African grasslands",
+      "text": "Naked mole-rats live in the drier grasslands of East Africa, mainly southern Ethiopia, Kenya and Somalia. Their tunnels, about 2 meters deep, can add up to 3 to 5 km in length. From above, the colony is hard to notice, apart from small \"volcanoes\" of soil that the animals push out.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "native to the drier parts of the tropical grasslands of East Africa, predominantly southern Ethiopia, Kenya, and Somalia"
+        },
+        {
+          "source": 2,
+          "quote": "Their tunnel system is about 2 meters deep"
+        },
+        {
+          "source": 1,
+          "quote": "their tunnel systems can stretch 3 to 5 kilometres (1.9 to 3.1 mi) in cumulative length"
+        },
+        {
+          "source": 1,
+          "quote": "being subterranean, they are essentially unnoticeable in the drier regions of East Africa (except for their small \"volcanoes\" of ejected earth)"
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Widespread, but snakes hunt them",
+      "text": "Naked mole-rats are not threatened, and they are widespread and numerous. Still, toxic chemicals from human activity are among the things that can shorten their lives in the wild. Snakes, especially the rufous beaked snake, are their main predators. They are most at risk while pushing soil out of their burrows.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Naked mole-rats are not threatened. They are widespread and numerous"
+        },
+        {
+          "source": 2,
+          "quote": "Factors limiting naked mole rats lifespan in the wild include predation, climate extremities, and harmful anthropogenic changes like toxic chemicals."
+        },
+        {
+          "source": 1,
+          "quote": "primarily preyed upon by snakes, especially the rufous beaked snake"
+        },
+        {
+          "source": 1,
+          "quote": "They are at their most vulnerable when ejecting soil to the surface"
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "Visitors, farm crops and research",
+      "text": "People meet naked mole-rats as tourist attractions, crop raiders and research subjects. They matter to ecotourism in Kenya, but they also eat crops such as sweet potatoes and corn. Scientists have mapped their genome, the full set of genes. In 2013 the journal Science named the species its Vertebrate of the Year.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "Naked mole rats serve as important species in the ecotourism industry in Kenya."
+        },
+        {
+          "source": 2,
+          "quote": "These mole rats feed on crops such as sweet potatoes, and corn."
+        },
+        {
+          "source": 1,
+          "quote": "A draft genome was made available in 2011"
+        },
+        {
+          "source": 1,
+          "quote": "the journal Science named the naked mole-rat \"Vertebrate of the Year\" for 2013"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "Small eyes and wrinkled, nearly bare skin suit life underground.",
+    "Huge tubers can feed a colony for months or years.",
+    "One queen bears the litters while colony members help.",
+    "Not threatened, though snakes hunt them."
+  ],
+  "conflicts": [
+    "Body length: 8-10 cm (source 1, matches app) against 147-165 mm (source 2). Left out.",
+    "Top lifespan: more than 37 years (source 1) against 30 years known (source 2). Both fit the app's 'past 30'. Left out.",
+    "Range: source 2 also says they were historically found in Uganda and Tanzania. Left out.",
+    "Size by sex: source 2 says males and females do not differ, source 1 says breeding females are larger. Left out."
+  ]
+}

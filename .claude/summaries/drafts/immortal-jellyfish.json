@@ -1,0 +1,177 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "A tiny bell with many tentacles",
+      "text": "The swimming adult is a tiny bell, about 4.5 mm wide and just as tall. Its large stomach is bright red and looks like a cross when seen in cross section. A young one just 1 mm across has only eight tentacles. An adult has 80 to 90, spaced around the edge of the bell.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "is about as tall as it is wide"
+        },
+        {
+          "source": 1,
+          "quote": "The relatively large stomach is bright red and has a cruciform shape in cross section."
+        },
+        {
+          "source": 1,
+          "quote": "Young specimens 1 mm in diameter have only eight tentacles evenly spaced out along the edge, whereas adult specimens have 80–90 tentacles."
+        },
+        {
+          "source": 2,
+          "quote": "an animal about 4.5 millimetres wide and tall"
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "A small hunter with stinging tentacles",
+      "text": "This jellyfish is a meat eater that feeds mainly on plankton, fish eggs and small mollusks. As it drifts, its stinging tentacles spread out, catch prey and bend to bring it to the mouth. Swimming may also help: as the bell expands and draws in water, possible meals come closer to the tentacles.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Turritopsis dohrnii are a carnivorous species that commonly feed on zooplankton. Their diet mainly consists of plankton, fish eggs and small mollusks."
+        },
+        {
+          "source": 1,
+          "quote": "spread and sting its prey. The tentacles can then flex to direct its prey to the mouth."
+        },
+        {
+          "source": 1,
+          "quote": "This expansion of the bell brings potential prey in closer reach of the tentacles."
+        },
+        {
+          "source": 1,
+          "quote": "may use its bell to catch its prey"
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "Stress can start the reversal",
+      "text": "In experiments, hunger, temperature shocks, less salty water or bell damage could restart an earlier life stage. The jellyfish turned back into a polyp, which stays fixed to a surface. Both newly released and fully grown jellyfish could do it, though it has not been seen in the wild. Cells change from one specialized type to another, a process called transdifferentiation.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "all stages of the medusae, from newly released to fully mature individuals, can transform back into polyps under the conditions of starvation, sudden temperature change, reduction of salinity, and artificial damage of the bell"
+        },
+        {
+          "source": 1,
+          "quote": "It does this through the cell development process of transdifferentiation"
+        },
+        {
+          "source": 2,
+          "quote": "Transdifferentiation reprogrammes the medusa’s specialised cells to become specialised polyp cells"
+        },
+        {
+          "source": 1,
+          "quote": "The process has not been observed in their natural habitat"
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "From larva to a colony of clones",
+      "text": "Life starts as a tiny swimming larva that settles and grows into a colony of polyps on the sea floor. The polyps bud off young jellyfish, and everything from one larva is a clone, or genetic copy. At 20 °C, the jellyfish become able to breed in about 25 to 30 days.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "begin their lives as tiny, free-swimming larvae known as planulae. As a planula settles down, it gives rise to a colony of polyps that are attached to the sea floor. All the polyps and medusa arising from a single planula are clones."
+        },
+        {
+          "source": 1,
+          "quote": "at 20 °C (68 °F) it is 25 to 30 days"
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Warm and mild seas worldwide",
+      "text": "Immortal jellyfish live in mild to tropical waters around the world. They were first discovered in the Mediterranean Sea, but sources disagree about where they came from. They turn up on the sea floor, in marinas and docks, and on boat hulls. Ships' ballast water is believed to spread them.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Turritopsis dohrnii was first discovered in the Mediterranean Sea but has since been found worldwide."
+        },
+        {
+          "source": 1,
+          "quote": "Turritopsis is believed to have originated in the Pacific"
+        },
+        {
+          "source": 1,
+          "quote": "They can be found in marinas or docks, on vessel hulls, and on the ocean floor."
+        },
+        {
+          "source": 1,
+          "quote": "Turritopsis is believed to be spreading across the world through ballast water discharge."
+        },
+        {
+          "source": 2,
+          "quote": "Immortal jellyfish are thought to have originated in the Mediterranean Sea."
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Many animals can eat it",
+      "text": "Turning young again does not protect this jellyfish from everything. In nature, most are likely to be eaten or die of disease. Other jellyfish are its most common predators, and sea anemones, tuna, sharks, swordfish, sea turtles and penguins also eat it. The polyps stuck to the sea floor are almost defenseless against hunters such as sea slugs and crustaceans.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "preyed on most commonly by other jellyfish.  Other predators of T. dohrnii include sea anemones, tuna, sharks, swordfish, sea turtles, and penguins."
+        },
+        {
+          "source": 2,
+          "quote": "Polyps are also practically defenceless to predation by animals such as sea slugs and crustaceans."
+        },
+        {
+          "source": 1,
+          "quote": "most Turritopsis dohrnii are likely to succumb to predation or disease"
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "A surprise in a jar",
+      "text": "Scientists described the species in 1883, but its special power was found by accident about a century later. Two students keeping polyps and watching jellyfish grow saw stressed adults sink and turn back into polyps. Keeping them alive is hard. Researcher Shin Kubota in Japan reported that captive colonies renewed themselves about ten times in two years.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "was first described by scientists in 1883. It was 100 years later, in the 1980s, that their immortality was accidentally discovered. Students Christian Sommer and Giorgio Bavestrello collected Turritopsis polyps"
+        },
+        {
+          "source": 2,
+          "quote": "when stressed, the medusae would fall to the bottom of the jar and transform into polyps"
+        },
+        {
+          "source": 1,
+          "quote": "Keeping T. dohrnii in captivity is quite difficult."
+        },
+        {
+          "source": 1,
+          "quote": "Kubota reported that during a two-year period, his colony rebirthed itself 11 times."
+        },
+        {
+          "source": 1,
+          "quote": "Shin Kubota from Kyoto University"
+        },
+        {
+          "source": 2,
+          "quote": "captive colonies of the jellyfish naturally rejuvenated themselves up to 10 times"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "A tiny bell with a red stomach and stinging tentacles.",
+    "Stress can turn the jellyfish back into a polyp.",
+    "Polyps form colonies that bud off genetically identical jellyfish.",
+    "Other animals can still eat both adults and polyps."
+  ],
+  "conflicts": [
+    "Origin: the genus is believed to have originated in the Pacific (source 1), but the species is thought to have originated in the Mediterranean (source 2, full page). The second agrees with the app lesson. The card says sources disagree.",
+    "Time to form a new polyp: 24 to 36 hours from the cyst (source 2) against 2 days after stolons develop (source 1). Left out.",
+    "Discovery of the reversal: the 1980s (source 2) against 1992 (source 1). The card says about a century after 1883.",
+    "Kubota's two-year count: 11 times (source 1) against up to 10 (source 2). The card says about ten."
+  ]
+}

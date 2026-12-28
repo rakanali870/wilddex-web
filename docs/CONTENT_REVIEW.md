@@ -54,6 +54,10 @@ Started December 28, 2026. Every claim was matched to a quote from a page that w
 - **Tardigrade:** the app says up to 1.5 mm, and Wikipedia's largest is 1.3 mm.
 - **Snow Leopard:** the app says Vulnerable. Two saved pages say Endangered, but they may be out of date. Check the Red List.
 - **Atlantic Horseshoe Crab:** the app calls its blood blue. Wikipedia says it is gray-white to pale yellow inside the body and turns blue in air.
+- **Green Sea Turtle:** the app gives a shell of about 1 to 1.2 m. Wikipedia gives an average of 78 to 112 cm.
+- **Shoebill:** the lesson says "only a few thousand." Wikipedia says 5,000 to 8,000, and Animal Diversity Web, which looks older, says 11,000 to 15,000.
+- **Immortal Jellyfish:** the lesson says it started out in the Mediterranean. The Natural History Museum agrees, but Wikipedia says its genus is believed to come from the Pacific.
+- **Ruby-throated Hummingbird:** the lesson says about 50 wingbeats a second. Animal Diversity Web gives both 53 and a "normal" 90, and Wikipedia says up to 80 when hovering. The lesson fits one of them, so this is low priority.
 
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered

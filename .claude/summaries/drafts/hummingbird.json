@@ -1,0 +1,198 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "Green back, slim bill, short legs",
+      "text": "Ruby-throated hummingbirds are metallic green above and pale below, with a long, straight, slim bill. Females are slightly larger than males and have a dull grayish throat and a square, white-tipped tail. Males have a brilliant red throat and a forked tail. Their legs are so short that along a branch they can only shuffle.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Adults are metallic green above and grayish white below, with near-black wings. Their bill, at up to 2 cm (0.79 in), is long, straight, and slender."
+        },
+        {
+          "source": 1,
+          "quote": "with males averaging 3.4 g (0.12 oz) against the slightly larger female"
+        },
+        {
+          "source": 2,
+          "quote": "Males have a brilliant red metallic throat and a forked tail. Females have a dull grayish throat, and a square, white-tipped tail."
+        },
+        {
+          "source": 1,
+          "quote": "The ruby-throated hummingbird can only shuffle to move along a branch"
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "Nectar plus insects and spiders",
+      "text": "Nectar is a main food, but so are small insects and spiders, which supply protein, minerals and vitamins. The birds reach into flowers with a long, stretchable tongue. They catch insects in the air or pick them from leaves, bark and spider webs. When nectar is scarce, they also drink tree sap.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Nectar from flowers and flowering trees, as well as small insects and spiders, are its main food."
+        },
+        {
+          "source": 1,
+          "quote": "small arthropods are an important source part of protein, minerals, and vitamins"
+        },
+        {
+          "source": 1,
+          "quote": "The birds feed from flowers using a long, extendable tongue and catch insects on the wing or glean them from flowers, leaves, bark, and spiders' webs."
+        },
+        {
+          "source": 2,
+          "quote": "When nectar is scarce, they will also consume tree sap."
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "Loners that fuel up to migrate",
+      "text": "These hummingbirds live alone and defend their space, chasing off others of their kind. They are active by day. Each year they migrate, and some cross the Gulf of Mexico without stopping. Before that crossing they can double their body fat, then live on it for about 20 hours with no food or water.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Ruby-throated hummingbirds are solitary."
+        },
+        {
+          "source": 1,
+          "quote": "They may defend territories, such as a feeding territory, attacking and chasing other hummingbirds that enter."
+        },
+        {
+          "source": 2,
+          "quote": "They are active during the day."
+        },
+        {
+          "source": 1,
+          "quote": "the tiny birds can double their fat mass in preparation for their Gulf crossing, then expend the entire calorie reserve from fat during the 20-hour non-stop crossing when food and water are unavailable"
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "Mothers raise the chicks alone",
+      "text": "Males court with looping dives, then leave soon after mating. The female builds the nest, often on a small tree branch, from bud scales, spider silk and soft fibers, with lichen outside. She usually lays two eggs and warms them for 10 to 14 days. The young leave after 18 to 22 days.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "by flying in looping dives above the females head"
+        },
+        {
+          "source": 1,
+          "quote": "males departing immediately after the reproductive act and females providing all parental care"
+        },
+        {
+          "source": 1,
+          "quote": "The nest is usually constructed on a small, downward-sloping tree limb"
+        },
+        {
+          "source": 1,
+          "quote": "The nest is composed of bud scales, with lichen on the exterior, bound with spider's silk, and lined with fibers"
+        },
+        {
+          "source": 2,
+          "quote": "the female lays 1 to 3 (usually 2) eggs. The eggs are incubated by the female for 10 to 14 days."
+        },
+        {
+          "source": 2,
+          "quote": "leave the nest 18 to 22 days after hatching"
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Summers north, winters south",
+      "text": "In summer these birds breed in the eastern United States and southern Canada. They use forests and their edges, orchards and gardens. Most spend the winter in Florida, southern Mexico, Central America and the West Indies. Winter homes include tropical forests, citrus groves, hedgerows, riverbanks, marshes and old fields.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "They breed throughout the eastern United States, east of the 100th meridian, and in southern Canada"
+        },
+        {
+          "source": 2,
+          "quote": "found in deciduous and pine forests and forest edges, orchards, and gardens"
+        },
+        {
+          "source": 1,
+          "quote": "spending most of the winter in Florida, southern Mexico and Central America"
+        },
+        {
+          "source": 1,
+          "quote": "and the West Indies"
+        },
+        {
+          "source": 2,
+          "quote": "tropical deciduous forests, citrus groves, forest edges, hedgerows, along rivers and marshes, and in old fields"
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Cats and swift hunting birds",
+      "text": "House cats and swift birds, such as hawks and kites, are among this hummingbird's main predators. They likely ambush it while it sits, because a flying adult is too nimble for most hunters. The species is listed as least concern, but a census reported in 2021 found a 17 percent decline after earlier growth.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "the most common predator of ruby-throated hummingbirds is probably house cats"
+        },
+        {
+          "source": 1,
+          "quote": "Chief among their predators are the smaller, swifter raptors like sharp-shinned hawks, merlins, American kestrels and Mississippi kites"
+        },
+        {
+          "source": 1,
+          "quote": "a free-flying adult hummingbird is too nimble for most predators"
+        },
+        {
+          "source": 1,
+          "quote": "all of which are likely to ambush the hummingbird while it sits"
+        },
+        {
+          "source": 1,
+          "quote": "Despite substantial population growth from 1970 through the early 21st century, numbers of ruby-throated birds declined by 17% over the census reported in 2021."
+        },
+        {
+          "source": 1,
+          "quote": "ruby-throated hummingbirds are listed as least-concern for risk of extinction"
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "Pollinators once hunted by collectors",
+      "text": "Ruby-throated hummingbirds help people and plants by pollinating many native and farmed plants, carrying pollen between flowers. In the 1800s they were hunted for collections because of their small size and bright feathers, yet the species never became threatened. Today a treaty between the United States and Canada protects them.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "Ruby-throated hummingbirds pollinate many native and cultivated plant species."
+        },
+        {
+          "source": 2,
+          "quote": "ruby-throated hummingbirds were hunted for collection during the nineteenth century"
+        },
+        {
+          "source": 2,
+          "quote": "the population never became threatened"
+        },
+        {
+          "source": 2,
+          "quote": "protected under the Migratory Bird Treaty between the U.S. and Canada"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "A tiny green bird with a long bill and short legs.",
+    "Eats nectar, insects, spiders and sometimes tree sap.",
+    "Stores fat before crossing the Gulf of Mexico.",
+    "Females build the nest and raise the young alone.",
+    "Cats and swift birds hunt it, and 2021 showed a decline."
+  ],
+  "conflicts": [
+    "Gulf crossing distance: source 1 gives both 800 km (matches app) and a 900-mile (about 1,450 km) journey. Distance left out.",
+    "Population: about 34-36 million in 2021 (source 1) against 7,300,000 with no year (source 2). Left out.",
+    "Southern winter limit: western Panama (source 1) against Costa Rica (source 2). Left out.",
+    "Main predator: probably house cats (source 2) against small swift raptors, with cats also listed (source 1). The card names both."
+  ]
+}

@@ -53,6 +53,23 @@ export const mammals: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'naked-mole-rat': {
+    cards: [
+      { topic: 'body', title: 'Wrinkled skin and tiny eyes', text: 'Naked mole-rats are built for life in dark tunnels. Their wrinkled skin is almost bare, with short sensitive hairs, and their small eyes see poorly. Thin, short legs still move them quickly, backward as fast as forward. Their skin also feels no pain from acid or a chemical called capsaicin.' },
+      { topic: 'food', title: 'Giant tubers that keep growing', text: 'Naked mole-rats eat underground plant parts, mainly very large tubers. They find them by digging. A colony may live on one tuber for months or even years, eating the inside and leaving the outside so it can grow back. Wet soil can stop their search, and stored food helps then.' },
+      { topic: 'behavior', title: 'Jobs, chirps and no daily rhythm', text: 'With no daylight underground, most individuals are active both day and night, taking short sleeps in between. They may talk with soft chirps. Smaller workers mostly gather food and care for tunnels, while larger ones dig and defend. A worker that finds a new tuber gives a special call on the way back to the nest.' },
+      { topic: 'family', title: 'Big litters fed by one mother', text: 'The queen mates with one to three males and carries her young for about 70 days. A litter is usually 3 to 12 pups, born blind and weighing about 2 grams. She nurses them for the first month, with pups taking turns. Colony mates then feed them special droppings until they can eat solid food.' },
+      { topic: 'home', title: 'Long tunnels under East African grasslands', text: 'Naked mole-rats live in the drier grasslands of East Africa, mainly southern Ethiopia, Kenya and Somalia. Their tunnels, about 2 meters deep, can add up to 3 to 5 km in length. From above, the colony is hard to notice, apart from small “volcanoes” of soil that the animals push out.' },
+      { topic: 'threats', title: 'Widespread, but snakes hunt them', text: 'Naked mole-rats are not threatened, and they are widespread and numerous. Still, toxic chemicals from human activity are among the things that can shorten their lives in the wild. Snakes, especially the rufous beaked snake, are their main predators. They are most at risk while pushing soil out of their burrows.' },
+      { topic: 'people', title: 'Visitors, farm crops and research', text: 'People meet naked mole-rats as tourist attractions, crop raiders and research subjects. They matter to ecotourism in Kenya, but they also eat crops such as sweet potatoes and corn. Scientists have mapped their genome, the full set of genes. In 2013 the journal Science named the species its Vertebrate of the Year.' },
+    ],
+    recap: ['Small eyes and wrinkled, nearly bare skin suit life underground.', 'Huge tubers can feed a colony for months or years.', 'One queen bears the litters while colony members help.', 'Not threatened, though snakes hunt them.'],
+    sources: [
+      { title: 'Wikipedia: Naked mole-rat', url: 'https://en.wikipedia.org/wiki/Naked_mole-rat', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Heterocephalus glaber', url: 'https://animaldiversity.org/accounts/Heterocephalus_glaber/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   narwhal: {
     cards: [
       { topic: 'body', title: 'A stocky whale with a ridged back', text: 'Narwhals have a low ridge where many whales have a back fin. Adults measure 3 to 5.5 m and weigh 800 to 1,600 kg, with males much heavier than females. The snout is blunt and the flippers are small. A male’s hollow tusk grows throughout life. It may serve as a display, a weapon, a feeding tool or a sense organ.' },

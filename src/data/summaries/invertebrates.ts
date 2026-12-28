@@ -51,4 +51,21 @@ export const invertebrates: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'immortal-jellyfish': {
+    cards: [
+      { topic: 'body', title: 'A tiny bell with many tentacles', text: 'The swimming adult is a tiny bell, about 4.5 mm wide and just as tall. Its large stomach is bright red and looks like a cross when seen in cross section. A young one just 1 mm across has only eight tentacles. An adult has 80 to 90, spaced around the edge of the bell.' },
+      { topic: 'food', title: 'A small hunter with stinging tentacles', text: 'This jellyfish is a meat eater that feeds mainly on plankton, fish eggs and small mollusks. As it drifts, its stinging tentacles spread out, catch prey and bend to bring it to the mouth. Swimming may also help: as the bell expands and draws in water, possible meals come closer to the tentacles.' },
+      { topic: 'behavior', title: 'Stress can start the reversal', text: 'In experiments, hunger, temperature shocks, less salty water or bell damage could restart an earlier life stage. The jellyfish turned back into a polyp, which stays fixed to a surface. Both newly released and fully grown jellyfish could do it, though it has not been seen in the wild. Cells change from one specialized type to another, a process called transdifferentiation.' },
+      { topic: 'family', title: 'From larva to a colony of clones', text: 'Life starts as a tiny swimming larva that settles and grows into a colony of polyps on the sea floor. The polyps bud off young jellyfish, and everything from one larva is a clone, or genetic copy. At 20 °C, the jellyfish become able to breed in about 25 to 30 days.' },
+      { topic: 'home', title: 'Warm and mild seas worldwide', text: 'Immortal jellyfish live in mild to tropical waters around the world. They were first discovered in the Mediterranean Sea, but sources disagree about where they came from. They turn up on the sea floor, in marinas and docks, and on boat hulls. Ships’ ballast water is believed to spread them.' },
+      { topic: 'threats', title: 'Many animals can eat it', text: 'Turning young again does not protect this jellyfish from everything. In nature, most are likely to be eaten or die of disease. Other jellyfish are its most common predators, and sea anemones, tuna, sharks, swordfish, sea turtles and penguins also eat it. The polyps stuck to the sea floor are almost defenseless against hunters such as sea slugs and crustaceans.' },
+      { topic: 'people', title: 'A surprise in a jar', text: 'Scientists described the species in 1883, but its special power was found by accident about a century later. Two students keeping polyps and watching jellyfish grow saw stressed adults sink and turn back into polyps. Keeping them alive is hard. Researcher Shin Kubota in Japan reported that captive colonies renewed themselves about ten times in two years.' },
+    ],
+    recap: ['A tiny bell with a red stomach and stinging tentacles.', 'Stress can turn the jellyfish back into a polyp.', 'Polyps form colonies that bud off genetically identical jellyfish.', 'Other animals can still eat both adults and polyps.'],
+    sources: [
+      { title: 'Wikipedia: Turritopsis dohrnii', url: 'https://en.wikipedia.org/wiki/Turritopsis_dohrnii', checked: '2026-12-28' },
+      { title: 'Natural History Museum, London: Immortal Jellyfish', url: 'https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

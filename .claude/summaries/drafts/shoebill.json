@@ -1,0 +1,230 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "Tall, blue-gray and big footed",
+      "text": "Shoebills are very tall birds, usually standing 110 to 140 cm. Their wings spread 230 to 260 cm and suit soaring. Adults are blue-gray, and males are larger than females. Very large feet likely help them stand on floating plants while hunting. The huge bill ends in a sharp hook.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "with a typical height range of 110 to 140 cm (43 to 55 in)"
+        },
+        {
+          "source": 1,
+          "quote": "wingspan is 230 to 260 cm"
+        },
+        {
+          "source": 1,
+          "quote": "well-adapted to soaring"
+        },
+        {
+          "source": 2,
+          "quote": "Males are larger than females and have longer bills. The plumage is slaty blue-grey overall"
+        },
+        {
+          "source": 1,
+          "quote": "likely assisting the species in its ability to stand on aquatic vegetation while hunting"
+        },
+        {
+          "source": 2,
+          "quote": "It is an enormous structure ending in a sharp, curved hook."
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "Fish and other swamp animals",
+      "text": "Shoebills eat mostly fish, especially lungfish, catfish and others found in swamps. They also take frogs, water snakes, monitor lizards and young crocodiles. Sight is important when they hunt, and about 60 percent of strikes catch something. Water with little oxygen helps, because fish there must come up to breathe more often.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "The main part of their carnivorous diet consists of lungfish"
+        },
+        {
+          "source": 1,
+          "quote": "Other prey eaten by this species has included frogs, watersnakes, Nile monitors (Varanus niloticus), and baby crocodiles."
+        },
+        {
+          "source": 1,
+          "quote": "this species hunts entirely using vision"
+        },
+        {
+          "source": 1,
+          "quote": "Around 60% of strikes yield prey."
+        },
+        {
+          "source": 2,
+          "quote": "This causes the fish living in the water to surface for air more often"
+        },
+        {
+          "source": 2,
+          "quote": "The principal senses used during hunting are vision and hearing."
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "A quiet bird that keeps to itself",
+      "text": "Shoebills live and feed alone, though food shortages can bring them closer. They are usually silent. At the nest they clatter their bills, and adults may also give a cow-like moo. In flight the neck is pulled back, and they often soar above their territory by day. Some make seasonal moves as conditions change.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "Only when food is in short supply will shoebill storks forage near each other."
+        },
+        {
+          "source": 1,
+          "quote": "Shoebills are normally silent, but perform bill-clattering displays at the nest."
+        },
+        {
+          "source": 1,
+          "quote": "adult birds have also been noted to utter a cattle-like moo"
+        },
+        {
+          "source": 2,
+          "quote": "are often seen soaring above their territory during the day. In flight, the neck is retracted."
+        },
+        {
+          "source": 2,
+          "quote": "in some areas of their range, they will make seasonal movements between nesting and feeding zones"
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "Two parents on a floating nest",
+      "text": "A breeding pair builds a nest of water plants, often on a floating platform. There are usually two eggs, which hatch after about 30 days. Both parents guard, shade and feed the young, and on hot days carry water in their bills to cool the eggs. Often only one chick survives.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Both parents engage in building the nest on a floating platform"
+        },
+        {
+          "source": 1,
+          "quote": "Both the nest and platform are made of aquatic vegetation."
+        },
+        {
+          "source": 2,
+          "quote": "One to three, normally two, flaky whitish eggs are laid. However, by the end of the breeding cycle usually only one chick remains due to predation or food availability."
+        },
+        {
+          "source": 2,
+          "quote": "The incubation period is about 30 days."
+        },
+        {
+          "source": 1,
+          "quote": "Both parents actively brood, shade, guard, and feed the nestling"
+        },
+        {
+          "source": 1,
+          "quote": "Shoebills use their mandibles to cool their eggs with water during days with high temperatures"
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Swamps from South Sudan to Zambia",
+      "text": "Shoebills live in freshwater swamps in central and East Africa. Strongholds include South Sudan, Uganda, western Tanzania and northern Zambia. Their range largely matches that of papyrus, a swamp plant, and lungfish. A breeding pair defends a large territory of a few square kilometers, unlike many wading birds that nest in crowded colonies.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "The shoebill is distributed in freshwater swamps of central tropical Africa"
+        },
+        {
+          "source": 1,
+          "quote": "its population is also significant in wetlands of Uganda and western Tanzania"
+        },
+        {
+          "source": 2,
+          "quote": "the Bangweulu swamp of northeastern Zambia"
+        },
+        {
+          "source": 1,
+          "quote": "The distribution of this species seems to largely coincide with that of papyrus and lungfish."
+        },
+        {
+          "source": 1,
+          "quote": "A breeding pair of shoebills vigorously defends a territory of 2 to 4 km2"
+        },
+        {
+          "source": 1,
+          "quote": "unlike herons, cormorants, pelicans, and storks, which predominantly nest in colonies"
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Lost swamps, disturbance and capture",
+      "text": "Habitat loss, disturbance, hunting and illegal capture are all adding to the decline of shoebills. Farming and cattle pasture have taken much habitat, fires destroy more, and some swamps in Sudan are being drained for a canal. Eggs and chicks are taken for food and trade, and demand from zoos is another concern. Adults have few natural predators, though nest raiders may take young.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Habitat destruction and degradation, hunting, disturbance, and illegal capture are all contributing factors to the decline of this species."
+        },
+        {
+          "source": 1,
+          "quote": "Agriculture cultivation and pastures for cattle have also caused significant habitat loss."
+        },
+        {
+          "source": 1,
+          "quote": "Frequent fires in southern Sudan and deliberate fires for grazing access contribute to habitat loss."
+        },
+        {
+          "source": 1,
+          "quote": "Some swamps in Sudan are being drained for construction of a canal"
+        },
+        {
+          "source": 1,
+          "quote": "capture their eggs and chicks for human consumption and for trade"
+        },
+        {
+          "source": 2,
+          "quote": "There are few predators of adult shoebill storks. Young and eggs may be taken by nest predators"
+        },
+        {
+          "source": 2,
+          "quote": "Another cause for concern is the zoo trade."
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "Folklore, birdwatchers and zoos",
+      "text": "Shoebills are calm around people and attract wildlife watchers. Birdwatchers rank them among the most wanted birds in Africa, and river tours bring tourism money. Local folklore protects them, and people are taught to respect and even fear them. Shoebills are often kept in zoos, but breeding there is rarely reported.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "They are docile with humans and show no threatening behavior."
+        },
+        {
+          "source": 1,
+          "quote": "one of the five most desirable birds in Africa by birdwatchers"
+        },
+        {
+          "source": 2,
+          "quote": "They also bring in money through tourism because many people go to Africa on river excursions to look at wildlife."
+        },
+        {
+          "source": 2,
+          "quote": "Local folklore also protects shoebill storks and native people are taught to respect and even fear these birds."
+        },
+        {
+          "source": 1,
+          "quote": "Shoebills are often kept in zoos, but breeding is rarely reported."
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "A tall blue-gray wader with huge feet and a hooked bill.",
+    "Hunts fish and other swamp animals, usually alone.",
+    "Both parents care for the chicks on a plant nest.",
+    "Habitat loss, disturbance, hunting and capture threaten it."
+  ],
+  "conflicts": [
+    "Population: 5,000-8,000 (source 1) against 11,000-15,000 (source 2, which also lists an older 'near threatened' status). The app lesson says 'only a few thousand'. No counts used.",
+    "Breeding season: after or near the end of the rains (source 1) against the start of the dry season (source 2). Left out.",
+    "Nest width: 1.0-1.7 m (source 1) against about 1 m (source 2). Left out.",
+    "Migration: source 1 says they seem to move with water levels, source 2 calls them non-migratory when foraging is good. Stated only as some seasonal moves.",
+    "Hunting senses: vision only (source 1) against vision and hearing (source 2). The card says only that sight is important."
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "A flat shell and paddle limbs",
+      "text": "Green turtles have flattened bodies and paddle-like limbs suited to swimming. Adults usually weigh between 68 and 190 kg. The snout is very short, the beak has no hook, and the lower jaw has a strongly saw-toothed edge. A green turtle also cannot pull its neck back inside its shell for cover.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "C. mydas has a dorsoventrally flattened body, a beaked head at the end of a short neck, and paddle-like arms well-adapted for swimming."
+        },
+        {
+          "source": 1,
+          "quote": "The average weight of mature individuals is 68–190 kg (150–419 lb)"
+        },
+        {
+          "source": 1,
+          "quote": "the green turtle's snout is very short and its beak is unhooked. The neck cannot be pulled into the shell."
+        },
+        {
+          "source": 1,
+          "quote": "while its lower jaw has stronger, serrated, more defined denticulation"
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "From small animals to sea meadows",
+      "text": "What a green turtle eats changes as it grows. Young turtles take animals such as jellyfish, worms and sponges, along with some plants. Adults graze mostly on seagrass and algae. When feeding on seagrass they trim only the tops and leave the roots, which helps the meadows grow and stay healthy for fish and crustaceans.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "The diet of green turtles changes with age."
+        },
+        {
+          "source": 1,
+          "quote": "jellyfish, small invertebrates, echinoderms, tunicates, insects, worms, sponges, algae, sea grasses"
+        },
+        {
+          "source": 2,
+          "quote": "Mature green turtles are mostly herbivorous and consume large quantities of sea grass and algae."
+        },
+        {
+          "source": 1,
+          "quote": "the turtles feed on the seagrass by trimming only the top and leaving the roots of the plant"
+        },
+        {
+          "source": 1,
+          "quote": "The healthy seagrass beds that the turtles provide give habitat and feeding grounds for many species of fish and crustaceans."
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "Sleeping underwater, hiding under ledges",
+      "text": "Green turtles breathe air but can rest or sleep underwater for several hours. At night, sleeping adults tuck themselves under rocks or reef ledges for protection from predators. Sea turtles can also warm up by basking on beaches. They hold their breath for much less time when active or stressed, which is why they quickly drown in fishing gear.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Turtles can rest or sleep underwater for several hours at a time"
+        },
+        {
+          "source": 1,
+          "quote": "the adults wedge themselves under rocks below the surface and under ledges in reefs and coastal rocks"
+        },
+        {
+          "source": 1,
+          "quote": "Other mechanisms include basking on warm beaches"
+        },
+        {
+          "source": 1,
+          "quote": "Breath-holding ability is affected by activity and stress, which is why turtles quickly drown in shrimp trawlers and other fishing gear."
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "Eggs buried in sand, then left alone",
+      "text": "A female lays her eggs on a beach, covers them and returns to the sea. She breeds every two to four years, and may lay several clutches in one season. Each clutch can hold 75 to 200 eggs. Parents give no further care, and hatchlings emerge together at night before heading for the water.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "Green sea turtles breed in 2-4 year intervals."
+        },
+        {
+          "source": 2,
+          "quote": "but tend to average around 3. Each of these clutches can include 75-200 eggs."
+        },
+        {
+          "source": 2,
+          "quote": "There is no parental investment by green turtles beyond the mother's egg-laying and camouflaging of the nest."
+        },
+        {
+          "source": 1,
+          "quote": "The hole is then covered up again."
+        },
+        {
+          "source": 1,
+          "quote": "The hatchlings remain buried for days until they all emerge together at night."
+        },
+        {
+          "source": 1,
+          "quote": "The female will do this 3 to 5 times in one season."
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Warm seas and long migrations",
+      "text": "Green turtles live in tropical and subtropical seas around the world. Adults spend most of their time in shallow coastal water with rich seagrass beds. Breeding beaches include those in Southeast Asia, India, western Pacific islands and Central America. Some turtles swim more than 2,600 km between their feeding grounds and nesting sites.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "The range of the green sea turtle extends throughout tropical and subtropical oceans worldwide."
+        },
+        {
+          "source": 1,
+          "quote": "Mature turtles spend most of their time in shallow, coastal waters with lush seagrass beds."
+        },
+        {
+          "source": 1,
+          "quote": "Beaches in Southeast Asia, India, islands in the western Pacific, and Central America are where green sea turtles breed."
+        },
+        {
+          "source": 1,
+          "quote": "some swim more than 2,600 kilometres (1,600 mi) to reach their spawning grounds"
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Nets, boats, pollution and poaching",
+      "text": "People endanger green turtles both on purpose and by accident. Hunting, poaching and egg collecting continue. Boat strikes, fishing nets without escape devices, pollution and damaged habitat do even more harm, and lights may confuse hatchlings. They can also swallow or get tangled in plastic. A tumor disease affects some populations, and there are signs that warming affects the birth of males in Australia. In the wild, tiger sharks are the main predator.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Human action presents both intentional and unintentional threats to the species' survival. Intentional threats include continued hunting, poaching and egg harvesting."
+        },
+        {
+          "source": 1,
+          "quote": "More dangerous are unintentional threats, including boat strikes, fishermen's nets that lack turtle excluder devices, pollution and habitat destruction."
+        },
+        {
+          "source": 1,
+          "quote": "light pollution may disorient hatchlings"
+        },
+        {
+          "source": 1,
+          "quote": "An infectious tumor-causing disease, fibropapillomatosis, is also a problem in some populations."
+        },
+        {
+          "source": 1,
+          "quote": "The tiger shark is the main predator of the green turtle"
+        },
+        {
+          "source": 1,
+          "quote": "Green turtles also are threatened by entanglement and ingestion of plastic."
+        },
+        {
+          "source": 1,
+          "quote": "there are indications that global climate change is affecting the ability of green turtle populations in Australia to produce males"
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "Turtle soup and a Hawaiian symbol",
+      "text": "Green turtles have long mattered to people, as food and as a symbol. Their fat, cartilage and flesh went into turtle soup, a popular English and American dish in the 1800s. In Hawaii, where the turtle is called honu, it stands for good luck and long life. It is also a national symbol of the Cayman Islands.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "the turtle's fat, cartilage, and flesh, known as calipee, are sought as ingredients for making turtle soup, a popular 19th-century English and American dish"
+        },
+        {
+          "source": 1,
+          "quote": "In the Hawaiian language it is called honu, and it is locally known as a symbol of good luck and longevity."
+        },
+        {
+          "source": 1,
+          "quote": "The green turtle is a national symbol displayed as part of the coat of arms of the Cayman Islands"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "Paddle limbs, a short snout, and a neck that stays out.",
+    "Young eat many animals; adults mostly graze seagrass and algae.",
+    "Females bury many eggs and give no further care.",
+    "Hunting, nets, boats and pollution remain serious dangers."
+  ],
+  "conflicts": [
+    "App size is '~1-1.2 m shell', but source 1 gives an average shell length of 78-112 cm. The app figure may be too high. Shell length left out.",
+    "Age at maturity: 27-50 years (source 2) against a speculated 20-50 years (source 1). Left out.",
+    "Lifespan: maximum 75 years (source 2), up to 80 or 90 years in the wild (source 1). Left out.",
+    "Egg hatching time: 45-75 days (source 2), 30-90 days (source 2, elsewhere), 50-70 days (source 1). Left out.",
+    "Source 2 still lists the species as Endangered; source 1 and the app say Least Concern since 2025. Source 2 is out of date.",
+    "Clutches per season: about 3 on average (source 2) against 3 to 5 (source 1). The card says several."
+  ]
+}

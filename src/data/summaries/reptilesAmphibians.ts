@@ -18,6 +18,23 @@ export const reptilesAmphibians: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'green-sea-turtle': {
+    cards: [
+      { topic: 'body', title: 'A flat shell and paddle limbs', text: 'Green turtles have flattened bodies and paddle-like limbs suited to swimming. Adults usually weigh between 68 and 190 kg. The snout is very short, the beak has no hook, and the lower jaw has a strongly saw-toothed edge. A green turtle also cannot pull its neck back inside its shell for cover.' },
+      { topic: 'food', title: 'From small animals to sea meadows', text: 'What a green turtle eats changes as it grows. Young turtles take animals such as jellyfish, worms and sponges, along with some plants. Adults graze mostly on seagrass and algae. When feeding on seagrass they trim only the tops and leave the roots, which helps the meadows grow and stay healthy for fish and crustaceans.' },
+      { topic: 'behavior', title: 'Sleeping underwater, hiding under ledges', text: 'Green turtles breathe air but can rest or sleep underwater for several hours. At night, sleeping adults tuck themselves under rocks or reef ledges for protection from predators. Sea turtles can also warm up by basking on beaches. They hold their breath for much less time when active or stressed, which is why they quickly drown in fishing gear.' },
+      { topic: 'family', title: 'Eggs buried in sand, then left alone', text: 'A female lays her eggs on a beach, covers them and returns to the sea. She breeds every two to four years, and may lay several clutches in one season. Each clutch can hold 75 to 200 eggs. Parents give no further care, and hatchlings emerge together at night before heading for the water.' },
+      { topic: 'home', title: 'Warm seas and long migrations', text: 'Green turtles live in tropical and subtropical seas around the world. Adults spend most of their time in shallow coastal water with rich seagrass beds. Breeding beaches include those in Southeast Asia, India, western Pacific islands and Central America. Some turtles swim more than 2,600 km between their feeding grounds and nesting sites.' },
+      { topic: 'threats', title: 'Nets, boats, pollution and poaching', text: 'People endanger green turtles both on purpose and by accident. Hunting, poaching and egg collecting continue. Boat strikes, fishing nets without escape devices, pollution and damaged habitat do even more harm, and lights may confuse hatchlings. They can also swallow or get tangled in plastic. A tumor disease affects some populations, and there are signs that warming affects the birth of males in Australia. In the wild, tiger sharks are the main predator.' },
+      { topic: 'people', title: 'Turtle soup and a Hawaiian symbol', text: 'Green turtles have long mattered to people, as food and as a symbol. Their fat, cartilage and flesh went into turtle soup, a popular English and American dish in the 1800s. In Hawaii, where the turtle is called honu, it stands for good luck and long life. It is also a national symbol of the Cayman Islands.' },
+    ],
+    recap: ['Paddle limbs, a short snout, and a neck that stays out.', 'Young eat many animals; adults mostly graze seagrass and algae.', 'Females bury many eggs and give no further care.', 'Hunting, nets, boats and pollution remain serious dangers.'],
+    sources: [
+      { title: 'Wikipedia: Green sea turtle', url: 'https://en.wikipedia.org/wiki/Green_sea_turtle', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Chelonia mydas', url: 'https://animaldiversity.org/accounts/Chelonia_mydas/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   tuatara: {
     cards: [
       { topic: 'body', title: 'A crest, no earholes and fused teeth', text: 'Tuatara may be gray, olive or brick red. Males are larger than females and have a striking crest along the neck and back. There is no eardrum or earhole. Unlike other living toothed reptiles, their teeth are fused to the jawbone. Each eye can focus on its own, and a lost tail can slowly regrow.' },
