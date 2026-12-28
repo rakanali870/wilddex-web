@@ -10,6 +10,8 @@ Every claim was matched to a page that was opened on December 26, 2026. Links ar
 18 species have their key facts checked. 32 still need checking. The app labels each card to match.
 
 ## Problems found, waiting for Rakan
+**Fixed December 28, 2026:** the Arctic tern distance, the axolotl's "only," the mantis shrimp's photoreceptors and strike speed, and the peregrine falcon's speed. See `LESSON_CORRECTIONS.md`. The other notes on these animals are still open, so they stay on the unchecked list.
+
 First five unchecked animals, reviewed December 26, 2026 against pages that were opened. **No facts or sources in the app were changed**, so these animals stay on the unchecked list. Claims not mentioned here were supported.
 
 **Arctic Tern**

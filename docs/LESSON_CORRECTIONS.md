@@ -1,6 +1,6 @@
-# Proposed lesson corrections
+# Lesson corrections
 
-Prepared December 28, 2026. **Nothing here is in the app yet.** Rakan approves each animal first. Each change is as small as possible, and no quiz answer choices change.
+**All four are in the app.** Rakan approved them on December 28, 2026. "Now" means the wording before the change. No quiz answer choices changed.
 
 ## 1. Peregrine Falcon
 **Problem:** 320 km/h is taught as fact, but sources disagree.

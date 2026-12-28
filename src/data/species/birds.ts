@@ -78,11 +78,11 @@ export const birds = [
     habitat: 'Cliffs, coasts & cities', range: 'Every continent except Antarctica', size: '36–58 cm', colors: ['#38485A', '#526780'],
     lessons: [
       ['A falcon for every continent', 'Peregrines live on every continent except Antarctica. They nest on cliff ledges, and also on tall buildings and bridges, where city pigeons make easy meals.'],
-      ['The fastest animal', 'A peregrine climbs high, folds its wings and drops onto a flying bird. This dive is called a stoop. Its body shape cuts through air, and small bony cones in its nostrils may help it breathe at speed.', 'Guess: how fast can it dive?', 'That is over 200 miles an hour.', '320+ km/h'],
+      ['Perhaps the fastest animal', 'A peregrine climbs high, folds its wings and drops onto a flying bird. This dive is called a stoop. Its body shape cuts through air, and small bony cones in its nostrils may help it breathe at speed.', 'Guess: how fast can it dive?', 'Some sources report more than 320 km/h, but others say 184 km/h is the highest speed reliably measured by radar.', '184 km/h or more'],
       ['Saved by science', 'By the mid-1900s the pesticide DDT had thinned the shells of peregrine eggs, and the birds vanished from the eastern US. After DDT was banned there in 1972, captive breeding and releases brought them back.'],
     ],
     quiz: [
-      ['What is a peregrine’s high-speed dive called?', 'A stoop', 'A swoop', 'A sprint', 'A glide', 'In a stoop it can pass 320 km/h.'],
+      ['What is a peregrine’s high-speed dive called?', 'A stoop', 'A swoop', 'A sprint', 'A glide', 'It folds its wings and drops onto a flying bird.'],
       ['How did DDT harm peregrines?', 'It thinned their eggshells', 'It bleached their feathers', 'It blocked their hearing', 'It stopped migration', 'Thin shells broke before chicks could hatch.'],
       ['Why do peregrines do well in cities?', 'Tall ledges and pigeons', 'Warm sidewalks', 'Bird feeders', 'Fewer other birds', 'Buildings act like cliffs, and prey is plentiful.'],
     ],

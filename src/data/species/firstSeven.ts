@@ -6,14 +6,14 @@ export const firstSeven = [
     id: 'axolotl', name: 'Axolotl', latin: 'Ambystoma mexicanum', iucn: 'CR', group: 'Amphibian',
     habitat: 'Freshwater', range: 'Xochimilco canals, Mexico City', size: '~23 cm', colors: ['#A84464', '#C2577A'],
     lessons: [
-      ['A salamander that never grows up', 'Most salamanders lose their gills and move onto land as adults. Axolotls skip that step. They stay aquatic their whole lives and keep the feathery external gills of a larva. Biologists call this neoteny.', 'Where do wild axolotls live?', 'Only in the canals and lakes around Xochimilco, in the south of Mexico City. That tiny range is a big part of why they are in trouble.'],
+      ['A salamander that never grows up', 'Most salamanders lose their gills and move onto land as adults. Axolotls skip that step. They stay aquatic their whole lives and keep the feathery external gills of a larva. Biologists call this neoteny.', 'Where do wild axolotls live?', 'In the canals of Xochimilco, in the south of Mexico City. They have also been confirmed in a lake at Chapultepec, in the same city. That tiny range is a big part of why they are in trouble.'],
       ['Regrowing almost anything', 'Lose a leg? An axolotl grows a complete new one, bones and nerves included, with no scar. They can also repair their spinal cord and parts of their heart and brain. Researchers study them to learn how tissue regeneration might work in people.', 'Guess: how much of a limb can it regrow?', 'The whole limb, fully working.', '100%'],
       ['Common in tanks, rare in the wild', 'Many axolotls live in aquariums and labs, yet the wild population is critically endangered. City growth, water pollution, and introduced fish like tilapia and carp have shrunk their home. Local farmers are helping by restoring traditional chinampa wetlands that act as refuges.'],
     ],
     quiz: [
       ['What does neoteny mean for the axolotl?', 'It keeps larval features as an adult', 'It changes color with its mood', 'It can breathe only on land', 'It hibernates through winter', 'Axolotls keep their larval gills and stay aquatic for life.'],
       ['Which body parts can an axolotl regrow?', 'Legs and parts of its heart', 'Only the tip of its tail', 'Only its gills', 'Nothing once it is grown', 'It can regrow limbs, spinal cord tissue and parts of the heart.'],
-      ['Where do wild axolotls naturally live?', 'Xochimilco, Mexico City', 'The Amazon River', 'Lake Victoria', 'The Florida Everglades', 'Their wild range is only the Xochimilco waterways.'],
+      ['Where do wild axolotls naturally live?', 'Xochimilco, Mexico City', 'The Amazon River', 'Lake Victoria', 'The Florida Everglades', 'Xochimilco is one of the lakes they are native to.'],
     ],
   }),
   make({
@@ -21,12 +21,12 @@ export const firstSeven = [
     habitat: 'Coral reefs', range: 'Indo-Pacific reefs', size: '3–18 cm', colors: ['#1E6FB0', '#23857E'],
     lessons: [
       ['Not a shrimp, not a mantis', 'The peacock mantis shrimp is a stomatopod, a crustacean cousin of crabs and lobsters. It lives in burrows on Indo-Pacific reefs and hunts snails, crabs, and clams with a pair of folded club-like limbs.'],
-      ['One of the fastest punches in the ocean', 'Its clubs lock back like a spring and snap forward with extreme acceleration. The strike is so fast it forms a cavitation bubble in the water, which hits the prey a second time when it collapses.', 'Guess: how fast does the club move?', 'About 80 km/h underwater, fast enough to crack shells.', '~23 m/s'],
-      ['Eyes like no other', 'People see color with three types of cone cells. Mantis shrimp have 12 to 16 types of photoreceptors and can detect polarized and ultraviolet light. Each eye moves on its own stalk and can judge depth by itself.', 'How many photoreceptor types does it have?', 'Compared with our 3 cone types. Oddly, tests suggest it is not better than us at telling similar colors apart.', '12–16'],
+      ['One of the fastest punches in the ocean', 'Its clubs lock back like a spring and snap forward with extreme acceleration. The strike is so fast it forms a cavitation bubble in the water, which hits the prey a second time when it collapses.', 'Guess: how fast does the club move?', 'That is about 80 km/h underwater, fast enough to crack shells.', 'Up to 23 m/s'],
+      ['Eyes like no other', 'People see color with three types of cone cells. The peacock mantis shrimp has 12 types of photoreceptors and can detect polarized and ultraviolet light. Each eye moves on its own stalk and can judge depth by itself.', 'How many photoreceptor types does it have?', 'Compared with our 3 cone types. Oddly, tests suggest it is not better than us at telling similar colors apart.', '12'],
     ],
     quiz: [
       ['What happens when the mantis shrimp strikes?', 'A bubble forms and collapses', 'It releases ink', 'It sheds its shell', 'It glows blue', 'The bubble’s collapse delivers a second shock.'],
-      ['How many types of cone cell do most humans have?', '3', '1', '8', '16', 'Most people have three. Mantis shrimp have 12 to 16 photoreceptor types.'],
+      ['How many types of cone cell do most humans have?', '3', '1', '8', '16', 'Most people have three. The peacock mantis shrimp has 12 photoreceptor types.'],
       ['Mantis shrimp are most closely related to…', 'Crabs and lobsters', 'Praying mantises', 'Octopuses', 'Sea stars', 'They are crustaceans, like crabs and lobsters.'],
     ],
   }),
@@ -49,7 +49,7 @@ export const firstSeven = [
     habitat: 'Coasts & open ocean', range: 'Arctic to Antarctic', size: '33–36 cm', colors: ['#3E5C7E', '#55799E'],
     lessons: [
       ['A bird that chases summer', 'Arctic terns nest in the far north, then fly to the edge of Antarctica for the southern summer. They see two summers a year.'],
-      ['A record-breaking migration', 'Tracking devices on terns from the Netherlands recorded yearly journeys of about 90,000 km. Instead of flying straight, they follow winding routes that ride prevailing winds and stop to feed in rich patches of ocean.', 'Guess: how far might a tern fly in its lifetime?', 'Terns can live around 30 years. That adds up to roughly three round trips to the Moon.', '~2.4M km'],
+      ['A record-breaking migration', 'Tracking devices on terns from Greenland and Iceland recorded yearly journeys of about 71,000 km on average. Instead of flying straight, they follow winding routes that ride prevailing winds and stop to feed in rich patches of ocean.', 'Guess: how far might a tern fly in its lifetime?', 'Terns can live more than 30 years. That may add up to roughly three round trips to the Moon.', '~2.4M km'],
       ['Common, but not carefree', 'The species is listed as Least Concern, but local colonies are sensitive to changes in their fish prey and to disturbance at nesting beaches. Birders help by reporting sightings to community science projects.'],
     ],
     quiz: [
