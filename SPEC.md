@@ -192,8 +192,10 @@ Safety comes before the other nine missions so none of them has to be rewritten.
 ## Already built: keep working
 These came from the first version. Fix bugs in them, but don't extend them during V1.
 
-- **Daily animals:** 50 animals with photos, one new one a day, short idea cards and three questions. They become the second activity on Home, after missions.
-  - Exception (approved December 28, 2026): each collected animal also has a Read more summary. It gives no XP and saves nothing.
+- **Daily animals:** 50 animals with photos, one suggested a day, short idea cards and three questions. They become the second activity on Home, after missions.
+  - Every animal can be read at any time, with nothing to unlock (Rakan's choice, December 28, 2026). Animals has search and filters for all of them.
+  - Finishing any animal's lesson collects it, as many a day as the player likes. Only the first lesson each day earns XP and counts for the streak.
+  - Each animal also has a Read more summary. It gives no XP and saves nothing.
 - **Animal quiz:** the old checkpoint, to be renamed. Five questions after every five animals, four correct to pass, 50 XP, unlimited retries.
 - **XP and levels:** 10 XP per correct answer, 20 per animal lesson, 10 bonus when the streak is 2 or more, 100 XP per level. Missions give no XP in V1.
 - **Also kept:** practice, badges, field log, backup and restore, offline use, dark mode.

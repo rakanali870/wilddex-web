@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { photos } from '../data/photos';
 import { animals } from '../data/animals';
 import { badges } from './badges';
-import { checkpointDue, completeLesson, dayKey, daysBetween, earlierMissions, answerMission, isClockBehind, isDoneToday, level, liveStreak, markSpotted, newProgress, passCheckpoint, setMissionRun, todaysAnimal, todaysMission, type Progress } from './progress';
+import { checkpointDue, completeLesson, dayKey, finishLesson, isDailyLesson, daysBetween, earlierMissions, answerMission, isClockBehind, isDoneToday, level, liveStreak, markSpotted, newProgress, passCheckpoint, setMissionRun, todaysAnimal, todaysMission, type Progress } from './progress';
 import { ask, noteAnswers, practiceQuiz } from './questions';
 import { parseProgress, parseText } from './storage';
 
@@ -21,6 +21,40 @@ describe('streaks', () => {
     expect([p.streak, p.bestStreak]).toEqual([1, 2]);
   });
   it('is not affected by daylight saving', () => expect(daysBetween('2027-03-13', '2027-03-15')).toBe(2));
+});
+
+describe('choosing any animal', () => {
+  const day = '2026-12-26';
+  const finish = (p: Progress, id: string, d = day) => finishLesson(p, animals, id, 2, 3, d);
+  it('counts the first lesson of the day, whichever new animal it is', () => {
+    const { progress, gained } = finish(newProgress(), 'okapi');
+    expect([gained, progress.streak, progress.collected, todaysAnimal(progress, animals, day).id]).toEqual([40, 1, ['okapi'], 'okapi']);
+  });
+  it('collects more animals the same day with no extra XP or streak', () => {
+    const first = finish(newProgress(), 'okapi').progress;
+    const { progress, gained } = finish(first, 'saiga');
+    expect(progress).toEqual({ ...first, collected: ['okapi', 'saiga'], correct: 4, answered: 6 });
+    expect(gained).toBe(0);
+  });
+  it('changes nothing when a collected animal is replayed, even on a new day', () => {
+    const p = finish(newProgress(), 'okapi').progress;
+    expect(finish(p, 'okapi').progress).toBe(p);
+    expect(finish(p, 'okapi', '2026-12-27').progress).toBe(p);
+  });
+  it('still collects when the clock is behind, but earns nothing', () => {
+    const p = finish(newProgress(), 'okapi').progress;
+    expect(finish(p, 'saiga', '2026-12-25')).toMatchObject({ gained: 0, progress: { lastDay: day, collected: ['okapi', 'saiga'] } });
+  });
+  it('keeps a daily review going once everything is collected', () => {
+    const p = { ...newProgress(), collected: animals.map((a) => a.id) };
+    expect(isDailyLesson(p, animals, todaysAnimal(p, animals, day).id, day)).toBe(true);
+    expect(finish(p, todaysAnimal(p, animals, day).id).gained).toBe(40);
+  });
+  it('makes checkpoints come due one at a time after a long session', () => {
+    const p = animals.slice(0, 10).reduce((q, a) => finish(q, a.id).progress, newProgress());
+    expect(checkpointDue(p)).toEqual(animals.slice(0, 5).map((a) => a.id));
+    expect(checkpointDue(passCheckpoint(p))).toEqual(animals.slice(5, 10).map((a) => a.id));
+  });
 });
 
 describe('rewards', () => {

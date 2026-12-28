@@ -105,6 +105,22 @@ export function completeLesson(
   };
 }
 
+/** True when a lesson on this animal would be today's lesson: the first of the day, on the suggested animal or any new one. */
+export const isDailyLesson = (p: Progress, animals: Animal[], animalId: string, today: string) =>
+  !isDoneToday(p, today) && (!p.collected.includes(animalId) || todaysAnimal(p, animals, today).id === animalId);
+
+/**
+ * Records a finished lesson on any animal the player chose. The first of the day earns XP and counts for the streak.
+ * Later ones that day only add a new animal to the collection, so rushing earns no points.
+ */
+export function finishLesson(
+  p: Progress, animals: Animal[], animalId: string, correct: number, asked: number, today: string,
+): { progress: Progress; gained: number } {
+  if (isDailyLesson(p, animals, animalId, today)) return completeLesson(p, animalId, correct, asked, today);
+  if (p.collected.includes(animalId)) return { progress: p, gained: 0 };
+  return { gained: 0, progress: { ...p, collected: [...p.collected, animalId], correct: p.correct + correct, answered: p.answered + asked } };
+}
+
 /** The five animals the next checkpoint covers, or null when none is due. */
 export function checkpointDue(p: Progress): string[] | null {
   const start = p.checkpointsPassed * CHECKPOINT_EVERY;
