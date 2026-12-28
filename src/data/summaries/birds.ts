@@ -70,6 +70,23 @@ export const birds: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'barn-owl': {
+    cards: [
+      { topic: 'body', title: 'A pale face and dangling legs', text: 'The American barn owl is a medium-sized, pale owl with long wings and a short, squarish tail. Its heart-shaped face with black eyes can look like a mask. In flight, its path rises and falls and its feathered legs dangle, which helps tell it apart from other owls. Among barn owls, females tend to be larger than males.' },
+      { topic: 'food', title: 'Small mammals fill most meals', text: 'Barn owls mainly hunt small mammals, especially rodents. In North America, voles are the top choice, followed by shrews. They also take some birds, bats, lizards, amphibians and insects. Indigestible bits come back up as pellets, which researchers examine to learn what an owl has eaten.' },
+      { topic: 'behavior', title: 'Screams, hisses and a swaying head', text: 'Barn owls are mostly night hunters that live alone or in pairs. By day they roost, or rest, in places such as tree holes, cliff cracks and barns. Their best-known call is a long, gargling scream. A disturbed owl may lower its head, sway it from side to side, hiss and snap its beak.' },
+      { topic: 'family', title: 'Partners that often stay for life', text: 'Barn owls usually pair with one partner for as long as both live, though not always. The female sits on the eggs for about 30 days while the male brings her food. Because the warming begins with the first egg, chicks hatch over a long period, and the youngest may be weeks behind the oldest.' },
+      { topic: 'home', title: 'Open country across the Americas', text: 'The American barn owl is native to North and South America and was introduced to Hawaii. It favors open country, such as farmland and grassland with some patches of woodland. It often hunts along woodland edges or in strips of rough grass beside pasture. For nests it uses holes and hollows in trees, cliffs and buildings.' },
+      { topic: 'threats', title: 'Lost grassland and rat poison', text: 'Barn owls are not considered globally threatened, but some populations have declined. In North America, intensive farming has removed rough grassland, and habitat loss may be the most damaging factor. Rodent poisons, pesticides, vehicle collisions and power lines also cause harm, and longer snow cover may make northern winters harder. Great horned owls are among their natural predators.' },
+      { topic: 'people', title: 'From omen to farm helper', text: 'In many rural places, people traditionally saw barn owls as signs of bad luck, with names such as ghost owl or death owl. Barn owls also help farmers by catching rodents, and some farmers find them more effective than poison. Nest boxes can greatly increase local numbers where good nesting sites are scarce.' },
+    ],
+    recap: ['A heart-shaped face and dangling legs help identify it.', 'Small mammals, especially rodents, make up most meals.', 'The male feeds the female while she warms the eggs.', 'Habitat loss and poisons have hurt some populations.'],
+    sources: [
+      { title: 'Wikipedia: American barn owl', url: 'https://en.wikipedia.org/wiki/American_barn_owl', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Tyto alba', url: 'https://animaldiversity.org/accounts/Tyto_alba/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'peregrine-falcon': {
     cards: [
       { topic: 'body', title: 'Long wings and a dark head', text: 'The peregrine is a large falcon, roughly the size of a crow in North America. It has long, tapered wings and a slim, short tail. The back is blue-gray, the pale underside is striped with bars, and the head is black. Females are larger than males. Size and color vary considerably among the 19 regional forms, called subspecies.' },

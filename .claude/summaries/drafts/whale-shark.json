@@ -1,0 +1,243 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A wide mouth at the front",
+   "text": "The whale shark's broad, flat head carries its mouth at the very front, unlike many sharks. Inside are filter pads that separate food from water, plus rows of tiny teeth that play no part in feeding. Even its eyes are armored with small toothlike scales, and they can pull back into their sockets for protection.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "Whale sharks possess a broad, flattened head"
+    },
+    {
+     "source": 1,
+     "quote": "whale shark mouths are located at the front of the head rather than on the underside"
+    },
+    {
+     "source": 1,
+     "quote": "20 filter pads which it uses to filter feed"
+    },
+    {
+     "source": 1,
+     "quote": "The many rows of vestigial teeth play no role in feeding."
+    },
+    {
+     "source": 1,
+     "quote": "dermal denticles on the surface of their eyeballs"
+    },
+    {
+     "source": 1,
+     "quote": "ability to retract its eyes deep into their sockets, serve to protect the eyes from damage"
+    },
+    {
+     "source": 2,
+     "quote": "dermal denticles, which are tooth-like scale structures"
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Gulping and straining tiny prey",
+   "text": "A whale shark can feed by swimming forward with its mouth open or by sucking in water. Sometimes it gulps while hanging upright in one spot. It catches plankton (small drifting life), krill, fish eggs, jellyfish, squid and small fish. It can also time visits to feed on clouds of eggs released when fish and corals spawn.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "the fish swims"
+    },
+    {
+     "source": 2,
+     "quote": "forward at constant speed with its mouth partially or fully open"
+    },
+    {
+     "source": 2,
+     "quote": "Suction feeding is achieved by opening"
+    },
+    {
+     "source": 2,
+     "quote": "while stationary, in a vertical or horizontal position"
+    },
+    {
+     "source": 1,
+     "quote": "It feeds on plankton including copepods, krill, chaetognaths, jellyfish, fish eggs"
+    },
+    {
+     "source": 1,
+     "quote": "It also feeds on clouds of eggs during mass spawning of fish and corals."
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Deep dives and seasonal gatherings",
+   "text": "Whale sharks are usually solitary, yet many may gather where food is plentiful. Off Mexico, one aerial survey counted up to 420 in a small area. They travel thousands of kilometers to reach seasonal food. Although often seen near the surface, they can dive deeper than 1,700 m, perhaps to feed, though the reason is not clear.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "They are usually solitary animals, although aggregations have been reported"
+    },
+    {
+     "source": 2,
+     "quote": "Aerial surveys there recorded up to 420 individuals"
+    },
+    {
+     "source": 1,
+     "quote": "travels thousands of kilometres across tropical oceans to exploit seasonal food sources"
+    },
+    {
+     "source": 2,
+     "quote": "dive to depths exceeding 1700 meters"
+    },
+    {
+     "source": 2,
+     "quote": "The reason for undertaking dives to mesopelagic"
+    },
+    {
+     "source": 2,
+     "quote": "but may indicate foraging behavior"
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Hundreds of pups inside one mother",
+   "text": "Pups develop inside the mother, nourished by egg yolk rather than directly by her body. One pregnant female carried about 300 young. Genetic tests of embryos suggested they shared one father, so females may store sperm and use it over time. Growth and breeding are still poorly understood, and whale sharks may live more than 100 years.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "There is no maternal nutrient transfer to the pups, which are sustained by egg yolk sacs while carried inside the mother."
+    },
+    {
+     "source": 1,
+     "quote": "pregnant with ~300 pups indicated that whale sharks are ovoviviparous"
+    },
+    {
+     "source": 2,
+     "quote": "they were all sired by the same father"
+    },
+    {
+     "source": 2,
+     "quote": "suggesting that females utilize a form of sperm storage"
+    },
+    {
+     "source": 1,
+     "quote": "Growth, longevity, and reproduction of the whale shark are poorly understood."
+    },
+    {
+     "source": 2,
+     "quote": "it is believed that they may have lifespans exceeding 100 years"
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Warm seas around the world",
+   "text": "Whale sharks live in tropical and warm seas worldwide, both near coasts and in open ocean. They prefer surface water of about 21 to 30 degrees Celsius. Known feeding sites include Ningaloo Reef in Western Australia and the waters off Mexico's Yucatan Peninsula. Some gatherings return in the same season in most years.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "inhabits all tropical and warm-temperate seas"
+    },
+    {
+     "source": 1,
+     "quote": "can be found in both coastal and oceanic habitats"
+    },
+    {
+     "source": 2,
+     "quote": "prefers surface waters between 21"
+    },
+    {
+     "source": 1,
+     "quote": "Ningaloo Reef in Western Australia"
+    },
+    {
+     "source": 1,
+     "quote": "large numbers occurring in most years between May and September"
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Fishing, ships and pollution",
+   "text": "Fishing, including accidental catch in gear set for other animals, and collisions with ships have driven a large decline. Illegal killing was reported in 2014. Pollution is another danger: the sharks can swallow microplastics, tiny bits of plastic, and were unable to avoid a 2010 oil slick. Orcas and large sharks are natural enemies, especially of smaller or weak whale sharks.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "primarily as a result of targeted fishing, bycatch in other fisheries, and collisions with large ships"
+    },
+    {
+     "source": 1,
+     "quote": "It was reported in 2014 that hundreds of whale sharks were illegally killed every year"
+    },
+    {
+     "source": 1,
+     "quote": "susceptible to the ingestion of microplastics"
+    },
+    {
+     "source": 1,
+     "quote": "whale sharks were unable to avoid the oil slick"
+    },
+    {
+     "source": 1,
+     "quote": "Orcas have been observed working together to flip over whale sharks"
+    },
+    {
+     "source": 1,
+     "quote": "Large sharks such as tiger sharks, blue sharks, and great white sharks occasionally target weaker whale sharks."
+    },
+    {
+     "source": 1,
+     "quote": "In 2010, the Gulf of Mexico oil spill"
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Gentle company for careful divers",
+   "text": "Whale sharks pose no danger to people, and snorkeling and diving trips to see them bring income in several places. Touching or riding them can seriously harm them and is banned in most countries. They have also been hunted for meat and fins. In Madagascar, their local name means many stars.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "whale sharks pose no danger to humans"
+    },
+    {
+     "source": 2,
+     "quote": "Ecotourism industries based on snorkeling and viewing Whale Sharks are now established"
+    },
+    {
+     "source": 1,
+     "quote": "touching or riding the sharks is strictly forbidden and fineable in most countries, as it can cause them serious harm"
+    },
+    {
+     "source": 2,
+     "quote": "Whale sharks are considered food in many countries"
+    },
+    {
+     "source": 2,
+     "quote": "display or trophy fins"
+    },
+    {
+     "source": 1,
+     "quote": "In Madagascar, whale sharks are called marokintana in Malagasy, meaning \"many stars\""
+    },
+    {
+     "source": 2,
+     "quote": "has become a significant source of income"
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Filter pads, not teeth, catch its food.",
+  "Usually alone, but many gather where food is rich.",
+  "One pregnant female carried about 300 young.",
+  "Fishing, ship strikes and pollution threaten this gentle giant."
+ ],
+ "conflicts": [
+  "Largest size: 18.8 m reliably recorded (source 1), 20 m (source 2), up to 18 m (app). No length given.",
+  "Lifespan: about 80 to 130 years (source 1), may exceed 100 (source 2). Used 'may live more than 100'.",
+  "Status: source 2 says vulnerable, source 1 and the app say endangered (source 2 appears older).",
+  "Cause of decline: source 1 lists targeted fishing, bycatch and ship collisions in one place and bycatch, ship strikes and pollution in another; source 2 names unregulated fisheries. No single main cause named.",
+  "Size of decline: more than 50% and about 50% over 75 years, both in source 1. No figure given.",
+  "The litter female: harpooned in 1995 (source 2), captured July 1996 (source 1). Year left out."
+ ]
+}

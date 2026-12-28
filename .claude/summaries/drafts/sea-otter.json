@@ -1,0 +1,243 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "Fur that traps a layer of air",
+      "text": "A sea otter depends on its fur, not blubber, to stay warm. Long outer hairs keep the dense underfur dry, and air held near the skin adds insulation. The fur only works well when very clean, and loose skin lets an otter groom any part of its body. Adults can weigh up to about 45 kg.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "Because sea otters do not have any insulating fat, the fur is responsible for heat maintenance."
+        },
+        {
+          "source": 1,
+          "quote": "guard hairs keep the dense underfur layer dry"
+        },
+        {
+          "source": 2,
+          "quote": "trap a layer of air next to the skin to keep it dry"
+        },
+        {
+          "source": 1,
+          "quote": "depends on utmost cleanliness, the sea otter has the ability to reach and groom the fur on any part of its body"
+        },
+        {
+          "source": 2,
+          "quote": "Individuals can weigh as much as 45 kg."
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "A huge appetite for seafood",
+      "text": "Sea otters eat at least a fifth of their body weight every day, which helps them stay warm and active. They hunt sea urchins, clams, crabs, snails, octopus, fish and more, often on the sea floor. A dive usually lasts about a minute. With their front paws, they can lift and turn over rocks to search for food.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "require them to consume at least 20% of their body weight a day"
+        },
+        {
+          "source": 1,
+          "quote": "to burn the calories necessary to counteract the loss of heat"
+        },
+        {
+          "source": 2,
+          "quote": "Otters also eat crabs, octopus, squid, and fish."
+        },
+        {
+          "source": 1,
+          "quote": "often to the sea floor"
+        },
+        {
+          "source": 1,
+          "quote": "its dives typically last about one minute"
+        },
+        {
+          "source": 1,
+          "quote": "lifting and turning over rocks, which it often does with its front paws"
+        },
+        {
+          "source": 2,
+          "quote": "such as sea urchins"
+        },
+        {
+          "source": 1,
+          "quote": "bivalves such as clams"
+        },
+        {
+          "source": 1,
+          "quote": "snails such as abalones"
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "Resting together in rafts",
+      "text": "Sea otters hunt alone but often rest together in groups called rafts. A raft is usually all males or all females and typically holds 10 to 100 animals. Some otters wrap themselves in kelp, a large seaweed, so they do not drift out to sea. They are mostly active by day, though they may also feed around midnight.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "forages alone, sea otters tend to rest together in single-sex groups called rafts"
+        },
+        {
+          "source": 1,
+          "quote": "A raft typically contains 10 to 100 animals"
+        },
+        {
+          "source": 1,
+          "quote": "sea otters may wrap themselves in kelp"
+        },
+        {
+          "source": 1,
+          "quote": "The sea otter is diurnal."
+        },
+        {
+          "source": 1,
+          "quote": "a third foraging period may occur around midnight"
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "A pup that floats like a cork",
+      "text": "A mother usually raises a single pup and does all the care herself. She holds it on her chest, away from the cold water, and grooms it closely. After grooming, a newborn's fur holds so much air that the pup floats and cannot dive. While she hunts, she leaves it at the surface, sometimes wrapped in kelp.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "typically produces a single pup"
+        },
+        {
+          "source": 1,
+          "quote": "Females perform all tasks of feeding and raising offspring"
+        },
+        {
+          "source": 1,
+          "quote": "cradling it on her chest away from the cold water and attentively grooming its fur"
+        },
+        {
+          "source": 1,
+          "quote": "the pup's fur retains so much air, the pup floats like a cork and cannot dive"
+        },
+        {
+          "source": 1,
+          "quote": "she leaves her pup floating on the water, sometimes wrapped in kelp"
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Shallow coasts of the North Pacific",
+      "text": "Sea otters live along the coasts of the northern and eastern North Pacific, in places from Japan and Russia to Alaska and California. They usually stay close to shore, often where kelp forests, rocky coasts or reefs give shelter from strong ocean winds. They can rest on land, especially in storms.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "native to the coasts of the northern and eastern North Pacific Ocean"
+        },
+        {
+          "source": 1,
+          "quote": "usually stay within a kilometre"
+        },
+        {
+          "source": 1,
+          "quote": "such as rocky coastlines, thick kelp forests, and barrier reefs"
+        },
+        {
+          "source": 2,
+          "quote": "are found in two geographic regions on the Pacific Coast"
+        },
+        {
+          "source": 1,
+          "quote": "the country's only confirmed population of sea otters resides"
+        },
+        {
+          "source": 2,
+          "quote": "rest on land when the population density is high or during stormy weather"
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Oil spills are the gravest danger",
+      "text": "Oil spills are the greatest threat, because otters rely on their fur to stay warm. The 1989 Exxon Valdez spill killed thousands. Otters also face illegal hunting, drowning in fishing gear and disease, including a parasite that may reach them in cat droppings washed into the sea. Orcas are their leading mammal predator, and shark bites are a concern in California.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "The most significant threat to sea otters is oil spills, to which they are particularly vulnerable, since they rely on their fur to keep warm."
+        },
+        {
+          "source": 1,
+          "quote": "killed thousands of sea otters in Prince William Sound"
+        },
+        {
+          "source": 1,
+          "quote": "poaching, and conflicts with fisheries"
+        },
+        {
+          "source": 1,
+          "quote": "sea otters can drown if entangled in"
+        },
+        {
+          "source": 1,
+          "quote": "may be transmitted by domestic cat droppings flushed into the ocean"
+        },
+        {
+          "source": 1,
+          "quote": "The leading mammalian predator of this species is the orca."
+        },
+        {
+          "source": 1,
+          "quote": "increase in lethal shark bites"
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "From the fur trade to protection",
+      "text": "People have hunted sea otters for thousands of years, but the large fur trade that began in the 1700s was devastating. By 1911, only about 1,000 to 2,000 remained worldwide. An international treaty that year banned hunting them, and numbers later rebounded across much of the old range, though some populations have since declined. Today some fishers see otters as competitors, since both want shellfish.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "for thousands of years, indigenous peoples have hunted sea otters"
+        },
+        {
+          "source": 2,
+          "quote": "mid 1700s to 1911"
+        },
+        {
+          "source": 2,
+          "quote": "(1000 to 2000 individuals worldwide)"
+        },
+        {
+          "source": 2,
+          "quote": "banning the hunting of fur-bearing sea mammals"
+        },
+        {
+          "source": 1,
+          "quote": "sea otter numbers rebounded in about two-thirds of their historic range"
+        },
+        {
+          "source": 2,
+          "quote": "competing with commercial fisheries"
+        },
+        {
+          "source": 1,
+          "quote": "populations in the Aleutian Islands, in California, and in Russia have recently declined or have plateaued at depressed levels"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "Dense, clean fur keeps them warm without blubber.",
+    "They eat at least a fifth of their weight daily.",
+    "Mothers raise pups alone, often on their chests.",
+    "Oil spills are the greatest danger.",
+    "Protection has helped many populations recover after the fur trade."
+  ],
+  "conflicts": [
+    "Food per day: at least 20% of body weight and 25 to 38%, both in source 1. Used 'at least a fifth'.",
+    "Fur density: up to 150,000 hairs per square cm (source 1), about 100,000 per square cm (source 2), up to 1 million per square inch (app). No number used.",
+    "Main predator: source 1 names orcas as leading mammal predator and great white sharks as primary predator in California. Both mentioned without ranking sharks.",
+    "Exxon Valdez deaths: 'thousands' (source 1), about 5,000 (source 2). Used 'thousands'.",
+    "Recovery: source 1 reports recovery over about two-thirds of the historic range but also steep declines in Alaska, Russia and California in later surveys; the app lists the species as endangered."
+  ]
+}

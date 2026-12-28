@@ -1,6 +1,23 @@
 import type { Summary } from './types';
 
 export const fish: Record<string, Summary> = {
+  'whale-shark': {
+    cards: [
+      { topic: 'body', title: 'A wide mouth at the front', text: 'The whale shark’s broad, flat head carries its mouth at the very front, unlike many sharks. Inside are filter pads that separate food from water, plus rows of tiny teeth that play no part in feeding. Even its eyes are armored with small toothlike scales, and they can pull back into their sockets for protection.' },
+      { topic: 'food', title: 'Gulping and straining tiny prey', text: 'A whale shark can feed by swimming forward with its mouth open or by sucking in water. Sometimes it gulps while hanging upright in one spot. It catches plankton (small drifting life), krill, fish eggs, jellyfish, squid and small fish. It can also time visits to feed on clouds of eggs released when fish and corals spawn.' },
+      { topic: 'behavior', title: 'Deep dives and seasonal gatherings', text: 'Whale sharks are usually solitary, yet many may gather where food is plentiful. Off Mexico, one aerial survey counted up to 420 in a small area. They travel thousands of kilometers to reach seasonal food. Although often seen near the surface, they can dive deeper than 1,700 m, perhaps to feed, though the reason is not clear.' },
+      { topic: 'family', title: 'Hundreds of pups inside one mother', text: 'Pups develop inside the mother, nourished by egg yolk rather than directly by her body. One pregnant female carried about 300 young. Genetic tests of embryos suggested they shared one father, so females may store sperm and use it over time. Growth and breeding are still poorly understood, and whale sharks may live more than 100 years.' },
+      { topic: 'home', title: 'Warm seas around the world', text: 'Whale sharks live in tropical and warm seas worldwide, both near coasts and in open ocean. They prefer surface water of about 21 to 30 degrees Celsius. Known feeding sites include Ningaloo Reef in Western Australia and the waters off Mexico’s Yucatan Peninsula. Some gatherings return in the same season in most years.' },
+      { topic: 'threats', title: 'Fishing, ships and pollution', text: 'Fishing, including accidental catch in gear set for other animals, and collisions with ships have driven a large decline. Illegal killing was reported in 2014. Pollution is another danger: the sharks can swallow microplastics, tiny bits of plastic, and were unable to avoid a 2010 oil slick. Orcas and large sharks are natural enemies, especially of smaller or weak whale sharks.' },
+      { topic: 'people', title: 'Gentle company for careful divers', text: 'Whale sharks pose no danger to people, and snorkeling and diving trips to see them bring income in several places. Touching or riding them can seriously harm them and is banned in most countries. They have also been hunted for meat and fins. In Madagascar, their local name means many stars.' },
+    ],
+    recap: ['Filter pads, not teeth, catch its food.', 'Usually alone, but many gather where food is rich.', 'One pregnant female carried about 300 young.', 'Fishing, ship strikes and pollution threaten this gentle giant.'],
+    sources: [
+      { title: 'Wikipedia: Whale shark', url: 'https://en.wikipedia.org/wiki/Whale_shark', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Rhincodon typus', url: 'https://animaldiversity.org/accounts/Rhincodon_typus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'greenland-shark': {
     cards: [
       { topic: 'body', title: 'A heavy body with two tooth shapes', text: 'The Greenland shark has a heavy, cylinder-shaped body, mostly medium gray or brown, and a short, rounded snout. The largest confirmed one measured 6.4 m. Thin, pointed upper teeth anchor the prey, while broad lower teeth cut off large chunks as the jaw rolls. Certain chemicals in its tissues help it float.' },

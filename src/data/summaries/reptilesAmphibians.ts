@@ -52,6 +52,23 @@ export const reptilesAmphibians: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'panther-chameleon': {
+    cards: [
+      { topic: 'body', title: 'Gripping feet and a very long tongue', text: 'Panther chameleons have feet built for gripping thin branches. The five toes on each foot are joined into one group of two and one group of three, and every toe has a sharp claw. The tongue is sometimes longer than the whole body. Males are bigger than females and far more colorful.' },
+      { topic: 'food', title: 'A patient hunter that waits and aims', text: 'These chameleons wait for prey to come within reach of their tongues. They eat mostly small land animals without backbones, such as insects, and very rarely plants. While the body stays still, each eye can watch something different. Scientists believe a chameleon’s fast, specially shaped tongue creates suction, in addition to sticking to prey.' },
+      { topic: 'behavior', title: 'Rivals settle disputes with color', text: 'A panther chameleon lives mostly alone and guards its territory. When two males meet, they change color and puff up their bodies to show who is stronger. Often the loser simply turns dull and dark and backs away. If neither gives in, they may fight. To warm up, these chameleons bask in sunlight.' },
+      { topic: 'family', title: 'A dark coat that says no', text: 'A female carrying eggs turns dark with orange stripes, a signal that she will not mate. Courtship often starts with males showing bright colors and bobbing their heads. Later the female digs a burrow, lays at least 10 eggs, buries them and stamps the soil down. The parents give no care after that, and the young are on their own.' },
+      { topic: 'home', title: 'Lowland forests of Madagascar', text: 'This species is native to Madagascar, an island where it lives in lowland areas, especially in the east and north. Its homes range from rainforest to drier, broken forest. It is often seen near roads, houses and plantations, and seems to do well in habitat that people have changed. It has also been introduced to other places, including Florida.' },
+      { topic: 'threats', title: 'Changing habitat is the main concern', text: 'The ongoing loss and alteration of habitat is the main risk named for this species. It has also been heavily collected for the pet trade, although stricter export limits have brought recent levels within a range considered sustainable. In nature, chameleons in general are hunted mainly by birds and snakes. Staying motionless and blending in may help them avoid notice.' },
+      { topic: 'people', title: 'A sought-after animal in the pet trade', text: 'People have taken a strong interest in this chameleon because of its colors, its size and its readiness to breed in captivity. From 1977 to 2001, it made up almost eight percent of all chameleons exported to the United States. Within its range, local people have relatively few uses for it.' },
+    ],
+    recap: ['Split toes grip branches, and the tongue can outreach the body.', 'Males signal and compete with color.', 'Females bury their eggs, then leave the young to fend alone.', 'Habitat loss is the main concern, with trade now limited.'],
+    sources: [
+      { title: 'Wikipedia: Panther chameleon', url: 'https://en.wikipedia.org/wiki/Panther_chameleon', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Furcifer pardalis', url: 'https://animaldiversity.org/accounts/Furcifer_pardalis/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'golden-poison-frog': {
     cards: [
       { topic: 'body', title: 'The biggest of the poison dart frogs', text: 'This is the largest member of the poison dart frog family. Adults can reach 6 cm and weigh nearly 30 grams, and females are typically larger than males. Young frogs look quite different, with mostly black bodies and two golden stripes. The black fades as they grow. Despite the name, adults may also be orange or mint green.' },

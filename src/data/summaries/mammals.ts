@@ -87,4 +87,21 @@ export const mammals: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'sea-otter': {
+    cards: [
+      { topic: 'body', title: 'Fur that traps a layer of air', text: 'A sea otter depends on its fur, not blubber, to stay warm. Long outer hairs keep the dense underfur dry, and air held near the skin adds insulation. The fur only works well when very clean, and loose skin lets an otter groom any part of its body. Adults can weigh up to about 45 kg.' },
+      { topic: 'food', title: 'A huge appetite for seafood', text: 'Sea otters eat at least a fifth of their body weight every day, which helps them stay warm and active. They hunt sea urchins, clams, crabs, snails, octopus, fish and more, often on the sea floor. A dive usually lasts about a minute. With their front paws, they can lift and turn over rocks to search for food.' },
+      { topic: 'behavior', title: 'Resting together in rafts', text: 'Sea otters hunt alone but often rest together in groups called rafts. A raft is usually all males or all females and typically holds 10 to 100 animals. Some otters wrap themselves in kelp, a large seaweed, so they do not drift out to sea. They are mostly active by day, though they may also feed around midnight.' },
+      { topic: 'family', title: 'A pup that floats like a cork', text: 'A mother usually raises a single pup and does all the care herself. She holds it on her chest, away from the cold water, and grooms it closely. After grooming, a newborn’s fur holds so much air that the pup floats and cannot dive. While she hunts, she leaves it at the surface, sometimes wrapped in kelp.' },
+      { topic: 'home', title: 'Shallow coasts of the North Pacific', text: 'Sea otters live along the coasts of the northern and eastern North Pacific, in places from Japan and Russia to Alaska and California. They usually stay close to shore, often where kelp forests, rocky coasts or reefs give shelter from strong ocean winds. They can rest on land, especially in storms.' },
+      { topic: 'threats', title: 'Oil spills are the gravest danger', text: 'Oil spills are the greatest threat, because otters rely on their fur to stay warm. The 1989 Exxon Valdez spill killed thousands. Otters also face illegal hunting, drowning in fishing gear and disease, including a parasite that may reach them in cat droppings washed into the sea. Orcas are their leading mammal predator, and shark bites are a concern in California.' },
+      { topic: 'people', title: 'From the fur trade to protection', text: 'People have hunted sea otters for thousands of years, but the large fur trade that began in the 1700s was devastating. By 1911, only about 1,000 to 2,000 remained worldwide. An international treaty that year banned hunting them, and numbers later rebounded across much of the old range, though some populations have since declined. Today some fishers see otters as competitors, since both want shellfish.' },
+    ],
+    recap: ['Dense, clean fur keeps them warm without blubber.', 'They eat at least a fifth of their weight daily.', 'Mothers raise pups alone, often on their chests.', 'Oil spills are the greatest danger.', 'Protection has helped many populations recover after the fur trade.'],
+    sources: [
+      { title: 'Wikipedia: Sea otter', url: 'https://en.wikipedia.org/wiki/Sea_otter', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Enhydra lutris', url: 'https://animaldiversity.org/accounts/Enhydra_lutris/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

@@ -1,0 +1,214 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A pale face and dangling legs",
+   "text": "The American barn owl is a medium-sized, pale owl with long wings and a short, squarish tail. Its heart-shaped face with black eyes can look like a mask. In flight, its path rises and falls and its feathered legs dangle, which helps tell it apart from other owls. Among barn owls, females tend to be larger than males.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The American barn owl is a medium-sized, pale-coloured owl with long wings and a short, squarish tail."
+    },
+    {
+     "source": 1,
+     "quote": "The pale face with its heart shape and black eyes give the flying bird a distinctive appearance, like a flat mask"
+    },
+    {
+     "source": 1,
+     "quote": "Other distinguishing features are the undulating flight pattern and the dangling, feathered legs."
+    },
+    {
+     "source": 2,
+     "quote": "Females tend to be larger"
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Small mammals fill most meals",
+   "text": "Barn owls mainly hunt small mammals, especially rodents. In North America, voles are the top choice, followed by shrews. They also take some birds, bats, lizards, amphibians and insects. Indigestible bits come back up as pellets, which researchers examine to learn what an owl has eaten.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "prefer small mammals such as mice, voles"
+    },
+    {
+     "source": 1,
+     "quote": "In North America, voles predominate in the diet and shrews are the second most common food choice."
+    },
+    {
+     "source": 1,
+     "quote": "bats and birds are also taken, as well as lizards, amphibians and insects"
+    },
+    {
+     "source": 1,
+     "quote": "identifying the prey fragments in the pellets of indigestible matter that the bird regurgitates"
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Screams, hisses and a swaying head",
+   "text": "Barn owls are mostly night hunters that live alone or in pairs. By day they roost, or rest, in places such as tree holes, cliff cracks and barns. Their best-known call is a long, gargling scream. A disturbed owl may lower its head, sway it from side to side, hiss and snap its beak.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "Barn owls are solitary, or found in pairs. They are nocturnal"
+    },
+    {
+     "source": 2,
+     "quote": "roost during the day in tree cavities, cliff crevices, riverbanks, barns"
+    },
+    {
+     "source": 2,
+     "quote": "a drawn-out gargling scream that is probably the best known call"
+    },
+    {
+     "source": 1,
+     "quote": "an angry barn owl lowers its head and sways it from side to side"
+    },
+    {
+     "source": 1,
+     "quote": "emits hisses and makes snapping noises with its beak"
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Partners that often stay for life",
+   "text": "Barn owls usually pair with one partner for as long as both live, though not always. The female sits on the eggs for about 30 days while the male brings her food. Because the warming begins with the first egg, chicks hatch over a long period, and the youngest may be weeks behind the oldest.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "Barn owls are usually monogamous, sticking to one partner for life unless one of the pair dies."
+    },
+    {
+     "source": 2,
+     "quote": "although several reports of polygyny exist"
+    },
+    {
+     "source": 1,
+     "quote": "The incubation period is about 30 days"
+    },
+    {
+     "source": 2,
+     "quote": "the male feeds the incubating female"
+    },
+    {
+     "source": 1,
+     "quote": "incubation begins as soon as the first egg is laid"
+    },
+    {
+     "source": 1,
+     "quote": "the youngest chick may be several weeks younger than its oldest sibling"
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Open country across the Americas",
+   "text": "The American barn owl is native to North and South America and was introduced to Hawaii. It favors open country, such as farmland and grassland with some patches of woodland. It often hunts along woodland edges or in strips of rough grass beside pasture. For nests it uses holes and hollows in trees, cliffs and buildings.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The American barn owl is native to North and South America, and has been introduced to Hawaii."
+    },
+    {
+     "source": 1,
+     "quote": "It is a bird of open country such as farmland or grassland with some interspersed woodland"
+    },
+    {
+     "source": 1,
+     "quote": "prefers to hunt along the edges of woods or in rough grass strips adjoining pasture"
+    },
+    {
+     "source": 1,
+     "quote": "They choose holes in trees, fissures in cliff faces"
+    },
+    {
+     "source": 2,
+     "quote": "barn lofts"
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Lost grassland and rat poison",
+   "text": "Barn owls are not considered globally threatened, but some populations have declined. In North America, intensive farming has removed rough grassland, and habitat loss may be the most damaging factor. Rodent poisons, pesticides, vehicle collisions and power lines also cause harm, and longer snow cover may make northern winters harder. Great horned owls are among their natural predators.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "not considered globally threatened"
+    },
+    {
+     "source": 1,
+     "quote": "rough grassland that provides the best foraging habitat is lost"
+    },
+    {
+     "source": 1,
+     "quote": "habitat loss may be the most damaging"
+    },
+    {
+     "source": 1,
+     "quote": "rodenticides in the late 20th century have affected some populations"
+    },
+    {
+     "source": 1,
+     "quote": "Collision with road vehicles is another cause of mortality"
+    },
+    {
+     "source": 1,
+     "quote": "Collisions with power-lines kill some birds."
+    },
+    {
+     "source": 2,
+     "quote": "Threats to barn owl population include climatic changes, pesticides, and changing agricultural techniques."
+    },
+    {
+     "source": 2,
+     "quote": "causing snow to last for longer periods"
+    },
+    {
+     "source": 1,
+     "quote": "the great horned owl (Bubo virginianus) is a noted predator of barn owls"
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "From omen to farm helper",
+   "text": "In many rural places, people traditionally saw barn owls as signs of bad luck, with names such as ghost owl or death owl. Barn owls also help farmers by catching rodents, and some farmers find them more effective than poison. Nest boxes can greatly increase local numbers where good nesting sites are scarce.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "traditionally, rural populations in many places considered barn owls to be birds of evil omen"
+    },
+    {
+     "source": 1,
+     "quote": "Farmers often find these owls more effective than poison in keeping down rodent pests."
+    },
+    {
+     "source": 1,
+     "quote": "The provision of nest boxes under the eaves of buildings and in other locations can be very successful in increasing the local population."
+    },
+    {
+     "source": 2,
+     "quote": "Barn owls limit rodent pest populations, benefiting farmers and others."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A heart-shaped face and dangling legs help identify it.",
+  "Small mammals, especially rodents, make up most meals.",
+  "The male feeds the female while she warms the eggs.",
+  "Habitat loss and poisons have hurt some populations."
+ ],
+ "conflicts": [
+  "Source 2 covers Tyto alba, the barn owl group as a whole, not only Tyto furcata; those facts are worded as about barn owls.",
+  "Longest wild lifespan: American record 11.5 years (source 1), 34 years (source 2). Left out.",
+  "Typical lifespan: average about 4 years (source 1), 2 years or a mean age at death of 20.9 months (source 2). Left out.",
+  "Eggs: about five, range 2 to 9, laid on alternate days (source 1); 2 to 18, usually 4 to 7, every 2 to 3 days (source 2). Left out.",
+  "Decline: source 1 says habitat loss may be the most damaging; source 2 lists climate, pesticides and farming without ranking."
+ ]
+}

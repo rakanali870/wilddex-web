@@ -58,6 +58,8 @@ Started December 28, 2026. Every claim was matched to a quote from a page that w
 - **Shoebill:** the lesson says "only a few thousand." Wikipedia says 5,000 to 8,000, and Animal Diversity Web, which looks older, says 11,000 to 15,000.
 - **Immortal Jellyfish:** the lesson says it started out in the Mediterranean. The Natural History Museum agrees, but Wikipedia says its genus is believed to come from the Pacific.
 - **Ruby-throated Hummingbird:** the lesson says about 50 wingbeats a second. Animal Diversity Web gives both 53 and a "normal" 90, and Wikipedia says up to 80 when hovering. The lesson fits one of them, so this is low priority.
+- **Panther Chameleon:** the lesson says color change is mostly for signals and heat, not matching surroundings. Animal Diversity Web calls matching its surroundings a chameleon's best defense. Find a study before changing it. Lengths also differ: the app says up to 50 cm, and the pages give 40 to 51 cm and 23 cm.
+- **Whale Shark:** the app says up to 18 m. The pages give 18.8 m and 20 m.
 
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered

@@ -68,4 +68,21 @@ export const invertebrates: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'globe-skimmer': {
+    cards: [
+      { topic: 'body', title: 'Broad hindwings built for gliding', text: 'A globe skimmer is up to about 4.5 cm long, with clear wings spanning roughly 7 to 8 cm. The hindwings are very broad where they join the body, which helps the insect glide while using little energy. The body is often yellowish, and large chestnut-red eyes take up most of the head.' },
+      { topic: 'food', title: 'Hunters in water and in the air', text: 'Globe skimmers are predators at every active stage. The larvae, the young that live in water, hunt actively and eat many kinds of water animals, including insect larvae, small shrimps, tadpoles and small fish. Adults mostly catch small flying insects, such as mosquitoes, flying ants and termites.' },
+      { topic: 'behavior', title: 'A journey shared across generations', text: 'The yearly migration is completed by several generations, not by one dragonfly. Evidence suggests the full circuit may cover 14,000 km or more, one of the longest known for any insect. Globe skimmers often travel in large swarms, riding seasonal winds. Those winds can also push some far off course.' },
+      { topic: 'family', title: 'Young that grow up fast', text: 'A female may lay eggs while the male is still holding on to her in flight. A clutch holds about 500 to 2,000 eggs. The larvae can develop in as little as 38 to 65 days, so they can grow up in temporary pools before the water dries out. They seem to be very sensitive to temperature.' },
+      { topic: 'home', title: 'On every continent except Antarctica', text: 'The globe skimmer is thought to be the most widespread dragonfly on Earth. It is common mainly in warm regions, and reaches farther north in North America, but it is rare in Europe. It has been recorded at 6,200 m in the Himalayas and is the only dragonfly found on remote Easter Island.' },
+      { topic: 'threats', title: 'Secure now, with open climate questions', text: 'The species is rated secure worldwide on NatureServe, a conservation ranking system. In Canada it is rated only apparently secure, with some cause for long-term concern. Because these dragonflies depend on seasonal winds and rain for travel and breeding, researchers have raised the question of how climate change might affect their migrations and range.' },
+      { topic: 'people', title: 'A dragonfly on postage stamps', text: 'People have noticed this traveler in many places. It is a familiar sight flying in swarms over rice fields, playgrounds and other open areas, and it can breed in swimming pools. In Hong Kong its name means typhoon dragonfly, because it arrives with or just before the seasonal rain. It has also appeared on stamps from several countries.' },
+    ],
+    recap: ['Broad hindwings help it glide on little energy.', 'Young race to grow before rain pools dry.', 'Migration takes several generations and follows seasonal winds.', 'It is widespread, though climate effects are an open question.'],
+    sources: [
+      { title: 'Wikipedia: Pantala flavescens', url: 'https://en.wikipedia.org/wiki/Pantala_flavescens', checked: '2026-12-28' },
+      { title: 'PLOS ONE: Globe Skimmer', url: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148949', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };
