@@ -1,0 +1,234 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "Big ears that shed heat",
+   "text": "This is the largest living land animal. Its huge ears help it stay cool: flapping them moves air over large blood vessels, which releases heat. Cracks in the gray skin hold water, and as it evaporates it cools the body. The tusks curve noticeably, and the trunk ends in two tips that work a bit like fingers.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The African bush elephant is the largest and heaviest living land animal."
+    },
+    {
+     "source": 1,
+     "quote": "Its large ears help to reduce body heat; flapping them creates air currents and exposes large blood vessels on the inner sides to increase heat loss during hot weather."
+    },
+    {
+     "source": 1,
+     "quote": "bending cracks which support thermoregulation by retaining water"
+    },
+    {
+     "source": 1,
+     "quote": "These bending cracks contribute to an evaporative cooling process"
+    },
+    {
+     "source": 2,
+     "quote": "African elephants are the largest terrestrial organism."
+    },
+    {
+     "source": 1,
+     "quote": "Its long trunk or proboscis ends with two finger-like tips."
+    },
+    {
+     "source": 1,
+     "quote": "sturdy tusks that are noticeably curved"
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Huge meals of plants",
+   "text": "Savanna elephants eat only plants, including grasses, leaves, fruit, roots and bark. The mix of grass and woody plants changes with the place and season. An adult can eat around 150 kg of plants and drink about 180 liters or more of water in a day. To reach bark or roots, an elephant may push over a tree.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "The African bush elephant is herbivorous."
+    },
+    {
+     "source": 1,
+     "quote": "with the proportions varying wildly depending on the habitat and time of year"
+    },
+    {
+     "source": 2,
+     "quote": "consisting of tree foliage, fruits, herbs, grasses, and wood including roots, twigs, and bark"
+    },
+    {
+     "source": 1,
+     "quote": "The average adult consumes about 150 kg (330 lb) of vegetation and 230 L"
+    },
+    {
+     "source": 1,
+     "quote": "Elephants drink 180–230 litres (50–60 US gal) of water daily"
+    },
+    {
+     "source": 2,
+     "quote": "They must consume around 50 gallons of water everyday"
+    },
+    {
+     "source": 2,
+     "quote": "In order to obtain bark or roots, African elephants will overturn a tree to for easier access."
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Talking by sound and touch",
+   "text": "Elephants use their trunks to greet and comfort each other. A lower ranking elephant may place its trunk tip in a higher ranking one's mouth. Their many calls include rumbles, trumpets, snorts and roars. Adult males go through musth, a period when fluid flows down their cheeks. It can last from days to months.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "African bush elephants use their trunks for tactile communication. When greeting, a lower ranking individual will insert the tip of its trunk into its superior's mouth."
+    },
+    {
+     "source": 1,
+     "quote": "Mother elephants reassure their young with touches"
+    },
+    {
+     "source": 2,
+     "quote": "They can make a variety of calls including rumble, trumpet, snort, roar, bark, and grunt."
+    },
+    {
+     "source": 1,
+     "quote": "Bulls in musth experience swelling of the temporal glands and secretion of fluid, the musth fluid, which flows down their cheeks."
+    },
+    {
+     "source": 1,
+     "quote": "These manifestations of musth last from a few days to months"
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "A very long pregnancy",
+   "text": "A female carries her calf for about 22 months. A newborn weighs about 100 kg. Family groups mostly contain adult females, their daughters and young sons. Members work together to find food and water, defend each other and care for calves. Other females help the mother look after the young, and the herd teaches them how to use their trunks and forage.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "The gestation period is about 22 months"
+    },
+    {
+     "source": 2,
+     "quote": "100 kg being the average birth weight"
+    },
+    {
+     "source": 1,
+     "quote": "The core of elephant society is the family unit, which mostly comprises several adult cows, their daughters, and their prepubertal sons."
+    },
+    {
+     "source": 1,
+     "quote": "Groups cooperate in locating food and water, in self-defense, and in caring for offspring"
+    },
+    {
+     "source": 2,
+     "quote": "primarily the mother and other females assist in taking"
+    },
+    {
+     "source": 2,
+     "quote": "the herd to teach them how to use their trunks, forage for food, and move around tough"
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Across Africa south of the Sahara",
+   "text": "African savanna elephants live south of the Sahara, in countries such as Kenya, Tanzania, Botswana and South Africa. Their range is patchy. They use grasslands, woodlands, forests, wetlands and sometimes farmland, from sea level up to mountain slopes. More than half of the range lies outside protected areas.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "native to sub-Saharan Africa"
+    },
+    {
+     "source": 1,
+     "quote": "Uganda, Kenya, Tanzania, Botswana"
+    },
+    {
+     "source": 1,
+     "quote": "and South Africa"
+    },
+    {
+     "source": 2,
+     "quote": "patchily distributed across central and southern Africa"
+    },
+    {
+     "source": 1,
+     "quote": "It moves between a variety of habitats, including subtropical and temperate forests, dry and seasonally flooded grasslands, woodlands, wetlands, and agricultural land from sea level to mountain slopes."
+    },
+    {
+     "source": 1,
+     "quote": "More than 50% of its range is located outside protected areas."
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Lost land and ivory poaching",
+   "text": "Farms, towns and industry are breaking up elephant habitat, which has increased conflict with people. Poachers kill elephants for ivory and meat. Disease has killed some, and in 2020 hundreds died after drinking from waterholes full of bacteria. Adults have little to fear from predators, but lions, wild dogs, crocodiles and hyenas sometimes take calves. The species has been listed as Endangered since 2021.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "habitat loss and fragmentation following conversion of natural habitat for livestock farming, plantations of non-timber crops, and building of urban and industrial areas. As a result, human-elephant conflict has increased."
+    },
+    {
+     "source": 1,
+     "quote": "also by poaching for meat and ivory"
+    },
+    {
+     "source": 1,
+     "quote": "Anthrax killed over 100 elephants in Botswana in 2019."
+    },
+    {
+     "source": 1,
+     "quote": "after drinking from desiccating waterholes that were infested with cyanobacteria"
+    },
+    {
+     "source": 1,
+     "quote": "Adult elephants are considered invulnerable to predation."
+    },
+    {
+     "source": 1,
+     "quote": "are sometimes preyed on by lions, African wild dogs, Nile crocodiles, and spotted hyenas"
+    },
+    {
+     "source": 1,
+     "quote": "Since 2021, the African bush elephant has been listed as Endangered"
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "Finding ways to live together",
+   "text": "Community conservation programs have helped reduce conflict and made local people more accepting of elephants. Researchers found that playing recordings of African bees is a good way to drive elephants away from villages. International rules also limit trade: African elephants were listed under CITES, a wildlife trade treaty, in 1989. Some countries' populations were later placed under looser rules.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "Community-based conservation programmes have been initiated in several range countries, which contributed to reducing human-elephant conflict and increasing local people's tolerance towards elephants."
+    },
+    {
+     "source": 1,
+     "quote": "Researchers discovered that playing back the recorded sounds of African bees is an effective method to drive elephants away from settlements."
+    },
+    {
+     "source": 1,
+     "quote": "Both African elephant species have been listed on Appendix I of the Convention on International Trade in Endangered Species of Wild Fauna and Flora since 1989."
+    },
+    {
+     "source": 1,
+     "quote": "In 1997, populations of Botswana, Namibia, and Zimbabwe were placed on CITES Appendix II"
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Big ears and cracked skin help keep elephants cool.",
+  "Trunk touches and many calls help them communicate.",
+  "Calves grow inside their mothers for about 22 months.",
+  "Habitat loss and poaching have made them Endangered."
+ ],
+ "conflicts": [
+  "Conservation status: source 2 (and one line of its text) says Vulnerable; source 1 says Endangered since 2021, matching the app. Used source 1.",
+  "Main threat: source 1 names habitat loss as primary in one place and illegal hunting as the biggest in another. No ranking given.",
+  "Daily food: source 1 says an average of about 150 kg in one place and up to 150 kg in another. Card says 'can eat around'.",
+  "Lifespan: source 2 gives a 60 to 70 year wild average but a 65 year captive maximum (or unconfirmed 80). Left out.",
+  "Population: the 2016 figure of about 415,000 may cover both African elephant species. Left out."
+ ]
+}

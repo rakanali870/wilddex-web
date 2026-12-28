@@ -52,6 +52,40 @@ export const reptilesAmphibians: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'eastern-box-turtle': {
+    cards: [
+      { topic: 'body', title: 'Clues that tell males apart', text: 'The eastern box turtle is a form of the common box turtle, the species these cards describe. It has a high, domed upper shell, a hooked upper jaw and toes that are only slightly webbed. Males often have red eyes, while females’ eyes are usually yellowish brown. Males also have longer, thicker tails and short, curved claws on their hind feet.' },
+      { topic: 'food', title: 'A diet that shifts with age', text: 'Common box turtles eat both plants and animals, from worms, snails and insects to berries, roots and mushrooms. They may even feed on dead animals. The young mainly eat meat during their first five or six years, often hunting in ponds and streams. Adults tend to eat mostly plant foods, but they do not eat green leaves.' },
+      { topic: 'behavior', title: 'Keeping cool and riding out winter', text: 'Box turtles are active by day, especially in the morning and after rain. In heat they hide under logs or leaves, or soak in shady pools. An overheated turtle may spread saliva on its head and legs, which cools it as it dries. In the north they hibernate through winter, burrowing into soil or mud.' },
+      { topic: 'family', title: 'Eggs that can wait years', text: 'A female can store sperm and lay fertile eggs for up to four years after mating. Between May and July she digs a nest in sandy or loamy soil, using her hind legs, and covers the eggs carefully. A clutch is a handful of eggs. They take more than two months to hatch, and nest temperature affects whether the young are male or female.' },
+      { topic: 'home', title: 'Woods and meadows of North America', text: 'The eastern box turtle lives in the eastern United States. The wider species ranges from Maine and Michigan to Texas and Florida, and also lives in Mexico. It is found in open woodlands, marshy meadows and pastures, often near streams and ponds. It has disappeared from Canada, where it once lived in southern Ontario.' },
+      { topic: 'threats', title: 'Roads, building and collecting', text: 'Farms and towns destroy habitat, and the way people manage fire can damage it. Many box turtles are killed on roads, and some are collected to be sold as pets. Their long lives and slow breeding make them especially vulnerable to such losses. Young turtles have several predators, but very few animals can overcome a closed adult.' },
+      { topic: 'people', title: 'A state symbol with protections', text: 'North Carolina and Tennessee honor the eastern box turtle as their state reptile. Native Americans, including the Iroquois, used box turtles for food, medicine and ceremonies. They can be dangerous to eat, probably because of poisons from mushrooms they have eaten. Today many US states limit or ban taking them, and international trade is monitored.' },
+    ],
+    recap: ['Males often have red eyes and longer tails.', 'Young eat mostly animals, and adults mostly plant foods.', 'Females can lay fertile eggs years after mating.', 'Roads, habitat loss and collecting threaten them.'],
+    sources: [
+      { title: 'Wikipedia: Common box turtle', url: 'https://en.wikipedia.org/wiki/Common_box_turtle', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Terrapene carolina', url: 'https://animaldiversity.org/accounts/Terrapene_carolina/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+  gharial: {
+    cards: [
+      { topic: 'body', title: 'Built for life in the water', text: 'Gharials are among the longest living crocodilians. Males can grow to 6 m, and females are smaller. Adults are olive colored, darker than the young, and their toes are partly webbed. Tiny pits in the scales pick up vibrations and changes in water pressure, which help with finding prey.' },
+      { topic: 'food', title: 'From insects to fish', text: 'Young gharials eat small animals such as insects, tadpoles, frogs and little fish. As they grow and the snout becomes longer and thinner, fish become almost their entire diet. They swallow prey whole without chewing, and tear large fish apart. Gharials also swallow stones, probably to help digest food or to control how well they float.' },
+      { topic: 'behavior', title: 'The most water-loving crocodilian', text: 'No other crocodilian spends as much time in water. Gharials come ashore mainly to bask and to nest, since they are not well suited to moving on land. Basking warms them in cool weather, and they often return to the same spot. While basking, they may hold their mouths open to release extra heat, a habit called gaping.' },
+      { topic: 'family', title: 'Nests dug into riverbanks', text: 'In spring, females gather to dig nests in sandy riverbanks and lay dozens of eggs. The eggs take more than two months to hatch, and the warmth of the nest decides whether each young is male or female. Mothers guard their nests. In the Chambal River, females were seen guarding the young until monsoon floods covered the shoreline.' },
+      { topic: 'home', title: 'Rivers of the Indian subcontinent', text: 'Gharials live in rivers on the plains of the northern Indian subcontinent. They once ranged from the Indus River in Pakistan to the Brahmaputra River, and may also have lived in Myanmar. They are now gone from many of these places. They like clear, flowing fresh water and gather at river bends where the water is deep and slower.' },
+      { topic: 'threats', title: 'Damaged rivers and fishing nets', text: 'Adult numbers fell from an estimated 436 in 1997 to fewer than 250 mature gharials in 2006. The Chambal River group has since grown. Dams, sand mining and farming have damaged or removed river habitat. The growing use of gill nets for fishing is another cause of the decline. People have also killed gharials and collected their eggs. In nature, rats and other predators eat eggs or young.' },
+      { topic: 'people', title: 'A sacred animal that needs help', text: 'In Hindu mythology, the gharial carries the river deity Ganga. It is generally not aggressive, and its narrow jaws are unsuited to attacking people. Since the late 1970s, India and Nepal have raised young gharials and released them into rivers. Survival after release has sometimes been low, and some suggest more protection for nesting and basking places.' },
+    ],
+    recap: ['A very aquatic crocodilian with a slender, fish-catching snout.', 'Young eat small animals, while adults eat mostly fish.', 'Females nest in sandy riverbanks and guard their nests.', 'River damage and fishing nets are serious threats.'],
+    sources: [
+      { title: 'Wikipedia: Gharial', url: 'https://en.wikipedia.org/wiki/Gharial', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Gavialis gangeticus', url: 'https://animaldiversity.org/accounts/Gavialis_gangeticus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'panther-chameleon': {
     cards: [
       { topic: 'body', title: 'Gripping feet and a very long tongue', text: 'Panther chameleons have feet built for gripping thin branches. The five toes on each foot are joined into one group of two and one group of three, and every toe has a sharp claw. The tongue is sometimes longer than the whole body. Males are bigger than females and far more colorful.' },

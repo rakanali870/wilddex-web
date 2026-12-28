@@ -1,0 +1,210 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "Built for life in the water",
+      "text": "Gharials are among the longest living crocodilians. Males can grow to 6 m, and females are smaller. Adults are olive colored, darker than the young, and their toes are partly webbed. Tiny pits in the scales pick up vibrations and changes in water pressure, which help with finding prey.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "and among the longest of all living crocodilians"
+        },
+        {
+          "source": 1,
+          "quote": "and males 3–6 m (9.8–19.7 ft)"
+        },
+        {
+          "source": 2,
+          "quote": "Females are smaller"
+        },
+        {
+          "source": 1,
+          "quote": "The gharial is olive-coloured, with adults being darker than young"
+        },
+        {
+          "source": 1,
+          "quote": "fingers and toes are partly webbed"
+        },
+        {
+          "source": 2,
+          "quote": "tiny pits in the scales that cover the body. These pits are able to pick up vibrations or changes in water pressure, which aid in the search for prey"
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "From insects to fish",
+      "text": "Young gharials eat small animals such as insects, tadpoles, frogs and little fish. As they grow and the snout becomes longer and thinner, fish become almost their entire diet. They swallow prey whole without chewing, and tear large fish apart. Gharials also swallow stones, probably to help digest food or to control how well they float.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Young gharials feed on insects, tadpoles, small fish and frogs."
+        },
+        {
+          "source": 2,
+          "quote": "as they grow older and their snout becomes thinner and longer, they eat almost exclusively fish"
+        },
+        {
+          "source": 1,
+          "quote": "It does not chew its prey, but swallows it whole."
+        },
+        {
+          "source": 1,
+          "quote": "Gharials tear apart large fish and pick up and swallow stones as gastroliths, probably to aid digestion or regulate buoyancy."
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "The most water-loving crocodilian",
+      "text": "No other crocodilian spends as much time in water. Gharials come ashore mainly to bask and to nest, since they are not well suited to moving on land. Basking warms them in cool weather, and they often return to the same spot. While basking, they may hold their mouths open to release extra heat, a habit called gaping.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "The gharial is the most thoroughly aquatic crocodilian."
+        },
+        {
+          "source": 2,
+          "quote": "Because Indian gharials are not well adapted for movement on land, they usually leave the water only to bask and to nest."
+        },
+        {
+          "source": 1,
+          "quote": "to warm up when ambient temperature is cool"
+        },
+        {
+          "source": 2,
+          "quote": "They tend to revisit the same basking spot"
+        },
+        {
+          "source": 2,
+          "quote": "Indian gharials also \"gape\" during basking to dissipate excess heat."
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "Nests dug into riverbanks",
+      "text": "In spring, females gather to dig nests in sandy riverbanks and lay dozens of eggs. The eggs take more than two months to hatch, and the warmth of the nest decides whether each young is male or female. Mothers guard their nests. In the Chambal River, females were seen guarding the young until monsoon floods covered the shoreline.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Females congregate in spring to dig nests, in which they lay 20–95 eggs."
+        },
+        {
+          "source": 2,
+          "quote": "Females lay shelled eggs in nests dug into sandy riverbanks and guard the nests during the more than 60 day incubation period."
+        },
+        {
+          "source": 2,
+          "quote": "Sex is determined by egg temperature"
+        },
+        {
+          "source": 1,
+          "quote": "In the Chambal River, females were observed to stay close to nest sites and guard young gharials until the shoreline was flooded."
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Rivers of the Indian subcontinent",
+      "text": "Gharials live in rivers on the plains of the northern Indian subcontinent. They once ranged from the Indus River in Pakistan to the Brahmaputra River, and may also have lived in Myanmar. They are now gone from many of these places. They like clear, flowing fresh water and gather at river bends where the water is deep and slower.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "It currently inhabits rivers in the plains of the northern part of the Indian subcontinent."
+        },
+        {
+          "source": 2,
+          "quote": "It historically inhabits four river systems: the Indus (Pakistan), the Ganges (India and Nepal), the Mahanadi (India) and the Brahmaputra"
+        },
+        {
+          "source": 2,
+          "quote": "it also may have occurred in the Ayeyarwaddy River in Burma (Myanmar). It has become extinct in many areas where it formerly occurred."
+        },
+        {
+          "source": 2,
+          "quote": "Indian gharials live in clear freshwater rivers with fast flowing currents. They congregate at river bends and other sections of rivers where the water is deep and the current is reduced."
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Damaged rivers and fishing nets",
+      "text": "Adult numbers fell from an estimated 436 in 1997 to fewer than 250 mature gharials in 2006. The Chambal River group has since grown. Dams, sand mining and farming have damaged or removed river habitat. The growing use of gill nets for fishing is another cause of the decline. People have also killed gharials and collected their eggs. In nature, rats and other predators eat eggs or young.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "the wild population declined from an estimated 436 adult gharials in 1997 to fewer than 250 mature individuals in 2006"
+        },
+        {
+          "source": 1,
+          "quote": "The other major reason is the loss of riverine habitat as dams, barrages, irrigation canals and artificial embankments were built"
+        },
+        {
+          "source": 1,
+          "quote": "and land near rivers is used for agriculture and grazing by livestock"
+        },
+        {
+          "source": 1,
+          "quote": "One reason for this decline is the increased use of gill nets for fishing in gharial habitat."
+        },
+        {
+          "source": 1,
+          "quote": "Gharials were killed by fishermen, hunted for skins, trophies and indigenous medicine, and their eggs collected for consumption."
+        },
+        {
+          "source": 2,
+          "quote": "Indian gharial eggs are eaten by rats"
+        },
+        {
+          "source": 2,
+          "quote": "Young Indian gharials are eaten by these predators as well as other, larger aquatic and terrestrial predators."
+        },
+        {
+          "source": 1,
+          "quote": "By 2019, the population had increased to 1857 individuals including 1116 adults"
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "A sacred animal that needs help",
+      "text": "In Hindu mythology, the gharial carries the river deity Ganga. It is generally not aggressive, and its narrow jaws are unsuited to attacking people. Since the late 1970s, India and Nepal have raised young gharials and released them into rivers. Survival after release has sometimes been low, and some suggest more protection for nesting and basking places.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "In Hindu mythology, the gharial is the vehicle of the river deity Gaṅgā"
+        },
+        {
+          "source": 2,
+          "quote": "Indian gharials are generally not aggressive and have narrow jaws and thin teeth that are unsuited to attacking humans"
+        },
+        {
+          "source": 1,
+          "quote": "Captive-bred gharials were released since the late 1970s."
+        },
+        {
+          "source": 1,
+          "quote": "Reintroducing gharials helped to maintain this population, but the survival rate of released gharials was rather low."
+        },
+        {
+          "source": 1,
+          "quote": "It has been suggested to instead leave wild nests in place, increase protection of nesting and basking sites"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "A very aquatic crocodilian with a slender, fish-catching snout.",
+    "Young eat small animals, while adults eat mostly fish.",
+    "Females nest in sandy riverbanks and guard their nests.",
+    "River damage and fishing nets are serious threats."
+  ],
+  "conflicts": [
+    "Population: source 1 gives at most 900 gharials worldwide in 2019, yet also 1,857 in the Chambal alone by 2019. Left out current totals.",
+    "Poaching: source 1 says hunting is no longer a significant threat; source 2 says poaching is still a problem. Card says only that people have killed them.",
+    "Male length: source 1 gives 3 to 6 m, source 2 gives 5 to 6 m and larger. Card says males can grow to 6 m. The app's 3.5 to 6 m differs from source 1 female lengths (2.6 to 4.5 m).",
+    "Eggs and incubation: source 1 says 20 to 95 eggs and 71 to 93 days, source 2 says 28 to 60 eggs and 60 to 80 days. Used wording both support.",
+    "Gout deaths since 2007 (source 2, cause uncertain, possibly fish toxin) against 111 found dead in 2007 to 2008 with no cause given (source 1). Left out."
+  ]
+}

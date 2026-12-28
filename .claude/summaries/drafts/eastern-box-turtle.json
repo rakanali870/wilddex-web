@@ -1,0 +1,226 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "Clues that tell males apart",
+   "text": "The eastern box turtle is a form of the common box turtle, the species these cards describe. It has a high, domed upper shell, a hooked upper jaw and toes that are only slightly webbed. Males often have red eyes, while females' eyes are usually yellowish brown. Males also have longer, thicker tails and short, curved claws on their hind feet.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "T. c. carolina (eastern box turtle)"
+    },
+    {
+     "source": 1,
+     "quote": "high domed carapace (upper shell)"
+    },
+    {
+     "source": 1,
+     "quote": "distinctive hooked upper jaw"
+    },
+    {
+     "source": 2,
+     "quote": "The toes are only slightly webbed."
+    },
+    {
+     "source": 1,
+     "quote": "The majority of adult male common box turtles have red irises, while those of the female are yellowish-brown."
+    },
+    {
+     "source": 2,
+     "quote": "Males also have thicker and longer tails."
+    },
+    {
+     "source": 2,
+     "quote": "the claws on their hind legs are short, thick, and curved"
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "A diet that shifts with age",
+   "text": "Common box turtles eat both plants and animals, from worms, snails and insects to berries, roots and mushrooms. They may even feed on dead animals. The young mainly eat meat during their first five or six years, often hunting in ponds and streams. Adults tend to eat mostly plant foods, but they do not eat green leaves.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "including earthworms, snails, slugs, insects, wild berries, roots, flowers, fungi"
+    },
+    {
+     "source": 1,
+     "quote": "and sometimes even animal carrion"
+    },
+    {
+     "source": 2,
+     "quote": "Young are primarily carnivorous while they grow during their first 5-6 years. Adults tend to be mostly herbivorous, but they eat no green leaves."
+    },
+    {
+     "source": 2,
+     "quote": "Young often hunt in ponds and streams"
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Keeping cool and riding out winter",
+   "text": "Box turtles are active by day, especially in the morning and after rain. In heat they hide under logs or leaves, or soak in shady pools. An overheated turtle may spread saliva on its head and legs, which cools it as it dries. In the north they hibernate through winter, burrowing into soil or mud.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "largely restricts their activity to mornings and after rain"
+    },
+    {
+     "source": 2,
+     "quote": "are diurnal"
+    },
+    {
+     "source": 2,
+     "quote": "When it gets too hot, they hide under decaying logs and leaves"
+    },
+    {
+     "source": 2,
+     "quote": "When it is very hot, they go into shady pools and puddles to cool off."
+    },
+    {
+     "source": 1,
+     "quote": "they smear saliva over their legs and head; as the saliva evaporates it leaves them comfortably cooler"
+    },
+    {
+     "source": 1,
+     "quote": "Turtles in the northern part of their range hibernate over the winter."
+    },
+    {
+     "source": 1,
+     "quote": "They burrow into loose soil, sand, vegetable matter, or mud"
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Eggs that can wait years",
+   "text": "A female can store sperm and lay fertile eggs for up to four years after mating. Between May and July she digs a nest in sandy or loamy soil, using her hind legs, and covers the eggs carefully. A clutch is a handful of eggs. They take more than two months to hatch, and nest temperature affects whether the young are male or female.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "A female may lay fertile eggs for up to four years after one successful mating."
+    },
+    {
+     "source": 2,
+     "quote": "Nesting occurs from May through July."
+    },
+    {
+     "source": 2,
+     "quote": "Nests are usually dug in sandy or loamy soil, using the hind legs."
+    },
+    {
+     "source": 2,
+     "quote": "the nest is carefully covered up again"
+    },
+    {
+     "source": 1,
+     "quote": "females normally lay a clutch of 1 to 11 eggs"
+    },
+    {
+     "source": 1,
+     "quote": "After 70 to 80 days of incubation, the eggs hatch"
+    },
+    {
+     "source": 2,
+     "quote": "exhibit temperature dependent sex determination"
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Woods and meadows of North America",
+   "text": "The eastern box turtle lives in the eastern United States. The wider species ranges from Maine and Michigan to Texas and Florida, and also lives in Mexico. It is found in open woodlands, marshy meadows and pastures, often near streams and ponds. It has disappeared from Canada, where it once lived in southern Ontario.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "in much of the eastern United States, from Maine and Michigan to eastern Texas and south Florida"
+    },
+    {
+     "source": 1,
+     "quote": "is still found in Mexico along the Gulf Coast and in the Yucatán Peninsula"
+    },
+    {
+     "source": 2,
+     "quote": "inhabits open woodlands, pastures, and marshy meadows. It is often found near streams and ponds."
+    },
+    {
+     "source": 1,
+     "quote": "The species has become extirpated from Ontario and Canada."
+    },
+    {
+     "source": 1,
+     "quote": "occur roughly in the areas indicated by their names"
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Roads, building and collecting",
+   "text": "Farms and towns destroy habitat, and the way people manage fire can damage it. Many box turtles are killed on roads, and some are collected to be sold as pets. Their long lives and slow breeding make them especially vulnerable to such losses. Young turtles have several predators, but very few animals can overcome a closed adult.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "Agricultural and urban development is destroying habitat, while human fire management is degrading it."
+    },
+    {
+     "source": 1,
+     "quote": "common box turtles are frequently killed on roads and highways"
+    },
+    {
+     "source": 1,
+     "quote": "Collection for the international pet trade may also impact populations in some areas."
+    },
+    {
+     "source": 1,
+     "quote": "The life history characteristics of the common box turtle (long lifespan and slow reproductive rate) make it particularly vulnerable to such threats."
+    },
+    {
+     "source": 2,
+     "quote": "While juveniles have several predators, very few species can prey effectively on adults due to their ability to close their shells."
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "A state symbol with protections",
+   "text": "North Carolina and Tennessee honor the eastern box turtle as their state reptile. Native Americans, including the Iroquois, used box turtles for food, medicine and ceremonies. They can be dangerous to eat, probably because of poisons from mushrooms they have eaten. Today many US states limit or ban taking them, and international trade is monitored.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "North Carolina and Tennessee honor the eastern box turtle"
+    },
+    {
+     "source": 2,
+     "quote": "The Iroquois and other Native Americans used them for food, medical, ceremonial, burial, and hunting purposes."
+    },
+    {
+     "source": 2,
+     "quote": "are dangerous to eat due to the possibility of being poisoned, presumably due to the turtle having eaten poisonous mushrooms"
+    },
+    {
+     "source": 1,
+     "quote": "many U.S. states regulate or prohibit the taking of this species"
+    },
+    {
+     "source": 1,
+     "quote": "international trade in this species should be carefully monitored"
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Males often have red eyes and longer tails.",
+  "Young eat mostly animals, and adults mostly plant foods.",
+  "Females can lay fertile eggs years after mating.",
+  "Roads, habitat loss and collecting threaten them."
+ ],
+ "conflicts": [
+  "Conservation status: source 2 says lower risk on the IUCN list; source 1 says Vulnerable, matching the app. Used source 1.",
+  "Incubation: source 1 says 70 to 80 days, source 2 says normally three months. Card says more than two months.",
+  "Clutch size: source 1 says 1 to 11 eggs, source 2 says 3 to 8, usually 4 or 5. Card says a handful.",
+  "State reptiles: source 1 says two states in one place and three in another (the third honors the ornate box turtle). Card names only the two eastern box turtle states.",
+  "Pages cover the whole species Terrapene carolina, not only the eastern subspecies. The app uses the species name for the eastern box turtle."
+ ]
+}

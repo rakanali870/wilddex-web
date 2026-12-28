@@ -121,6 +121,40 @@ export const mammals: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'african-elephant': {
+    cards: [
+      { topic: 'body', title: 'Big ears that shed heat', text: 'This is the largest living land animal. Its huge ears help it stay cool: flapping them moves air over large blood vessels, which releases heat. Cracks in the gray skin hold water, and as it evaporates it cools the body. The tusks curve noticeably, and the trunk ends in two tips that work a bit like fingers.' },
+      { topic: 'food', title: 'Huge meals of plants', text: 'Savanna elephants eat only plants, including grasses, leaves, fruit, roots and bark. The mix of grass and woody plants changes with the place and season. An adult can eat around 150 kg of plants and drink about 180 liters or more of water in a day. To reach bark or roots, an elephant may push over a tree.' },
+      { topic: 'behavior', title: 'Talking by sound and touch', text: 'Elephants use their trunks to greet and comfort each other. A lower ranking elephant may place its trunk tip in a higher ranking one’s mouth. Their many calls include rumbles, trumpets, snorts and roars. Adult males go through musth, a period when fluid flows down their cheeks. It can last from days to months.' },
+      { topic: 'family', title: 'A very long pregnancy', text: 'A female carries her calf for about 22 months. A newborn weighs about 100 kg. Family groups mostly contain adult females, their daughters and young sons. Members work together to find food and water, defend each other and care for calves. Other females help the mother look after the young, and the herd teaches them how to use their trunks and forage.' },
+      { topic: 'home', title: 'Across Africa south of the Sahara', text: 'African savanna elephants live south of the Sahara, in countries such as Kenya, Tanzania, Botswana and South Africa. Their range is patchy. They use grasslands, woodlands, forests, wetlands and sometimes farmland, from sea level up to mountain slopes. More than half of the range lies outside protected areas.' },
+      { topic: 'threats', title: 'Lost land and ivory poaching', text: 'Farms, towns and industry are breaking up elephant habitat, which has increased conflict with people. Poachers kill elephants for ivory and meat. Disease has killed some, and in 2020 hundreds died after drinking from waterholes full of bacteria. Adults have little to fear from predators, but lions, wild dogs, crocodiles and hyenas sometimes take calves. The species has been listed as Endangered since 2021.' },
+      { topic: 'people', title: 'Finding ways to live together', text: 'Community conservation programs have helped reduce conflict and made local people more accepting of elephants. Researchers found that playing recordings of African bees is a good way to drive elephants away from villages. International rules also limit trade: African elephants were listed under CITES, a wildlife trade treaty, in 1989. Some countries’ populations were later placed under looser rules.' },
+    ],
+    recap: ['Big ears and cracked skin help keep elephants cool.', 'Trunk touches and many calls help them communicate.', 'Calves grow inside their mothers for about 22 months.', 'Habitat loss and poaching have made them Endangered.'],
+    sources: [
+      { title: 'Wikipedia: African bush elephant', url: 'https://en.wikipedia.org/wiki/African_bush_elephant', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Loxodonta africana', url: 'https://animaldiversity.org/accounts/Loxodonta_africana/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+  'giant-anteater': {
+    cards: [
+      { topic: 'body', title: 'Sharp nose, weak eyes', text: 'The giant anteater is the largest anteater, reaching about 2 m including its bushy tail. It can weigh well over 30 kg. Its eyesight is poor, but its sense of smell is about 40 times stronger than ours. It runs cooler than most mammals, with a body temperature of about 33 degrees Celsius.' },
+      { topic: 'food', title: 'Tracking insects by smell', text: 'Ants and termites are the main food, found by scent. The anteater rips open a nest with its long claws and gathers adults, eggs and young insects with its sticky tongue. Which insect it eats more can depend on the place and season. It may sometimes eat fruit. With no teeth, it can move its jaws only a little.' },
+      { topic: 'behavior', title: 'A tail that serves as a blanket', text: 'Giant anteaters mostly live alone and can be active by day or night. To sleep, one curls up and covers itself with its bushy tail, which keeps it warm and helps hide it. They do not dig burrows, though they may sleep in abandoned ones or in thick plants. They are good swimmers and sometimes cross wide rivers.' },
+      { topic: 'family', title: 'One pup, born while standing', text: 'After a pregnancy of about six months, the mother gives birth to a single pup while standing up. The newborn soon climbs onto her back. There its black and white stripe lines up with hers, which helps camouflage it. The pup calls to her with sharp whistles. She may carry it until it is about half her size.' },
+      { topic: 'home', title: 'Grasslands, forests and swamps', text: 'Giant anteaters live in Central and South America, as far south as northern Argentina. They use grasslands, forests, swamps and dry shrublands, as long as there are enough insects. In Brazil’s Pantanal wetland, they were seen feeding in open areas and resting in forests, which give shade in heat and hold warmth when it cools.' },
+      { topic: 'threats', title: 'Lost habitat, fires and roads', text: 'The species has vanished from parts of its range. People destroy its habitat, hunt it, and hit it with vehicles, and dogs attack it. Fire is a special danger because the coat burns easily and the animal is too slow to escape. Jaguars and pumas are its main wild predators. A cornered anteater can rear up and strike with its claws.' },
+      { topic: 'people', title: 'Tales, masks and caution', text: 'Indigenous stories from the Amazon Basin show the anteater as a trickster and a funny character. The Kayapo people wear masks of animals and spirits, including the anteater, in naming and initiation ceremonies. Anteaters are usually not a threat to people, but their claws can cause severe wounds. International trade in the species is tightly restricted.' },
+    ],
+    recap: ['A keen nose guides it to ants and termites.', 'Its bushy tail works as a blanket during sleep.', 'Each pup rides on its mother’s back.', 'Habitat loss, fire, hunting and roads threaten it.'],
+    sources: [
+      { title: 'Wikipedia: Giant anteater', url: 'https://en.wikipedia.org/wiki/Giant_anteater', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Myrmecophaga tridactyla', url: 'https://animaldiversity.org/accounts/Myrmecophaga_tridactyla/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   saiga: {
     cards: [
       { topic: 'body', title: 'Two coats for a harsh steppe', text: 'The saiga stands roughly 60 to 80 cm tall at the shoulder and has long, thin legs. Its summer coat is short and yellowish to reddish. In winter it grows longer, thicker and much paler, a grayish brown. Males carry a pair of long, waxy-colored horns marked with ring-like ridges.' },

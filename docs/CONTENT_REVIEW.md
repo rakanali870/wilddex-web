@@ -65,6 +65,9 @@ Started December 28, 2026. Every claim was matched to a quote from a page that w
 - **Saiga:** the lesson says the 2015 disease outbreak killed more than 200,000, over half the species. Wikipedia says about 40% or more than a third, with over 120,000 confirmed dead by late May 2015. The lesson has its own sources, so compare those first. Its 1.9 million count for 2023 may also measure something different from Wikipedia's 922,600 to 988,500 adults.
 - **Common Eastern Firefly:** the app says 9 to 15 mm. The pages give 9 to 19 mm and 10 to 14 mm.
 - **Hellbender:** if the lesson calls it harmless, note that Animal Diversity Web says it may bite when handled.
+- **Osprey:** the lesson says ospreys dropped because of DDT. Wikipedia says the decline "appeared to be in part" due to insecticides such as DDT. The lesson also says scientists are studying whether Chesapeake Bay chicks get enough fish, while Wikipedia states as fact that chicks have starved because menhaden were overfished. Check a current study.
+- **Giant Anteater:** the lesson says about 30,000 insects a day, and Wikipedia says about 35,000.
+- **Gharial:** the app says 3.5 to 6 m. Wikipedia gives 3 to 6 m for males and 2.6 to 4.5 m for females.
 
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered

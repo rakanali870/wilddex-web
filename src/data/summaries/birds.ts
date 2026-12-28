@@ -104,6 +104,23 @@ export const birds: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  osprey: {
+    cards: [
+      { topic: 'body', title: 'Made to hold wet, slippery fish', text: 'Ospreys are large birds of prey with a wingspan of roughly 1.3 to 1.8 m. Their long wings bend at the wrist joint. They are brown above and pale below, with a dark stripe through each eye. Dense, oily feathers keep them from becoming waterlogged, and backward-facing scales on the feet work like barbs to hold a catch.' },
+      { topic: 'food', title: 'A menu of almost only fish', text: 'Fish make up about 99 percent of the diet. A typical catch weighs 150 to 300 g, though ospreys can take fish as heavy as 2 kg or more. They eat whatever kinds are within reach, in shallow water or near the surface of deeper water. Studies in North America have recorded more than 80 kinds of prey.' },
+      { topic: 'behavior', title: 'Long journeys between seasons', text: 'Many ospreys migrate, while others stay in one place all year. European breeders spend winter in Africa, and many North American birds fly to South America. Studies of Swedish ospreys found that they cover about 260 to 280 km a day on migration. The journey is risky: more than half of Swedish ospreys’ yearly deaths happen during migration.' },
+      { topic: 'family', title: 'Pairs that share the work', text: 'Ospreys usually have one mate, and a pair often reuses its nest for years, repairing it each season. The female usually lays two to four eggs. Both parents incubate them, keeping them warm for about 40 days. The male brings food to the female and chicks. When food is scarce, the chicks that hatched first are more likely to survive.' },
+      { topic: 'home', title: 'At home near water worldwide', text: 'Ospreys are found on every continent except Antarctica, although they do not breed in South America. They can live almost anywhere that has safe nest sites and shallow water full of fish, including lakes, rivers, salt marshes and mangrove swamps. Nests are usually within a few kilometers of water. Scandinavia and the Chesapeake Bay have especially many.' },
+      { topic: 'threats', title: 'Old dangers and newer ones', text: 'Egg collecting and shooting once did great harm, and later the insecticide DDT, which thinned eggshells, appeared to play a part in steep declines. Some places still face threats, mainly overfishing and poisoning by lead and mercury. In South Australia, coastal recreation and city growth put nest sites at risk, and power lines can be hazards. Among natural enemies, bald eagles and great horned owls take nestlings and sometimes adults.' },
+      { topic: 'people', title: 'Watchers of river health', text: 'Ospreys may help people track the health of large rivers and bays. They eat fish, are sensitive to many pollutants and build nests that are easy to see. People also build nesting platforms for them. Some fishers once saw them as rivals, but studies show they take only a very small share of the fish harvested.' },
+    ],
+    recap: ['Oily feathers and barbed feet suit a life of catching fish.', 'Many migrate long distances, while others stay all year.', 'Both parents incubate, and the male brings food.', 'Some places still face overfishing and poisoning.'],
+    sources: [
+      { title: 'Wikipedia: Osprey', url: 'https://en.wikipedia.org/wiki/Osprey', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Pandion haliaetus', url: 'https://animaldiversity.org/accounts/Pandion_haliaetus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'bar-headed-goose': {
     cards: [
       { topic: 'body', title: 'Muscles and wings suited to thin air', text: 'This pale gray goose has orange legs and weighs about 2 to 3 kg. Its wings are slightly large for its weight, which is believed to help at height. Its heart and flight muscles are rich in very fine blood vessels. These help bring oxygen to hard-working muscle where the air holds little of it.' },
