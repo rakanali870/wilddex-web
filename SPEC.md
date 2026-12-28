@@ -24,13 +24,14 @@ Teach curious beginners one animal behavior at a time, then send them outside to
 - What to look for, where and when, plus a safety and distance note.
 - Two buttons: "I saw it" and "Didn't see it."
 - One question, with an explanation after every answer.
+- A right answer finishes the mission. A wrong answer returns it to the first lesson card, and the question stays closed until the next day. A sighting is kept.
 - "Didn't see it" shows tips, then offers "Try again later" or "Answer and continue."
-- "Answer and continue" asks a question that can be answered from the lesson, never one about what the player saw. The mission counts as finished and its card says "Still to spot."
+- "Answer and continue" asks a question that can be answered from the lesson, never one about what the player saw. After a right answer, the mission counts as finished and its card says "Still to spot."
 - A "Still to spot" card can be updated later without redoing the lesson.
 
 ### 2. Saved progress
 Saved on the device. Reset asks first.
-- A mission remembers its step, whether the animal was seen, and the answer.
+- A mission remembers its step, whether the animal was seen, and the answer. The answer is saved on "Check," so reloading can't undo it.
 - "Try again later" goes to Today, which then shows "Continue mission."
 - Once spotted, a mission stays spotted, even if a replay ends in "Didn't see it." There is no undo yet.
 

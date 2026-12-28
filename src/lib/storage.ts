@@ -21,7 +21,10 @@ function missionResult(v: unknown): MissionResult | null {
 function missionRecords(v: unknown): Record<string, MissionRecord> {
   if (!isObject(v)) return {};
   return Object.fromEntries(Object.entries(v)
-    .map(([id, m]) => [id, { run: missionRun(isObject(m) ? m.run : null), result: missionResult(isObject(m) ? m.result : null) }] as const)
+    .map(([id, v]): [string, MissionRecord] => {
+      const m = isObject(v) ? v : {};
+      return [id, { run: missionRun(m.run), result: missionResult(m.result), ...(isDay(m.missedOn) && { missedOn: m.missedOn }) }];
+    })
     .filter(([, m]) => m.run || m.result));
 }
 

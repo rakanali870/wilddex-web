@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Idea } from '../lib/ideas';
+import { DOUBLE_TAP_MS } from './Quiz';
 
-export function IdeaCard({ idea, place }: { idea: Idea; place?: string }) {
+/** `away` marks a card that is off screen in a deck. The Tab key skips its button, because focusing it would drag the deck there. */
+export function IdeaCard({ idea, place, away = false }: { idea: Idea; place?: string; away?: boolean }) {
   const [open, setOpen] = useState(false);
   const answer = useRef<HTMLDivElement>(null);
   // The button disappears when pressed, so move focus to the answer it revealed.
@@ -15,7 +17,7 @@ export function IdeaCard({ idea, place }: { idea: Idea; place?: string }) {
       {idea.facts && <dl className="facts">{idea.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
       {idea.answer && (open
         ? <div ref={answer} tabIndex={-1} className="answer">{idea.answer.big && <b className="big">{idea.answer.big}</b>}<p className="lead">{idea.answer.text}</p></div>
-        : <button className="button ghost" onClick={() => setOpen(true)}>Show answer</button>)}
+        : <button className="button ghost" tabIndex={away ? -1 : undefined} onClick={() => setOpen(true)}>Show answer</button>)}
     </article>
   );
 }
@@ -25,6 +27,14 @@ export function IdeaDeck({ ideas, end, onEnd, children }: { ideas: Idea[]; end: 
   const row = useRef<HTMLDivElement>(null);
   const [at, setAt] = useState(0);
   const last = at === ideas.length - 1;
+  const movedAt = useRef(-DOUBLE_TAP_MS);
+
+  /** Ignores the second half of a double-tap. It would land while the cards are still sliding and skip one. */
+  function once(tappedAt: number, action: () => void) {
+    if (tappedAt - movedAt.current < DOUBLE_TAP_MS) return;
+    movedAt.current = tappedAt;
+    action();
+  }
 
   function show(i: number) {
     const card = row.current!.children[i] as HTMLElement;
@@ -46,11 +56,11 @@ export function IdeaDeck({ ideas, end, onEnd, children }: { ideas: Idea[]; end: 
       <div className="ticks" aria-hidden="true">{ideas.map((_, i) => <i key={i} className={i <= at ? 'on' : ''} />)}</div>
       {children}
       <div className="deck" ref={row} onScroll={scrolled}>
-        {ideas.map((idea, i) => <IdeaCard key={i} idea={idea} place={`${i + 1} of ${ideas.length}`} />)}
+        {ideas.map((idea, i) => <IdeaCard key={i} idea={idea} place={`${i + 1} of ${ideas.length}`} away={i !== at} />)}
       </div>
       <div className="dock"><div className="pair">
-        {at > 0 && <button className="button ghost" onClick={() => show(at - 1)}>Back</button>}
-        <button className="button" onClick={() => (last ? onEnd() : show(at + 1))}>{last ? end : 'Next idea'}</button>
+        {at > 0 && <button className="button ghost" onClick={(e) => once(e.timeStamp, () => show(at - 1))}>Back</button>}
+        <button className="button" onClick={(e) => once(e.timeStamp, () => (last ? onEnd() : show(at + 1)))}>{last ? end : 'Next idea'}</button>
       </div></div>
     </>
   );

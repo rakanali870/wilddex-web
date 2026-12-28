@@ -96,7 +96,7 @@ nav button { display: grid; justify-items: center; gap: 2px; min-height: 52px; b
 .idea { display: grid; align-content: start; gap: 12px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .idea h2 { font-size: 23px; outline: none; } .answer { outline: none; } .idea .lead { font-size: 18px; line-height: 1.5; } .idea .lead + p { color: var(--muted); }
 .deck { position: relative; display: flex; gap: 12px; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
-.deck .idea { flex: 0 0 calc(100% - 28px); scroll-snap-align: start; }
+.deck .idea { flex: 0 0 calc(100% - 28px); scroll-snap-align: start; scroll-snap-stop: always; } /* a fast swipe can't skip a card */
 .ticks { display: flex; gap: 4px; } .ticks i { flex: 1; height: 3px; border-radius: 2px; background: var(--sunk); transition: background-color .2s; } .ticks .on { background: var(--accent); }
 .links a { display: inline-block; padding-block: 8px; }
 

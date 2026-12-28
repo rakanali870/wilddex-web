@@ -2,7 +2,7 @@ import { AnimalArt } from '../components/AnimalArt';
 import { Bar, BigCard, Icon, niceDay, plate, Title } from '../components/ui';
 import { missions } from '../data/missions';
 import { animalById, animals } from '../data/animals';
-import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isClockBehind, isDoneToday, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
+import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isClockBehind, isDoneToday, isQuestionClosed, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
 import { go } from '../lib/router';
 import { devTools, useStore } from '../lib/store';
 
@@ -34,7 +34,7 @@ export function Today() {
           <p className="kicker">Outdoor mission: {mission.animal}</p>
           <h2>{mission.behavior}</h2>
           {result && <p><strong>{result.spotted ? 'Spotted' : 'Still to spot'}</strong></p>}
-          {run ? <p>Pick up where you left off.</p> : !result && <p>A two-minute lesson, then go outside and look for it.</p>}
+          {run ? <p>{isQuestionClosed(p, mission.id, today) ? 'The question opens again tomorrow.' : 'Pick up where you left off.'}</p> : !result && <p>A two-minute lesson, then go outside and look for it.</p>}
           <button className="button" onClick={() => go('mission', mission.id)}>{run ? 'Continue mission' : result ? 'View mission' : 'Start mission'}</button>
         </div>
       </section>

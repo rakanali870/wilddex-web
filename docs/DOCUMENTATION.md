@@ -167,4 +167,7 @@ Decided December 26, 2026. The first mission is built and saved (December 27, 20
 | A mission saves the current run and the finished result separately | Replaying a mission can't erase its finished card | |
 | Once spotted, a mission stays spotted. There is no undo for a mistaken tap yet | A later walk without a sighting doesn't cancel an earlier one. Undo was left out to keep this step small | |
 | "Try again later" goes to Today, which shows "Continue mission" | The player is heading outside, and Today is where they come back | "Try again later" returned to the find screen |
+| A wrong mission answer returns to the first lesson card and closes the question until tomorrow | Rakan's choice, December 28, 2026. It gives a reason to read the lesson again. The answer is saved on "Check", so a reload can't undo it, and a sighting is kept. The save gains an optional `missedOn` day, so old saves still load | A wrong answer finished the mission |
+| Lesson cards ignore a second tap within 0.6 seconds, and a fast swipe stops at each card | A double-tap skipped a card without the player noticing | |
+| The Tab key skips buttons on off-screen lesson cards | Focusing one dragged the deck past unread cards | |
 | Damaged mission data is repaired or dropped by itself | One bad mission must not cost the player the rest of the save | |

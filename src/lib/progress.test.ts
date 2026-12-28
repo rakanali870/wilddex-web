@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { photos } from '../data/photos';
 import { animals } from '../data/animals';
 import { badges } from './badges';
-import { checkpointDue, completeLesson, dayKey, daysBetween, finishMission, isClockBehind, isDoneToday, level, liveStreak, markSpotted, newProgress, passCheckpoint, setMissionRun, todaysAnimal, type Progress } from './progress';
+import { checkpointDue, completeLesson, dayKey, daysBetween, answerMission, isQuestionClosed, isClockBehind, isDoneToday, level, liveStreak, markSpotted, newProgress, passCheckpoint, setMissionRun, todaysAnimal, type Progress } from './progress';
 import { ask, noteAnswers, practiceQuiz } from './questions';
 import { parseProgress, parseText } from './storage';
 
@@ -113,7 +113,7 @@ describe('saved progress', () => {
 });
 
 describe('missions', () => {
-  const finish = (p: Progress, seen: boolean) => finishMission(setMissionRun(p, 'm', { step: 'answer', seen }), 'm', 'A', true);
+  const finish = (p: Progress, seen: boolean) => answerMission(setMissionRun(p, 'm', { step: 'answer', seen }), 'm', 'A', true, '2026-12-28');
 
   it('loads an old save with every value unchanged and no missions', () => {
     const old = {
@@ -148,11 +148,32 @@ describe('missions', () => {
     const p = play(january(2));
     const done = finish(p, false);
     expect(done).toEqual({ ...p, missions: { m: { run: null, result: { spotted: false, choice: 'A', right: true } } } });
-    expect(finishMission(done, 'm', 'B', false)).toBe(done);
+    expect(answerMission(done, 'm', 'B', false, '2026-12-28')).toBe(done);
     for (const step of ['learn', 'find', 'tips'] as const) {
       const early = setMissionRun(p, 'm', { step, seen: true });
-      expect(finishMission(early, 'm', 'A', true), step).toBe(early);
+      expect(answerMission(early, 'm', 'A', true, '2026-12-28'), step).toBe(early);
     }
+  });
+  it('sends a wrong answer back to the lesson and closes the question until tomorrow', () => {
+    const p = play(january(2));
+    const asking = setMissionRun(p, 'm', { step: 'answer', seen: true });
+    const missed = answerMission(asking, 'm', 'B', false, '2026-12-28');
+    expect(missed).toEqual({ ...p, missions: { m: { run: { step: 'learn', seen: true }, result: null, missedOn: '2026-12-28' } } });
+    expect(parseText(JSON.stringify(missed))).toEqual(missed); // a reload changes nothing
+
+    const back = setMissionRun(missed, 'm', { step: 'answer', seen: true });
+    expect(isQuestionClosed(back, 'm', '2026-12-28')).toBe(true);
+    expect(answerMission(back, 'm', 'A', true, '2026-12-28')).toBe(back);
+    expect(isQuestionClosed(back, 'm', '2026-12-29')).toBe(false);
+    expect(answerMission(back, 'm', 'A', true, '2026-12-29').missions.m).toEqual({ run: null, result: { spotted: true, choice: 'A', right: true } });
+  });
+  it('keeps the finished card when a replay is answered wrong', () => {
+    const replay = setMissionRun(finish(newProgress(), true), 'm', { step: 'answer', seen: false });
+    expect(answerMission(replay, 'm', 'B', false, '2026-12-28').missions.m.result).toEqual({ spotted: true, choice: 'A', right: true });
+  });
+  it('ignores a damaged closing day', () => {
+    const run = { step: 'learn', seen: false };
+    expect(parseProgress({ ...newProgress(), missions: { m: { run, result: null, missedOn: 'soon' } } })!.missions.m).toEqual({ run, result: null });
   });
   it('stays spotted when a replay ends in "Didn\'t see it"', () => {
     expect(finish(finish(newProgress(), true), false).missions.m.result?.spotted).toBe(true);

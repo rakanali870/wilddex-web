@@ -26,6 +26,7 @@ export interface MissionResult { spotted: boolean; choice: string; right: boolea
 export interface MissionRecord {
   run: MissionRun | null; // where the player is now
   result: MissionResult | null; // the finished card
+  missedOn?: string; // the day of a wrong answer. The question stays closed for the rest of that day
 }
 
 export interface Sighting {
@@ -124,13 +125,21 @@ const withMission = (p: Progress, id: string, record: MissionRecord): Progress =
 export function setMissionRun(p: Progress, id: string, run: MissionRun): Progress {
   const old = p.missions[id];
   if (old?.run?.step === run.step && old.run.seen === run.seen) return p;
-  return withMission(p, id, { run, result: old?.result ?? null });
+  return withMission(p, id, { ...old, run, result: old?.result ?? null });
 }
 
-/** Records the answer. Only works at the answer step, so a second "Finish" changes nothing. Gives no XP. */
-export function finishMission(p: Progress, id: string, choice: string, right: boolean): Progress {
+/** True for the rest of the day after a wrong answer. Compares the exact day, so a wrong clock can't lock a mission for long. */
+export const isQuestionClosed = (p: Progress, id: string, today: string) => p.missions[id]?.missedOn === today;
+
+/**
+ * Records the answer. A right one finishes the mission. A wrong one returns it to the lesson and closes the question until tomorrow.
+ * Only works at the answer step, so a second tap changes nothing. Gives no XP.
+ */
+export function answerMission(p: Progress, id: string, choice: string, right: boolean, today: string): Progress {
   const old = p.missions[id];
-  if (old?.run?.step !== 'answer') return p;
+  if (old?.run?.step !== 'answer' || isQuestionClosed(p, id, today)) return p;
+  // `seen` is kept, so a wrong answer never costs the player a sighting.
+  if (!right) return withMission(p, id, { run: { step: 'learn', seen: old.run.seen }, result: old.result, missedOn: today });
   // Once spotted, always spotted, even if a replay ends in "Didn't see it".
   return withMission(p, id, { run: null, result: { spotted: old.run.seen || old.result?.spotted === true, choice, right } });
 }
