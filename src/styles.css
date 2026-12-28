@@ -99,6 +99,7 @@ nav button { display: grid; justify-items: center; gap: 2px; min-height: 52px; b
 .deck .idea { flex: 0 0 calc(100% - 28px); scroll-snap-align: start; scroll-snap-stop: always; } /* a fast swipe can't skip a card */
 .ticks { display: flex; gap: 4px; } .ticks i { flex: 1; height: 3px; border-radius: 2px; background: var(--sunk); transition: background-color .2s; } .ticks .on { background: var(--accent); }
 .links a { display: inline-block; padding-block: 8px; }
+summary { min-height: 44px; padding-block: 10px; cursor: pointer; font-weight: 600; } details .links a { padding-block: 10px; overflow-wrap: anywhere; }
 
 /* Missions */
 .photo { margin: 0; display: grid; gap: 4px; } .photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 42%; border-radius: 14px; background: var(--sunk); }

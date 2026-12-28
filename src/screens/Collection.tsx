@@ -3,6 +3,7 @@ import { AnimalArt } from '../components/AnimalArt';
 import { IdeaCard } from '../components/Ideas';
 import { Bar, BigCard, Icon, niceDay, number, plate, statusName, Title } from '../components/ui';
 import { animalById, animals } from '../data/animals';
+import { summaryFor } from '../data/summaries';
 import { animalIdeas } from '../lib/ideas';
 import { go } from '../lib/router';
 import { useStore } from '../lib/store';
@@ -43,12 +44,15 @@ export function Collection() {
   );
 }
 
+export const NotCollected = () => (
+  <div className="stack center"><Title>Not in your collection yet</Title><p>Finish daily lessons to discover more animals.</p><button className="button" onClick={() => go('collection')}>Back to collection</button></div>
+);
+
 export function AnimalPage({ id }: { id: string }) {
   const { progress: p } = useStore();
   const a = animalById(id);
-  if (!a || !p.collected.includes(id)) return (
-    <div className="stack center"><Title>Not in your collection yet</Title><p>Finish daily lessons to discover more animals.</p><button className="button" onClick={() => go('collection')}>Back to collection</button></div>
-  );
+  if (!a || !p.collected.includes(id)) return <NotCollected />;
+  const summary = summaryFor(id);
   const seen = p.sightings.filter((s) => s.animalId === id);
   return (
     <div className="stack">
@@ -58,6 +62,12 @@ export function AnimalPage({ id }: { id: string }) {
         {[['Status', statusName[a.iucn]], ['Habitat', a.habitat], ['Range', a.range], ['Size', a.size]].map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
         {seen.length > 0 && <div><dt>Spotted by you</dt><dd>{seen.length} {seen.length === 1 ? 'time' : 'times'}, last {niceDay(seen.map((s) => s.day).sort().at(-1)!)}</dd></div>}
       </dl>
+      {summary && (
+        <div className="stack tight">
+          <button className="button" onClick={() => go('read', id)}>Read more</button>
+          <p className="muted">{summary.cards.length + 1} cards, about 2 minutes</p>
+        </div>
+      )}
       <h2>Key ideas</h2>
       {animalIdeas(a, '').filter((i) => !i.facts).map((i) => <IdeaCard key={i.title} idea={i} />)}
       <section className="panel">

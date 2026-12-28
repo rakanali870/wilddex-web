@@ -11,6 +11,7 @@ import { FieldLog } from './screens/FieldLog';
 import { Lesson } from './screens/Lesson';
 import { Mission } from './screens/Mission';
 import { ProgressScreen } from './screens/ProgressScreen';
+import { ReadMore } from './screens/ReadMore';
 import { Today } from './screens/Today';
 
 const tabs: { screen: Screen; name: string }[] = [
@@ -24,7 +25,7 @@ const preview = seasons.find((s) => s === asked);
 function Shell() {
   const { screen, id } = useRoute();
   const { progress, today, saved } = useStore();
-  const focused = screen === 'lesson' || screen === 'checkpoint' || screen === 'practice' || screen === 'mission'; // no tabs while learning
+  const focused = screen === 'lesson' || screen === 'checkpoint' || screen === 'practice' || screen === 'mission' || screen === 'read'; // no tabs while learning
   const streak = liveStreak(progress, today);
   const season = preview ?? seasonOf(today);
   useLayoutEffect(() => showSeason(season), [season]); // before the first paint, so colors don't flash
@@ -45,6 +46,7 @@ function Shell() {
         {screen === 'today' && <Today />}
         {screen === 'collection' && <Collection />}
         {screen === 'animal' && <AnimalPage key={id} id={id} />}
+        {screen === 'read' && <ReadMore key={id} id={id} />}
         {screen === 'log' && <FieldLog key={id} id={id} />}
         {screen === 'progress' && <ProgressScreen />}
         {screen === 'mission' && <Mission key={id} id={id} />}

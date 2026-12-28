@@ -1,0 +1,38 @@
+import type { Summary } from './types';
+
+export const firstSeven: Record<string, Summary> = {
+  axolotl: {
+    cards: [
+      { topic: 'body', title: 'Feathery gills and a body that heals', text: 'Three pairs of feathery gill stalks sprout behind the axolotl’s wide head, helping it take in oxygen. Its eyes have no lids, and a fin runs along its body from behind the head. Lost legs and tails can regrow over weeks to months, and it can restore some non-vital parts of its brain. It also readily accepts transplants from other axolotls. Even a donated eye can work fully.' },
+      { topic: 'food', title: 'A hunter that sucks in its meals', text: 'Axolotls find food by smell and pull it in with a strong sucking snap. In the wild they eat small prey such as snails and their relatives, worms, water insects, crayfish and small fish. They may even eat other axolotls. In their native waters they were the top predator.' },
+      { topic: 'behavior', title: 'Living alone, sensing more than sight', text: 'Axolotls are solitary and may be active at any hour. They can detect electrical fields, and they also use sight and chemical signals to explore their surroundings and find prey. Outside the mating season, they communicate with each other very little.' },
+      { topic: 'family', title: 'A waltz, then eggs laid one by one', text: 'Courtship begins with a nudge, and then the pair circles in a kind of waltz. The male leads away, swaying his tail, and leaves a small jelly cone topped with sperm, which the female picks up with her body. She lays 100 to 300 eggs one at a time, each wrapped in protective jelly and often fixed to rocks or floating plants. They hatch in 10 to 14 days, and the young are immediately independent.' },
+      { topic: 'home', title: 'Born of high lakes, now mostly lost', text: 'Axolotls come from large lakes high in the Valley of Mexico. Lake Chalco, one of their historic homes, is gone completely after being drained for drinking water. Lake Xochimilco survives only as a scattering of canals and swamps. With few known populations, much about their wild lives remains a mystery.' },
+      { topic: 'threats', title: 'Surveys recorded a steep fall', text: 'Counts in Lake Xochimilco found about 6,000 axolotls per square kilometer in 1998, then 1,000 in 2003 and 100 in 2008. Large fish that people introduced to the lakes may prey on them and have added to the decline. The growth of Mexico City also puts pressure on their remaining habitat.' },
+      { topic: 'people', title: 'An Aztec name and a modern lab animal', text: 'The word axolotl comes from Nahuatl, the Aztec language, and is linked to the god Xolotl. In Aztec lore, he changed into an axolotl, among other things, to escape being banished. Today scientists study axolotls to learn about genes, nerves and regrowth. Their large embryos are easy to handle, so researchers can watch a backboned animal take shape. Most axolotls in human care descend from fewer than 36 animals.' },
+    ],
+    recap: ['Feathery gills and fins suit a life spent fully in water.', 'It hunts by smell, sight, chemical signals and electrical fields.', 'Eggs are laid singly and the young are immediately independent.', 'Surveys from 1998 to 2008 recorded a steep decline.'],
+    sources: [
+      { title: 'Wikipedia: Axolotl', url: 'https://en.wikipedia.org/wiki/Axolotl', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Ambystoma mexicanum', url: 'https://animaldiversity.org/accounts/Ambystoma_mexicanum/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+  'mantis-shrimp': {
+    cards: [
+      { topic: 'body', title: 'Bright armor, a tough club, unusual eyes', text: 'The peacock mantis shrimp has an olive or green body with red smashing limbs and leopard-like spots, and males are brighter than females. Its striking club is layered to resist cracking, with a hitting surface made mainly of a dense form of calcium phosphate, a hard mineral. A middle band of six rows crosses each eye. Four rows handle color, and two deal with polarized light, meaning light whose waves vibrate in a particular pattern.' },
+      { topic: 'food', title: 'Cracking shells until the meal opens', text: 'Crabs are its favorite prey, and it also eats snails and clam-like animals, including scallops. It hits the hard outer covering again and again until it reaches the soft flesh. In captivity, it has been known to eat fish too.' },
+      { topic: 'behavior', title: 'Warning neighbors with rumbles', text: 'By tightening muscles toward the rear, mantis shrimp make vibrations called rumbles. They use these to defend territory and warn off predators or others of their kind, sometimes from inside a burrow. They can also detect smells in the water. They usually live alone, and rivals may strike each other on the heavily armored tail.' },
+      { topic: 'family', title: 'A mother who carries and tends eggs', text: 'The female glues her fertilized eggs into a mass and carries it on her front limbs. Inside her burrow, she cleans the eggs and keeps fresh water moving around them. Pairs are usually faithful to one partner, though not always. Because all this happens in burrows, it is hard to observe.' },
+      { topic: 'home', title: 'U-shaped burrows that others can use', text: 'These animals dig U-shaped burrows in sand and gravel, often near the base of coral reefs, usually 10 to 30 meters down. They keep making new burrows and leaving old ones, which creates new homes for other animals. They prefer water of 22 to 28 degrees Celsius.' },
+      { topic: 'threats', title: 'Few known predators, and a safe retreat', text: 'Not many predators are known, although these animals have been found in the stomachs of yellowfin tuna. Smaller ones in particular may be eaten by larger reef fish. Hiding in the burrow is one way they avoid danger. The species has not been assessed for the IUCN Red List of threatened species.' },
+      { topic: 'people', title: 'Useful to science, tricky in aquariums', text: 'Scientists study this animal’s eyes for clues about storing digital data, and its club as a possible model for new materials. A CD is read with a single wavelength, or kind of light, and using more could greatly increase how much it holds. People also keep mantis shrimp in aquariums for their color and lively habits. Some can break tank glass, and they sometimes arrive by accident, hidden in collected rock or coral.' },
+    ],
+    recap: ['A layered, mineral-rich club resists cracking.', 'Special eye rows handle color and polarized light.', 'Rumbles help defend territory and warn others away.', 'Mothers carry, clean and tend their eggs in burrows.'],
+    sources: [
+      { title: 'Wikipedia: Odontodactylus scyllarus', url: 'https://en.wikipedia.org/wiki/Odontodactylus_scyllarus', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Odontodactylus scyllarus', url: 'https://animaldiversity.org/accounts/Odontodactylus_scyllarus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+};
