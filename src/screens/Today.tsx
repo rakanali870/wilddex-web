@@ -38,7 +38,7 @@ export function Today() {
           {result && <p><strong>{result.spotted ? 'Spotted' : 'Still to spot'}</strong></p>}
           {result && !run && missions.length > 1 && <p>A new mission arrives tomorrow.</p>}
           {run ? <p>Pick up where you left off.</p> : !result && <p>A two-minute lesson, then go outside and look for it.</p>}
-          <button className={missionOpen ? 'button' : 'button ghost'} onClick={() => go('mission', mission.id)}>{run ? 'Continue mission' : result ? 'View mission' : 'Start mission'}</button>
+          <button className={missionOpen ? 'button' : 'button ghost'} onClick={() => go('mission', mission.id)}>{run ? 'Continue mission' : !result ? 'Start mission' : result.spotted ? 'View mission' : 'Update sighting'}</button>
         </div>
       </section>
       <section className="panel">
@@ -71,7 +71,7 @@ export function Today() {
           {earlier.map((m) => (
             <div key={m.id} className="stack tight">
               <p>{m.asks} <span className="muted">{p.missions[m.id].run ? 'Not finished yet.' : 'Still to spot.'}</span></p>
-              <button className="button ghost" onClick={() => go('mission', m.id)}>{p.missions[m.id].run ? 'Continue' : 'View'}: {m.animal}</button>
+              <button className="button ghost" onClick={() => go('mission', m.id)}>{p.missions[m.id].run ? 'Continue' : 'Update sighting'}: {m.animal}</button>
             </div>
           ))}
         </section>

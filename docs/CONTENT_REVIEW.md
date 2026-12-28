@@ -6,6 +6,10 @@ Every step in `src/data/safety.ts` was matched to a Virginia state page opened o
 ## Missions
 Every claim was matched to a page that was opened on December 26, 2026. Links are in `src/data/missions/`.
 
+- [x] **Tapping and drumming** (downy woodpecker). Opened December 28, 2026. Drumming dates come from Audubon, Michigan and New York sources, not Virginia ones.
+- [x] **Flying in a V** (Canada goose). Opened December 28, 2026.
+- [x] **Raising a white tail** (white-tailed deer). Opened December 28, 2026. Most flagging claims rest on the National Deer Association alone.
+- [x] **Calling "dee-dee-dee"** (Carolina chickadee). Opened December 28, 2026. The Carolina study (Soard and Ritchison, 2009) was read through a later paper that describes it. A Tennessee field study with flying hawk models found changes in other notes, so the lesson says "in one study."
 - [x] **Finding buried food** (eastern gray squirrel). Nothing marked NEEDS REVIEW. "Doesn't hibernate" rests on Wikipedia alone. Virginia's wildlife agency page refused to load, so the regional source is Maryland's.
 
 ## Animals

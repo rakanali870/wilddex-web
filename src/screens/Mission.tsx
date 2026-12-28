@@ -64,7 +64,12 @@ export function Mission({ id, away = false }: { id: string; away?: boolean }) { 
       </div>
       {step === 'learn' ? <Title quiet>{m.behavior}</Title> : <p className="kicker">{m.behavior}</p>}
 
-      {step === 'learn' && retrying && <p className="muted">{run?.seen ? 'Your sighting is saved. ' : ''}Look through the lesson again, then try the question.</p>}
+      {step === 'learn' && retrying && (
+        <>
+          <p className="muted">{run?.seen ? 'Your sighting is saved. ' : ''}Look through the lesson again, or go straight to the question.</p>
+          <button className="button ghost" onClick={() => move('answer')}>Skip to the question</button>
+        </>
+      )}
       {step === 'learn' && (
         <IdeaDeck ideas={m.ideas.map((i) => ({ label: m.animal, title: i.title, ...withLead(i.text) }))} end={retrying ? 'Try the question again' : 'Go find it'} onEnd={() => move(retrying ? 'answer' : 'find')}>
           <Figure photo={m.photo} />

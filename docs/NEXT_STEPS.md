@@ -7,7 +7,8 @@ Each step ends with tests, a build, a commit and a list of things to check on a 
 - [x] 1. One full mission: photo, checked sources, find step and question
 - [x] 2. Saved progress for missions, with a test that old saves still load
 - [x] 3a. Safety screen on the squirrel mission, and a mission that changes each day
-- [ ] 3b. Path: four more missions for Unit 1, then Unit 2. Waiting for tester feedback
+- [x] 3b. Four more missions, so Unit 1 has five
+- [ ] 3c. Unit 2: five more missions
 - [ ] 4. Behavior collection
 - [ ] 5. Checkpoint: scene quiz, field challenge and unlocking. Rename the old checkpoint "Animal quiz"
 - [ ] 6. Streak: missions, lessons and reviews count, with rest days shown

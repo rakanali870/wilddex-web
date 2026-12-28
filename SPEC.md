@@ -24,7 +24,7 @@ Teach curious beginners one animal behavior at a time, then send them outside to
 - What to look for, where and when, plus a safety and distance note.
 - Two buttons: "I saw it" and "Didn't see it."
 - One question, with an explanation after every answer.
-- A right answer finishes the mission. A wrong answer shows the explanation, then returns to the first lesson card. The player can try again right away, and a sighting is kept.
+- A right answer finishes the mission. A wrong answer shows the explanation, then returns to the first lesson card. The player can try again right away by rereading the cards or tapping "Skip to the question," and a sighting is kept.
 - "Didn't see it" shows tips, then offers "Try again later" or "Answer and continue."
 - "Answer and continue" asks a question that can be answered from the lesson, never one about what the player saw. After a right answer, the mission counts as finished and its card says "Still to spot."
 - A "Still to spot" card can be updated later without redoing the lesson.
@@ -40,7 +40,7 @@ Two units of five missions each, and every mission has a different animal.
 - The mission on Today changes each day at midnight on the device. The app goes through the whole list before repeating.
 - Missions no longer unlock one after another. What the checkpoint (section 5) unlocks must be decided before it is built.
 - Unfinished missions and "Still to spot" cards stay on Today under "Earlier missions."
-- With only one mission in the app, it shows every day. The daily change becomes visible once a second one is added.
+- Unit 1 is complete: gray squirrel, downy woodpecker, Canada goose, white-tailed deer and Carolina chickadee.
 
 ### 4. Behavior collection
 Each finished mission fills in one card.
