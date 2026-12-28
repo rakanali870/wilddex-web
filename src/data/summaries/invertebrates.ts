@@ -34,4 +34,21 @@ export const invertebrates: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'horseshoe-crab': {
+    cards: [
+      { topic: 'body', title: 'Three body parts and nine eyes', text: 'The body has three main parts: a front section with the head, a rear section called the abdomen, and a spine-like tail. It has nine eyes, including two large compound eyes. The tail also carries organs that sense light. Females are typically 25 to 30 percent longer and wider than males.' },
+      { topic: 'food', title: 'Chewing with its legs, not jaws', text: 'A horseshoe crab has no jaws. It feeds at night on worms, small mollusks (soft-bodied animals), algae and bits of fish. Small limbs called chelicerae pick up food and pass it to bristles at the base of the legs, which “chew” it. A gizzard, a part of the gut holding sand and gravel, helps grind it.' },
+      { topic: 'behavior', title: 'A bottom walker that can swim upside down', text: 'Horseshoe crabs usually walk along the bottom in shallow water, but they can also swim, clumsily, on their backs by paddling with their flap-like gills. Barnacles, worms and snails often settle on their shells, and may block their view if they cover the eyes. The animal releases a sticky coating that makes the shell less inviting to these riders.' },
+      { topic: 'family', title: 'Spawning follows the highest tides', text: 'Spawning, the release of eggs and sperm, tends to happen between the high and low tide lines, around the highest tides of the month. Good eyesight helps the animals find mates. Most northern groups breed from spring to autumn, while those in southern Florida and Mexico breed all year. Once mature, they stop molting, or shedding their shells.' },
+      { topic: 'home', title: 'Shallow water over sand and mud', text: 'Atlantic horseshoe crabs live in shallow water with sandy or muddy bottoms, along the Atlantic coast of North America and in the Gulf of Mexico. Their range stretches from Nova Scotia to Mexico’s Yucatán Peninsula. It is the only living horseshoe crab species native to the Americas. Its three living relatives are found in Asia.' },
+      { topic: 'threats', title: 'Overharvesting and lost habitat', text: 'Taking too many animals and losing habitat are the main dangers. Horseshoe crabs are caught as fishing bait and for their blood. Animals bled for medical testing are returned to the sea, but an estimated 10 to 30 percent die. In nature, sea turtles eat young and adults. Some populations are rising, others are stable and some are declining.' },
+      { topic: 'people', title: 'From unwanted pest to research helper', text: 'People once wrongly believed horseshoe crabs harmed fisheries, and in the early 1900s Cape Cod paid five cents for each dead one. Studies of their eyes have advanced research on vision, contributing to research that won a Nobel Prize in 1967. Today, protections include harvest rules, protected spawning areas and population monitoring.' },
+    ],
+    recap: ['Nine eyes, a spine-like tail, and larger females.', 'No jaws: bristles on the legs help chew food.', 'Spawns near the highest tides of the month.', 'Lives in shallow water from Nova Scotia to Mexico.', 'Overharvesting and habitat loss are the main threats.'],
+    sources: [
+      { title: 'Wikipedia: Atlantic horseshoe crab', url: 'https://en.wikipedia.org/wiki/Atlantic_horseshoe_crab', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Limulus polyphemus', url: 'https://animaldiversity.org/accounts/Limulus_polyphemus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

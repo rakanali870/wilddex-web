@@ -87,4 +87,39 @@ export const firstSeven: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  okapi: {
+    cards: [
+      { topic: 'body', title: 'A velvety coat that sheds water', text: 'Okapis stand about 1.5 m tall at the shoulder and weigh 200 to 350 kg. Their reddish brown coat feels velvety and is very oily, which helps water run off in the rainforest. Females are a little taller and slightly redder than males. Males carry short, hair-covered horn-like structures on their heads, called ossicones.' },
+      { topic: 'food', title: 'Browsing over 100 kinds of plants', text: 'Okapis are plant eaters that browse, or pick at, leaves, buds and branches low in the forest, and also eat fruit, ferns and fungi. They feed on over 100 plant species, some poisonous to people. They are ruminants, which means they chew their food a second time. They also eat a sulfur-rich clay for minerals.' },
+      { topic: 'behavior', title: 'Solitary animals with plenty to say', text: 'Okapis mostly live alone and are mainly active by day, sometimes for a few hours after dark. They are very vocal, using chuffs, moans and bleats. A chuff, a short puffing sound, is used when two meet for the first time. Males mark their areas with urine. Though usually calm, an okapi can kick or butt with its head.' },
+      { topic: 'family', title: 'A long pregnancy and usually one calf', text: 'Adults come together only to breed, which can happen in any season. Courtship includes circling, smelling and licking each other. Pregnancy lasts about 440 to 450 days, well over a year, and usually produces a single calf weighing 14 to 30 kg. The mother grooms her newborn thoroughly. Young okapis may bleat to tell their mothers they are alarmed.' },
+      { topic: 'home', title: 'High-canopy rainforest in one country', text: 'Okapis live only in the Democratic Republic of the Congo, in forests with a tall canopy, or leafy roof. These lie about 500 to 1,500 m above sea level. Most are north and east of the Congo River, including the Ituri rainforest. Sunny gaps left by fallen trees are favorite feeding spots. They do not use swamp forest or places disturbed by human settlements. Okapis are now extinct in Uganda.' },
+      { topic: 'threats', title: 'Forest loss, hunting and armed conflict', text: 'Forest is being cleared for homes, farming, logging, oil drilling and other uses. Hunting for meat and skin, and illegal mining, have also reduced numbers. Illegal armed groups near protected areas make it harder to guard and study okapis. Leopards are their main natural predators. The species is endangered and fully protected under Congolese law.' },
+      { topic: 'people', title: 'The rumored African unicorn', text: 'Europeans in Africa once heard tales of an animal they called the African unicorn. The explorer Henry Morton Stanley wrote of a kind of donkey that local people called the atti, later identified as the okapi. In zoos, breeding programs now work to keep the captive population genetically diverse, meaning not too closely related. Antwerp Zoo in Belgium was the first to display an okapi, in 1919.' },
+    ],
+    recap: ['An oily, velvety coat helps water run off.', 'Browses more than 100 kinds of plants.', 'Mostly solitary, but vocal.', 'Usually one calf after over a year of pregnancy.', 'Forest loss, hunting and mining endanger it.'],
+    sources: [
+      { title: 'Wikipedia: Okapi', url: 'https://en.wikipedia.org/wiki/Okapi', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Okapia johnstoni', url: 'https://animaldiversity.org/accounts/Okapia_johnstoni/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+  'superb-lyrebird': {
+    cards: [
+      { topic: 'body', title: 'Strong legs, but weak wings', text: 'The superb lyrebird is built for life on the ground. Its short, rounded wings allow only weak flight, mostly for balance or gliding down from trees. Its powerful legs can run quickly, and its feet can shift branches up to 10 cm thick. The body is mainly dark brown above and grayish brown below, with reddish flight feathers.' },
+      { topic: 'food', title: 'Scratching for a meal in leaf litter', text: 'Lyrebirds mostly eat small animals from the forest floor, such as worms, insects and spiders. They may also eat fungi and, now and then, seeds. To find food, a bird scratches hard with its feet through soil and fallen leaves. Damp forest with open, simple low plant growth makes good feeding ground, since the litter is easy to reach.' },
+      { topic: 'behavior', title: 'Females are skilled mimics too', text: 'Copying sounds is not only a male skill. Females also sing and imitate, including while they feed and defend their nests, which suggests mimicry may help ward off predators and rivals. Adults usually live alone in their own territory, while young birds without one may gather in small groups. At night, lyrebirds roost, or rest, in trees.' },
+      { topic: 'family', title: 'Better mimics win more attention', text: 'Females visit several males before choosing, and prefer those whose copied songs are more accurate and varied. One male may mate with several females. Breeding runs from about April to October. After mating, the female does all the parenting: she alone builds the nest, keeps the eggs warm and cares for the young.' },
+      { topic: 'home', title: 'Moist forests with a long history', text: 'Superb lyrebirds live in moist forests in southeastern Australia, from southern Victoria to southeastern Queensland, and in southern Tasmania. They stay put, rarely moving large distances, and may spend their whole lives in the same area. Lyrebirds as a group are ancient: fossils in an Australian museum date back about 15 million years.' },
+      { topic: 'threats', title: 'Roads, foxes and birds of prey', text: 'Because lyrebirds live on the ground, collisions with vehicles are a particular danger. Near towns and roads, they may also be disturbed by pets and hunted by red foxes, a species introduced to Australia. Native birds of prey, such as the collared sparrowhawk and gray goshawk, hunt them too, and nests are especially at risk. Loud calls can expose adults. Even so, the species is still common.' },
+      { topic: 'people', title: 'A move to Tasmania and a famous voice', text: 'Between 1934 and 1954, people brought superb lyrebirds to southern Tasmania, fearing the mainland birds might die out. That fear was unfounded, but the Tasmanian birds are now thriving. The bird’s voice has also earned a place in the national record: in 2013, a recording of its mimicry joined the Sounds of Australia collection.' },
+    ],
+    recap: ['A weak flier with strong legs and feet.', 'Scratches through leaf litter for worms, insects and more.', 'Both sexes mimic, and females judge the males’ songs.', 'Females raise the young alone.', 'Common in moist southeastern forests and Tasmania.'],
+    sources: [
+      { title: 'Wikipedia: Superb lyrebird', url: 'https://en.wikipedia.org/wiki/Superb_lyrebird', checked: '2026-12-28' },
+      { title: 'Australian Museum: Superb Lyrebird', url: 'https://australian.museum/learn/animals/birds/superb-lyrebird/', checked: '2026-12-28' },
+      { title: 'BirdLife Australia: Superb Lyrebird', url: 'https://birdlife.org.au/bird-profiles/superb-lyrebird/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

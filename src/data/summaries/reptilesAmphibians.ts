@@ -35,6 +35,23 @@ export const reptilesAmphibians: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'golden-poison-frog': {
+    cards: [
+      { topic: 'body', title: 'The biggest of the poison dart frogs', text: 'This is the largest member of the poison dart frog family. Adults can reach 6 cm and weigh nearly 30 grams, and females are typically larger than males. Young frogs look quite different, with mostly black bodies and two golden stripes. The black fades as they grow. Despite the name, adults may also be orange or mint green.' },
+      { topic: 'food', title: 'Ants are the main meal', text: 'Golden poison frogs hunt small creatures, mostly two kinds of ants, along with termites, beetles and other insects. A sticky tongue catches prey in one movement too quick to follow by eye. An adult can swallow food that is large for its size, compared with what most of its relatives manage. Tadpoles eat algae and mosquito larvae.' },
+      { topic: 'behavior', title: 'Out in the open by day', text: 'Unlike many secretive relatives, this frog usually sits in plain view. It is active during the day, and individuals live spread out instead of gathering in large groups. When something approaches, it does not try to hide but simply moves farther away. Its bright colors warn predators that it is toxic, so it has little need to stay unseen.' },
+      { topic: 'family', title: 'A trill, gentle strokes and piggyback tadpoles', text: 'Males call to females with a long, musical trill. During courtship, partners stroke each other on the head, back and sides. Eggs are laid on the ground, hidden under fallen leaves. After hatching, the tadpoles cling to an adult’s back and ride to small pools of water, such as those held in water-filled tree holes, where they grow into froglets.' },
+      { topic: 'home', title: 'Warm, very rainy lowland forest', text: 'This frog lives only in Colombia, in humid rainforest near the Pacific coast. The best places are warm, at least 26 °C, and very wet, with 5 m or more of rain a year. They lie no higher than about 200 m above the sea. The whole range covers less than 5,000 square km.' },
+      { topic: 'threats', title: 'Losing forest is the main danger', text: 'The species is endangered mainly because its small home is being destroyed, including by clearing forest for farming. Collecting wild frogs to sell as pets was once a serious threat, but is now estimated to be small, since captive-bred frogs are widely available. Adults likely have few natural predators, though one kind of snake can eat young frogs without harm.' },
+      { topic: 'people', title: 'A frog that matters to forest peoples', text: 'The frog is very important to local Indigenous cultures, including the Emberá and Cofán peoples. Hunters have used its skin poison on blowgun darts, which can stay deadly for two years or longer. The poison is a real danger to people too, and even touching a wild frog is risky. Frogs bred in captivity are considered non-toxic.' },
+    ],
+    recap: ['The largest poison dart frog, yellow, orange or mint green.', 'Hunts ants and other small creatures by day.', 'Adults carry tadpoles on their backs to small pools.', 'Lives in a small area of rainy Colombian forest.', 'Forest loss is the main reason it is endangered.'],
+    sources: [
+      { title: 'Wikipedia: Golden poison frog', url: 'https://en.wikipedia.org/wiki/Golden_poison_frog', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Phyllobates terribilis', url: 'https://animaldiversity.org/accounts/Phyllobates_terribilis/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'wood-frog': {
     cards: [
       { topic: 'body', title: 'A masked frog of changing shades', text: 'Wood frogs are usually brown, tan or rust colored, though some show green or gray. An individual can vary its color, and sunlight makes the skin darken. Along with the dark mask, look for a white line on the upper lip. Females are larger than males. In studied places, wood frogs have been found to live about three to five years.' },

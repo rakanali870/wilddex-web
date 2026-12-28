@@ -35,6 +35,24 @@ export const mammals: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'snow-leopard': {
+    cards: [
+      { topic: 'body', title: 'A stocky cat built for the cold', text: 'Snow leopards have thick fur, with hairs 5 to 12 cm long, and large nasal cavities inside a short muzzle. They are stocky and short-legged, standing about 56 cm at the shoulder. Males average 45 to 55 kg and females 35 to 40 kg. Small rounded ears and broad paws also help them live in cold mountains.' },
+      { topic: 'food', title: 'A hunter of mountain sheep and goats', text: 'This cat is a meat eater that can kill animals over three times its own weight. Wild sheep and goats, such as blue sheep, ibex and argali, are important prey. It also catches much smaller animals, including marmots and pikas. What it eats changes with the place, the season and what is available.' },
+      { topic: 'behavior', title: 'Alone, and busiest at dawn and dusk', text: 'Snow leopards usually live alone and are most active around dawn and dusk. By day they often rest near cliffs and ridges. They may move their resting spot several times a day. Instead of roaring, they make sounds such as meows, grunts and high yowls. A soft puff through the nose serves as a greeting when two come close.' },
+      { topic: 'family', title: 'Mothers raise the cubs on their own', text: 'Mating usually happens in late winter, and cubs are born between April and June after about three months of pregnancy. The mother gives birth in a rocky den lined with fur shed from her belly. A litter usually has two or three cubs. She raises them by herself for about 18 months.' },
+      { topic: 'home', title: 'High, steep country across Asia', text: 'Snow leopards range across Asian mountains, including the Himalayas, the Tibetan Plateau, southern Siberia and Mongolia. They mostly live between 3,000 and 4,500 m, in steep, broken, often dry and bare country. In winter they may follow their prey down to lower slopes. Some have home ranges as large as 1,000 square km.' },
+      { topic: 'threats', title: 'People are the main danger', text: 'Human activity is the main reason snow leopard numbers have fallen. The cats are poached, meaning killed illegally, for a trade in their skins and body parts, including bones used in traditional medicine. They also suffer when their habitat and wild prey disappear, and when people persecute them. Adults have few natural predators.' },
+      { topic: 'people', title: 'A shy neighbor protected by law', text: 'Snow leopards generally avoid people and are not known to have ever attacked a human in the wild. Several countries protect them by law, and Nepal has done so since 1973. Scientists see them as a sign of a healthy environment. Their appeal can also encourage people to protect high mountain nature as a whole.' },
+    ],
+    recap: ['Thick fur and broad paws suit cold mountain life.', 'Hunts wild sheep, goats and smaller animals.', 'Lives mostly alone, active at dawn and dusk.', 'Mothers raise cubs alone for about 18 months.', 'Human activity is the main threat.'],
+    sources: [
+      { title: 'Wikipedia: Snow leopard', url: 'https://en.wikipedia.org/wiki/Snow_leopard', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Uncia uncia', url: 'https://animaldiversity.org/accounts/Uncia_uncia/', checked: '2026-12-28' },
+      { title: 'Snow Leopard Trust: Snow Leopard', url: 'https://snowleopard.org/snow-leopard-facts/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   narwhal: {
     cards: [
       { topic: 'body', title: 'A stocky whale with a ridged back', text: 'Narwhals have a low ridge where many whales have a back fin. Adults measure 3 to 5.5 m and weigh 800 to 1,600 kg, with males much heavier than females. The snout is blunt and the flippers are small. A male’s hollow tusk grows throughout life. It may serve as a display, a weapon, a feeding tool or a sense organ.' },
