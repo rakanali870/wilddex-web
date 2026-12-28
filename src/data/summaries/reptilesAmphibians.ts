@@ -1,6 +1,23 @@
 import type { Summary } from './types';
 
 export const reptilesAmphibians: Record<string, Summary> = {
+  'komodo-dragon': {
+    cards: [
+      { topic: 'body', title: 'A giant lizard with serrated teeth', text: 'The Komodo dragon is the largest living lizard. Wild adults usually weigh around 70 kg. Rough scales cover a sturdy body with strong limbs and a powerful tail, and adults are a dull brown to grayish red. Its teeth are flattened, curved backward and serrated, or edged like a saw, much like those of many extinct meat-eating dinosaurs.' },
+      { topic: 'food', title: 'A top predator that also scavenges', text: 'Komodo dragons hunt live animals and also eat carrion, meaning animals that are already dead. A hunting dragon may wait in ambush, then charge suddenly. Its tongue tip is its main scent detector. When several gather at food, the largest males eat first, then smaller males and females. Juveniles come last, and they also hunt small prey such as grasshoppers and geckos.' },
+      { topic: 'behavior', title: 'Solitary roamers that dig burrows', text: 'Komodo dragons mostly live alone, coming together to breed and to eat. They are most active by day, roaming home ranges that can overlap with those of others. At night and in very hot weather, they retreat into burrows they have dug. They can sprint up to 20 km per hour and dive up to 4.5 m.' },
+      { topic: 'family', title: 'Wrestling males and tree-climbing young', text: 'Males wrestle upright for the chance to mate. Females lay up to 30 eggs, bury them in the ground and may lie on the nest, but give no care after hatching. The young climb into trees, partly to avoid being eaten by adults. In captivity, some females have produced young without a male, from unfertilized eggs.' },
+      { topic: 'home', title: 'Open lowlands on a few islands', text: 'Wild Komodo dragons live only on certain Indonesian islands, including Komodo, Rinca and Flores. They prefer hot, dry, low places. Adults mainly use tropical savanna, which is grassland with scattered trees, especially open areas with tall grass and bushes. They also turn up on beaches, ridge tops and dry riverbeds, while the youngest live in forest.' },
+      { topic: 'threats', title: 'Less prey, poaching and lost habitat', text: 'People are behind the main pressures that have left Komodo dragons Endangered. These are a shrinking supply of prey, poaching (illegal hunting) and human activity spreading into their habitat. Adults have no predators. Young dragons are far more exposed, and often fall prey to adult dragons, larger mammals and birds.' },
+      { topic: 'people', title: 'Respected neighbors, protected by a park', text: 'A traditional belief of the Komodo people holds that they share a spiritual mother with the dragons. Attacks on people are rare but can be deadly: the national park reported 24 attacks, five fatal, from 1974 to 2012. That park was founded in 1980 to protect the dragons, which also draw many visitors interested in nature.' },
+    ],
+    recap: ['The largest living lizard, with saw-edged teeth.', 'Hunts by ambush and also eats animals already dead.', 'Lives mostly alone and shelters in burrows.', 'Young climb trees to stay clear of adults.', 'Human pressures have left it Endangered.'],
+    sources: [
+      { title: 'Wikipedia: Komodo dragon', url: 'https://en.wikipedia.org/wiki/Komodo_dragon', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Varanus komodoensis', url: 'https://animaldiversity.org/accounts/Varanus_komodoensis/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   tuatara: {
     cards: [
       { topic: 'body', title: 'A crest, no earholes and fused teeth', text: 'Tuatara may be gray, olive or brick red. Males are larger than females and have a striking crest along the neck and back. There is no eardrum or earhole. Unlike other living toothed reptiles, their teeth are fused to the jawbone. Each eye can focus on its own, and a lost tail can slowly regrow.' },

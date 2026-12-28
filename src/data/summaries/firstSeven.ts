@@ -69,4 +69,22 @@ export const firstSeven: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  tardigrade: {
+    cards: [
+      { topic: 'body', title: 'A plump body on eight stubby legs', text: 'A tardigrade has a short, plump body made of segments, with four pairs of legs that have no joints. Depending on the species, each leg ends in claws, discs or sticky pads. A thin outer layer called the cuticle covers the body, and it is shed as the animal grows. Two simple eyespots are often present, though not always.' },
+      { topic: 'food', title: 'Piercing cells and sipping the contents', text: 'Many tardigrades feed by piercing cells with a pair of sharp, needle-like mouthparts called stylets, then pumping out the fluid. Their foods include algae, bacteria, mosses, fungi and decaying plant matter. Larger species are known to eat tiny animals, including roundworms, rotifers and smaller tardigrades. New stylets are made each time the animal sheds its cuticle.' },
+      { topic: 'behavior', title: 'Slow walkers that can seal themselves away', text: 'Tardigrades walk with a slow, lumbering gait, using their claws to grip and to keep from slipping. Some freshwater species can also form a cyst, a resting state in which body processes slow greatly. The animal pulls in its legs, gets rid of extra water and makes a double protective wall. It can survive this way for over a year.' },
+      { topic: 'family', title: 'Several ways to make new water bears', text: 'Most tardigrade species have males and females, but some individuals in other species carry both sexes and fertilize themselves. Some species appear to have no males, so females likely reproduce alone. Egg-laying females produce 1 to 30 eggs at a time. In water, some lay them inside the cuticle they have just shed, which surrounds the eggs.' },
+      { topic: 'home', title: 'From ocean depths to the Himalaya', text: 'As a group, tardigrades live on land, in fresh water and in the sea, from the Arctic to the Antarctic. Active ones have been collected 4,690 m deep in the ocean and above 6,000 m in the Himalaya. Individual species are choosier about where they live. Wind or the feet of other animals can carry their tough eggs long distances.' },
+      { topic: 'threats', title: 'Tiny hunters, fungi and pollution', text: 'Plenty of small creatures eat tardigrades, including roundworms, snails, mites, spiders and springtails (tiny jumping animals), and fungi may prey on them too. Pollution may also harm them. Poor air, acid rain and heavy metals building up where mosses grow have led to declines in some populations. No conservation efforts focus on any particular tardigrade species.' },
+      { topic: 'people', title: 'Little water bears under the microscope', text: 'A German scientist, J.A.E. Goeze, described tardigrades in 1773 and called them “little water bear” in German. Their name, Tardigrada, means “slow walkers”. Students and hobbyists can find them in moss and view them with a simple microscope. Researchers are also studying a tardigrade protein that may help protect healthy cells in people receiving radiation treatment for cancer.' },
+    ],
+    recap: ['Eight unjointed legs and a cuticle shed during growth.', 'Many pierce cells and pump out the fluid.', 'Some freshwater species can rest for long periods in cysts.', 'As a group, they live almost all over Earth.', 'Small predators and pollution can affect them.'],
+    sources: [
+      { title: 'Wikipedia: Tardigrade', url: 'https://en.wikipedia.org/wiki/Tardigrade', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Tardigrada', url: 'https://animaldiversity.org/accounts/Tardigrada/', checked: '2026-12-28' },
+      { title: 'National Geographic: Tardigrade', url: 'https://www.nationalgeographic.com/animals/invertebrates/facts/tardigrades-water-bears', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

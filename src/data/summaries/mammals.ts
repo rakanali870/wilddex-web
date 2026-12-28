@@ -1,6 +1,23 @@
 import type { Summary } from './types';
 
 export const mammals: Record<string, Summary> = {
+  platypus: {
+    cards: [
+      { topic: 'body', title: 'Waterproof fur, flat tail and webbed feet', text: 'A platypus has a streamlined body covered in dense, waterproof fur that traps a layer of warming air. It has short legs, a broad flat tail like a beaver’s and a bill covered in soft skin. The front feet are webbed, and the back feet partly so. Under ultraviolet light, which people cannot see, the fur glows blue-green.' },
+      { topic: 'food', title: 'Small water animals on the menu', text: 'Platypuses mostly eat small water animals without backbones, found in streams and lakes, along with shrimp, fish eggs and little fish. The bill carries about 40,000 sensors for electricity, arranged in rows, plus touch sensors. Young platypuses have milk teeth, but adults have grinding plates instead. In one study, feeding dives lasted 35 seconds on average.' },
+      { topic: 'behavior', title: 'Solitary swimmers, busiest after dark', text: 'Platypuses live mostly solitary lives and are mainly active at night. When males’ territories overlap, they change their feeding times to avoid each other. To swim, a platypus strokes with one front foot and then the other, steering with its hind feet and tail. It may spend half the day in water before retiring to a burrow dug into the bank.' },
+      { topic: 'family', title: 'Eggs warmed against the mother’s belly', text: 'Females raise their young in burrows. The mother keeps her eggs warm by pressing them to her belly with her tail, usually for six to 10 days until they hatch. She then nurses the young for three to four months. Breeding is seasonal, and platypuses farther south breed later in the year than those farther north.' },
+      { topic: 'home', title: 'Fresh water with sheltering banks', text: 'Platypuses live wild only in Australia, in wetter parts of the east and in Tasmania. They need fresh water that lasts all year, such as rivers, streams and lagoons. They favor steep banks with roots, overhanging plants, reeds and logs. The rivers and streams they use are usually less than 5 m deep.' },
+      { topic: 'threats', title: 'Past fur hunting and present dangers', text: 'Platypuses were once hunted for their fur, and they still drown in the nets of inland fisheries. In 2016, scientists estimated that numbers had fallen by about 30 percent on average since European settlement, though some think the drop could be larger. Natural and introduced predators include snakes, birds of prey, large eels, foxes, dogs and feral cats.' },
+      { topic: 'people', title: 'Dreaming stories and legal protection', text: 'The platypus appears in Aboriginal Australian Dreaming stories, and some held that it was a mix of a duck and a water rat. Aboriginal people also hunted it for food, especially its fatty tail. Later, many were killed for fur to make hats, slippers and rugs. Legal protection began in Victoria in 1890 and covered all of Australia by 1912.' },
+    ],
+    recap: ['Waterproof fur keeps it warm in and out of water.', 'Eats small water animals, sensed with its bill.', 'Mostly solitary and active at night.', 'Mothers warm eggs in a burrow, then nurse the young.', 'Protected by law, but still faces dangers.'],
+    sources: [
+      { title: 'Wikipedia: Platypus', url: 'https://en.wikipedia.org/wiki/Platypus', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Ornithorhynchus anatinus', url: 'https://animaldiversity.org/accounts/Ornithorhynchus_anatinus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'red-panda': {
     cards: [
       { topic: 'body', title: 'A coat that blends into mossy trees', text: 'The red panda’s colors appear to work as camouflage among red moss and trees covered in pale lichen. Long, coarse outer hairs lie over a soft, woolly undercoat. Dense hair covers the soles of the feet and lets it walk on snow. Curved claws that partly retract help with climbing.' },

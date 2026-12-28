@@ -18,4 +18,21 @@ export const fish: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  coelacanth: {
+    cards: [
+      { topic: 'body', title: 'A deep blue fish built for dim water', text: 'African coelacanths are large blue fish marked with white speckles, a pattern unique to each individual. They average about 45 kg and 1.5 m, and females can reach 2 m. Large eyes help them see in dark water. An organ in the snout is thought to sense electricity. Like sharks, they rely on fat to help them float.' },
+      { topic: 'food', title: 'Night hunters that take what they find', text: 'Coelacanths are opportunistic feeders, which means they eat the prey that is available, including various fish. They hunt at night, drifting on their own. Some have been seen doing “headstands” to slurp prey out of cracks in underwater lava caves. They can move both the upper and lower jaw, unusual for a backboned animal with a bony skeleton.' },
+      { topic: 'behavior', title: 'Quiet days gathered in caves', text: 'By day, coelacanths gather in underwater caves, and at night they head out to feed. Although several may share a cave, no social interaction has been observed among them, and any touching appears accidental and peaceful. An individual may use different caves from one night to the next, yet sometimes return to the same cave over many years.' },
+      { topic: 'family', title: 'Pups that develop inside the mother', text: 'Coelacanth eggs hatch inside the mother, and the young are born fully formed. Yolk from the egg feeds each one as it grows. Pregnant females have been found carrying five to 26 fully developed young. Because pregnancy is so long, females may breed only every two or more years. Mating itself has not been directly observed.' },
+      { topic: 'home', title: 'Thinly spread around the western Indian Ocean', text: 'African coelacanths live along the rim of the western Indian Ocean, from South Africa north to Kenya, and around the Comoros and Madagascar. They are widely but very thinly spread, seemingly in small colonies. Their underwater caves lie far below the surface. In the Comoros, the fish’s scale patterns resemble the cave walls, which may help them hide.' },
+      { topic: 'threats', title: 'Caught by accident in fishing gear', text: 'The greatest cause of coelacanth deaths appears to be bycatch, meaning animals caught by accident while fishing for something else. Gill nets (walls of netting) and deep fishing near shore are involved. People are their only known predator, though coelacanths are considered unfit to eat. In 1998, the whole population was estimated at 500 or fewer.' },
+      { topic: 'people', title: 'Known to fishers before science', text: 'Fishers in the Comoros, where the fish is called gombessa, knew it long before scientists identified one from South Africa in 1938. Since 1989, an international treaty called CITES has banned commercial trade in coelacanths between countries. Other trade, such as sending specimens to museums, needs permits. Some low-value illegal local trade in dead fish still occurred, one researcher noted.' },
+    ],
+    recap: ['Each blue coelacanth has its own white speckle pattern.', 'Drifts and hunts alone at night.', 'Shelters by day in underwater caves.', 'Young develop inside the mother through a long pregnancy.', 'Accidental catches are a serious danger to a small population.'],
+    sources: [
+      { title: 'Wikipedia: West Indian Ocean coelacanth', url: 'https://en.wikipedia.org/wiki/West_Indian_Ocean_coelacanth', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Latimeria chalumnae', url: 'https://animaldiversity.org/accounts/Latimeria_chalumnae/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

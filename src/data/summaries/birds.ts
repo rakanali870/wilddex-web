@@ -19,6 +19,23 @@ export const birds: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'emperor-penguin': {
+    cards: [
+      { topic: 'body', title: 'Built to hold heat and dive deep', text: 'Emperor penguins are the tallest and heaviest living penguins, weighing 22 to 45 kg. Black backs and heads contrast with white bellies and yellow to orange ear patches. Dense feathers and a layer of fat protect against cold. Their solid bones help them withstand the pressure of deep dives, and their heart rate slows to save oxygen.' },
+      { topic: 'food', title: 'Fish first, with krill and squid', text: 'Emperor penguins catch their food in the ocean, mainly fish, shelled animals such as krill, and squid. Fish are usually the most important, especially the Antarctic silverfish, though the menu varies from one population to another. A rough, spiky tongue helps them hold slippery prey. Birds hunting together may coordinate when they dive and surface.' },
+      { topic: 'behavior', title: 'Social birds that know voices', text: 'Emperor penguins are social both at the breeding colony and while hunting. They have no fixed nest site to mark where a partner or chick is, so they recognize each other by voice. Their calls use two pitches at once and differ from bird to bird more than in any other penguin. Chicks whistle to beg for food and contact parents.' },
+      { topic: 'family', title: 'A long walk to start a family', text: 'Breeding begins as the Antarctic winter sets in, around March and April. Adults travel to their colonies, often walking 50 to 120 km from the edge of the sea ice. Courtship can last up to six weeks. A pair has one mate at a time, and partners spend most of the breeding season apart, finding each other again by calling.' },
+      { topic: 'home', title: 'Coastal sea ice around Antarctica', text: 'Emperor penguins live around Antarctica and almost always breed on stable sea ice near the coast. Ice cliffs and icebergs often give their colonies some shelter from the wind, which may reach 144 km per hour. Air temperatures can fall to minus 40 degrees Celsius. From January to March, the birds spread out into the ocean.' },
+      { topic: 'threats', title: 'Melting sea ice and hungry hunters', text: 'Loss and early break-up of sea ice, driven by climate change, is the main reason numbers are projected to halve by the 2080s. Natural predators add to the danger. Southern giant petrels, large seabirds, cause over a third of chick deaths in some colonies. In the water, killer whales and leopard seals can prey on emperor penguins.' },
+      { topic: 'people', title: 'A subject for science and film', text: 'Scientists study emperor penguins to learn how bodies and behavior cope with extreme cold. In 1971, the American researcher Gerry Kooyman published results from recording devices attached to the birds, which transformed the study of how penguins hunt at sea. The 2005 French film released in English as March of the Penguins brought their breeding cycle to wide audiences.' },
+    ],
+    recap: ['The biggest living penguin, insulated by feathers and fat.', 'Hunts fish, krill and squid in the ocean.', 'Partners and chicks know each other by voice.', 'Breeds in winter, mostly on coastal sea ice.', 'Loss of sea ice is the main danger ahead.'],
+    sources: [
+      { title: 'Wikipedia: Emperor penguin', url: 'https://en.wikipedia.org/wiki/Emperor_penguin', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Aptenodytes forsteri', url: 'https://animaldiversity.org/accounts/Aptenodytes_forsteri/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'peregrine-falcon': {
     cards: [
       { topic: 'body', title: 'Long wings and a dark head', text: 'The peregrine is a large falcon, roughly the size of a crow in North America. It has long, tapered wings and a slim, short tail. The back is blue-gray, the pale underside is striped with bars, and the head is black. Females are larger than males. Size and color vary considerably among the 19 regional forms, called subspecies.' },
