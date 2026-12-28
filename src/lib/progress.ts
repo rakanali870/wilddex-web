@@ -118,6 +118,16 @@ export function passCheckpoint(p: Progress): Progress {
     : p;
 }
 
+/** Today's outdoor mission. It changes at midnight and goes through the whole list before repeating. Nothing is saved for this. */
+export function todaysMission<T>(missions: T[], today: string): T {
+  const turn = daysBetween('2026-12-28', today) % missions.length;
+  return missions[(turn + missions.length) % missions.length]; // a date before the first day still gives a mission
+}
+
+/** Other missions the player can still work on: unfinished, or finished without seeing the animal. */
+export const earlierMissions = <T extends { id: string }>(p: Progress, missions: T[], todaysId: string): T[] =>
+  missions.filter((m) => m.id !== todaysId && (p.missions[m.id]?.run || p.missions[m.id]?.result?.spotted === false));
+
 const withMission = (p: Progress, id: string, record: MissionRecord): Progress => ({ ...p, missions: { ...p.missions, [id]: record } });
 
 /** Moves the player to a step of a mission. An earlier result is kept. */

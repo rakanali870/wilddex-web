@@ -1,5 +1,8 @@
 # Content review
 
+## Safety
+Every step in `src/data/safety.ts` was matched to a Virginia state page opened on December 28, 2026. Left out because no opened page covers them: scratches, 911 and after-hours help. The signs of being too close come from the National Park Service.
+
 ## Missions
 Every claim was matched to a page that was opened on December 26, 2026. Links are in `src/data/missions/`.
 

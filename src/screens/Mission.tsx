@@ -18,7 +18,7 @@ const Figure = ({ photo }: { photo: Photo }) => (
 );
 
 /** Learn, find, answer. The step comes from the save, so a reload or a second tab shows the same place. */
-export function Mission({ id }: { id: string }) {
+export function Mission({ id, away = false }: { id: string; away?: boolean }) { // `away` hides it behind the safety screen
   const m = missionById(id);
   const { progress, update } = useStore();
   const { run, result } = progress.missions[id] ?? { run: null, result: null };
@@ -33,6 +33,15 @@ export function Mission({ id }: { id: string }) {
   const [asked] = useState(() => m && [{ key: m.id, question: m.question, options: shuffle([m.question.correct, ...m.question.wrong]) }]);
   useEffect(() => { if (!m) go('today'); }, [m]);
   useEffect(() => { scrollTo(0, 0); }, [step]);
+  const help = useRef<HTMLButtonElement>(null);
+  const wasAway = useRef(away);
+  useEffect(() => {
+    if (wasAway.current && !away) {
+      taps.current.moved = performance.now(); // a double-tap on the safety screen's close button must not leave the mission too
+      help.current?.focus({ preventScroll: true });
+    }
+    wasAway.current = away;
+  }, [away]);
   if (!m || !asked) return null;
   // Buttons on different steps overlap, and "I saw it" can't be undone. So the second half of a
   // double-tap must not reach the next step. `taps` holds the latest tap and the one that changed the step.
@@ -48,11 +57,12 @@ export function Mission({ id }: { id: string }) {
   const spot = () => { update((p) => markSpotted(p, id)); status.current?.focus({ preventScroll: true }); };
 
   return (
-    <div className="stack" onClickCapture={guard} onMouseDownCapture={guardFocus}>
+    <div className={away ? 'stack away' : 'stack'} onClickCapture={guard} onMouseDownCapture={guardFocus}>
       <div className="topline">
         <button className="round" aria-label="Leave mission" onClick={() => go('today')}><Icon name="close" /></button>
-        {step === 'learn' ? <Title quiet>{m.behavior}</Title> : <strong>{m.behavior}</strong>}
+        <button ref={help} className="button ghost help" onClick={() => go('safety', id)}>Something’s wrong</button>
       </div>
+      {step === 'learn' ? <Title quiet>{m.behavior}</Title> : <p className="kicker">{m.behavior}</p>}
 
       {step === 'learn' && retrying && <p className="muted">{run?.seen ? 'Your sighting is saved. ' : ''}Look through the lesson again, then try the question.</p>}
       {step === 'learn' && (
@@ -70,7 +80,12 @@ export function Mission({ id }: { id: string }) {
             <ul className="points">{m.lookFor.map((t) => <li key={t}>{t}</li>)}</ul>
             <dl className="where"><dt>Where</dt><dd>{m.where}</dd><dt>When</dt><dd>{m.when}</dd></dl>
           </section>
-          <section className="idea"><h2>Keep your distance</h2><p>{m.safety}</p></section>
+          <section className="idea">
+            <h2>Keep your distance</h2>
+            <ul className="points">{m.watch.map((t) => <li key={t}>{t}</li>)}</ul>
+            <h2>You’re too close if</h2>
+            <ul className="points">{m.tooClose.map((t) => <li key={t}>{t}</li>)}</ul>
+          </section>
           <div className="dock"><div className="pair">
             <button className="button ghost" onClick={() => move('tips')}>Didn’t see it</button>
             <button className="button" onClick={() => move('answer', true)}>I saw it</button>

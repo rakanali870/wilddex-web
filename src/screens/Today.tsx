@@ -2,7 +2,7 @@ import { AnimalArt } from '../components/AnimalArt';
 import { Bar, Icon, niceDay, plate, Title } from '../components/ui';
 import { missions } from '../data/missions';
 import { animalById, animals } from '../data/animals';
-import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, isClockBehind, isDoneToday, level, liveStreak, todaysAnimal, XP_PER_LEVEL } from '../lib/progress';
+import { CHECKPOINT_EVERY, checkpointDue, daysBetween, dayKey, earlierMissions, isClockBehind, isDoneToday, level, liveStreak, todaysAnimal, todaysMission, XP_PER_LEVEL } from '../lib/progress';
 import { go } from '../lib/router';
 import { devTools, useStore } from '../lib/store';
 
@@ -10,7 +10,8 @@ export function Today() {
   const { progress: p, today, skipDay } = useStore();
   const animal = todaysAnimal(p, animals, today);
   const done = isDoneToday(p, today);
-  const mission = missions[0];
+  const mission = todaysMission(missions, today);
+  const earlier = earlierMissions(p, missions, mission.id);
   const { run, result } = p.missions[mission.id] ?? { run: null, result: null };
   const missionOpen = run !== null || !result; // it leads until it is finished, then the daily animal does
   const behind = isClockBehind(p, today);
@@ -35,6 +36,7 @@ export function Today() {
           <p className="kicker">Outdoor mission: {mission.animal}</p>
           <h2>{mission.asks}</h2>
           {result && <p><strong>{result.spotted ? 'Spotted' : 'Still to spot'}</strong></p>}
+          {result && !run && missions.length > 1 && <p>A new mission arrives tomorrow.</p>}
           {run ? <p>Pick up where you left off.</p> : !result && <p>A two-minute lesson, then go outside and look for it.</p>}
           <button className={missionOpen ? 'button' : 'button ghost'} onClick={() => go('mission', mission.id)}>{run ? 'Continue mission' : result ? 'View mission' : 'Start mission'}</button>
         </div>
@@ -62,6 +64,18 @@ export function Today() {
           </>
         )}
       </section>
+
+      {earlier.length > 0 && (
+        <section className="panel">
+          <h2>Earlier missions</h2>
+          {earlier.map((m) => (
+            <div key={m.id} className="stack tight">
+              <p>{m.asks} <span className="muted">{p.missions[m.id].run ? 'Not finished yet.' : 'Still to spot.'}</span></p>
+              <button className="button ghost" onClick={() => go('mission', m.id)}>{p.missions[m.id].run ? 'Continue' : 'View'}: {m.animal}</button>
+            </div>
+          ))}
+        </section>
+      )}
 
       {due && (
         <section className="panel due">

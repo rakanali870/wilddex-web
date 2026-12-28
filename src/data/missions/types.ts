@@ -11,7 +11,8 @@ export interface Mission {
   lookFor: string[];
   where: string;
   when: string;
-  safety: string; // includes distance
+  watch: string[]; // how to watch without disturbing the animal
+  tooClose: string[]; // signs you're too close. Each finishes the sentence "You're too close if"
   tips: string[]; // shown after "Didn't see it"
   question: Question; // must be answerable from the lesson alone
   sources: { title: string; url: string; checked: string }[];

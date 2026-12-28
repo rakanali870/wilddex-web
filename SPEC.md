@@ -36,7 +36,11 @@ Saved on the device. Reset asks first.
 - Once spotted, a mission stays spotted, even if a replay ends in "Didn't see it." There is no undo yet.
 
 ### 3. Path
-Two units of five missions each. Finishing a mission unlocks the next.
+Two units of five missions each, and every mission has a different animal.
+- The mission on Today changes each day at midnight on the device. The app goes through the whole list before repeating.
+- Missions no longer unlock one after another. What the checkpoint (section 5) unlocks must be decided before it is built.
+- Unfinished missions and "Still to spot" cards stay on Today under "Earlier missions."
+- With only one mission in the app, it shows every day. The daily change becomes visible once a second one is added.
 
 ### 4. Behavior collection
 Each finished mission fills in one card.
@@ -54,7 +58,7 @@ Each finished mission fills in one card.
 - The app shows when a rest day was used, so the streak doesn't look like a bug.
 
 ### 7. Home
-The next mission comes first, titled with a question about the behavior, such as "How does a squirrel find buried food?" The daily animal is a smaller second card, then streak and progress. Once the mission is finished, the daily animal's button becomes the main one. New users get a short intro. Phone-friendly, readable and accessible.
+Today's mission comes first, titled with a question about the behavior, such as "How does a squirrel find buried food?" The daily animal is a smaller second card, then streak and progress. Once the mission is finished, the daily animal's button becomes the main one. New users get a short intro. Phone-friendly, readable and accessible.
 
 ### 8. Seasonal look
 - The app's colors and decoration follow the season on the device's date: winter is December to February, spring March to May, summer June to August, fall September to November.
@@ -63,38 +67,19 @@ The next mission comes first, titled with a question about the behavior, such as
 - Decoration stays close to the background color, never blocks taps, follows dark mode, and stops moving when the device asks for reduced motion.
 
 ### 9. Safety
-**Status: approved December 28, 2026. Not built yet.** It starts on the squirrel mission. Anything marked NEEDS REVIEW stays out of the app, which shows only what the official source supports.
+**Status: approved and built December 28, 2026, on the squirrel mission.** Anything marked NEEDS REVIEW stays out of the app, which shows only what the official source supports.
 
 - Every mission says how to watch without disturbing the animal, and lists signs you're too close.
 - Every mission has a "Something's wrong" button on all of its steps. It opens one shared safety screen, which works offline and never changes the mission's progress.
-- The screen has four choices: "It looks hurt," "A baby is alone," "It's acting strangely" and "I was bitten or scratched."
-- **Bites and scratches come first on the screen.** Their steps always start with washing the wound with soap and water, then contacting a doctor.
+- The screen has four choices: "It looks hurt," "A baby is alone," "It's acting strangely" and "I was bitten."
+- **Bites come first on the screen.** Their steps always start with washing the wound with soap and water, then contacting a doctor.
 - Safety steps come only from the Virginia Department of Wildlife Resources (DWR) and the Virginia Department of Health (VDH). Each topic shows its links and a "last checked" date.
 - The app never diagnoses, and never tells anyone to catch, pick up, move or feed an animal. Some official pages do describe handling. The app leaves those steps out and sends people to a permitted wildlife rehabilitator or animal control.
 - A topic not checked in the last 12 months fails a test, so old phone numbers can't go unnoticed.
 
-**Proposed data format** (`src/data/safety.ts`, plus three new mission fields):
+**Data format:** `src/data/safety.ts` holds the four topics. Each mission has `watch` (how to watch without disturbing the animal) and `tooClose` (signs you're too close), which replaced `safety`. Neither has a review mark, because unsupported lines stay out of the app.
 
-```ts
-interface Source { title: string; url: string; checked: string } // "last checked," YYYY-MM-DD
-type Review = 'checked' | 'NEEDS REVIEW';
-
-interface SafetyTopic {
-  id: 'bite' | 'hurt' | 'baby' | 'strange'; // shown in this order
-  title: string;
-  steps: string[]; // in the order to do them
-  contacts: { name: string; phone?: string; hours?: string; url: string }[];
-  sources: Source[]; // dwr.virginia.gov or vdh.virginia.gov only; a test checks this
-  review: Review;
-}
-
-// Added to Mission. `watch` replaces today's `safety` text.
-watch: string[];    // how to watch without disturbing the animal
-tooClose: string[]; // signs you're too close
-watchReview: Review; // separate, so one unverified line doesn't mark the whole mission
-```
-
-**What the official pages say so far** (opened December 27, 2026):
+**What the official pages say so far** (opened again December 28, 2026):
 
 | Topic | Supported guidance | Source |
 |---|---|---|
@@ -103,10 +88,9 @@ watchReview: Review; // separate, so one unverified line doesn't mark the whole 
 | Baby alone | Most don't need rescuing. A parent may be waiting for you to leave, so back away. If it still seems alone, call the helpline | [DWR injured wildlife](https://dwr.virginia.gov/wildlife/injured/) |
 | Acting strangely | Don't approach, even if it seems tame. Report it to animal control | [VDH rabies](https://www.vdh.virginia.gov/epidemiology/epidemiology-fact-sheets/rabies/) |
 
-**NEEDS REVIEW:**
+**NEEDS REVIEW (not in the app):**
 - **Scratches:** the VDH pages opened mention only bites.
-- **Signs you're too close:** none of the pages opened list any for wildlife. These lines need another official source, or they stay marked.
-- **After-hours help and emergencies:** the pages opened give no after-hours number and don't mention 911.
+- **Emergencies:** the pages opened don't mention 911 or an after-hours number. For a closed helpline, the app links DWR's map of permitted rehabilitators, who take calls in the daytime.
 - **Distance:** the only number found is 50 yards, for watching a fawn or rabbit. It isn't a general rule.
 
 ### 10. Auto location
@@ -203,7 +187,7 @@ Tests would check that every choice leads somewhere, there are no loops, every a
 | 4 to 7 | Collection, checkpoint, streak, then home and intro, as before |
 | **8 (new)** | Helper, after all ten missions work |
 
-Safety comes before the other nine missions so none of them has to be rewritten. Once this is approved, `docs/NEXT_STEPS.md` will be updated to match.
+Safety comes before the other nine missions so none of them has to be rewritten. `docs/NEXT_STEPS.md` matches this order.
 
 ## Already built: keep working
 These came from the first version. Fix bugs in them, but don't extend them during V1.

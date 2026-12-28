@@ -33,7 +33,12 @@ export const unit1: Mission[] = [
     ],
     where: 'Yards, parks and woods with mature trees, especially oaks.',
     when: 'In daylight. In winter, activity peaks two to four hours before sunset.',
-    safety: 'Keep enough distance that the squirrel carries on as if you weren’t there. If it reacts to you, you’re too close. Don’t feed or touch it, and follow any distance rules posted in the park.',
+    watch: [
+      'Give it room to move, and watch with binoculars or a zoom lens.',
+      'If it comes toward you, move back.',
+      'Don’t feed or touch it, and follow any distance rules posted in the park.',
+    ],
+    tooClose: ['It reacts to you', 'You could take a selfie with it'],
     tips: [
       'Go out two to four hours before sunset, when they are busiest in winter.',
       'Pick a spot near a mature oak and stand still for five minutes.',
@@ -54,7 +59,7 @@ export const unit1: Mission[] = [
       { title: 'Discover Wildlife: How squirrels find their nuts', url: 'https://www.discoverwildlife.com/mammals/how-squirrels-find-their-nuts', checked: '2026-12-26' },
       { title: 'Natural Resources Council of Maine: Gray squirrel', url: 'https://www.nrcm.org/nrcm-creature-feature/gray-squirrel/', checked: '2026-12-26' },
       { title: 'Wikipedia: Eastern gray squirrel', url: 'https://en.wikipedia.org/wiki/Eastern_gray_squirrel', checked: '2026-12-26' },
-      { title: 'National Park Service: 7 ways to safely watch wildlife', url: 'https://www.nps.gov/subjects/watchingwildlife/7ways.htm', checked: '2026-12-26' },
+      { title: 'National Park Service: 7 ways to safely watch wildlife', url: 'https://www.nps.gov/subjects/watchingwildlife/7ways.htm', checked: '2026-12-28' },
     ],
     review: 'checked',
   },

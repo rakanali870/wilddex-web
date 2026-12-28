@@ -6,7 +6,8 @@ Each step ends with tests, a build, a commit and a list of things to check on a 
 - [x] 0. Safety: Git, updated docs, four bug fixes. The winter look was added too
 - [x] 1. One full mission: photo, checked sources, find step and question
 - [x] 2. Saved progress for missions, with a test that old saves still load
-- [ ] 3. Path: Unit 1 with five missions, then Unit 2
+- [x] 3a. Safety screen on the squirrel mission, and a mission that changes each day
+- [ ] 3b. Path: four more missions for Unit 1, then Unit 2. Waiting for tester feedback
 - [ ] 4. Behavior collection
 - [ ] 5. Checkpoint: scene quiz, field challenge and unlocking. Rename the old checkpoint "Animal quiz"
 - [ ] 6. Streak: missions, lessons and reviews count, with rest days shown

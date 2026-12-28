@@ -1,6 +1,7 @@
 import { useLayoutEffect } from 'react';
 import { SeasonScene } from './components/SeasonScene';
 import { Icon } from './components/ui';
+import { missionById } from './data/missions';
 import { liveStreak } from './lib/progress';
 import { go, useRoute, type Screen } from './lib/router';
 import { seasonOf, seasons, showSeason } from './lib/season';
@@ -12,6 +13,7 @@ import { Lesson } from './screens/Lesson';
 import { Mission } from './screens/Mission';
 import { ProgressScreen } from './screens/ProgressScreen';
 import { ReadMore } from './screens/ReadMore';
+import { Safety } from './screens/Safety';
 import { Today } from './screens/Today';
 
 const tabs: { screen: Screen; name: string }[] = [
@@ -25,7 +27,7 @@ const preview = seasons.find((s) => s === asked);
 function Shell() {
   const { screen, id } = useRoute();
   const { progress, today, saved } = useStore();
-  const focused = screen === 'lesson' || screen === 'checkpoint' || screen === 'practice' || screen === 'mission' || screen === 'read'; // no tabs while learning
+  const focused = screen === 'lesson' || screen === 'checkpoint' || screen === 'practice' || screen === 'mission' || screen === 'safety' || screen === 'read'; // no tabs while learning
   const streak = liveStreak(progress, today);
   const season = preview ?? seasonOf(today);
   useLayoutEffect(() => showSeason(season), [season]); // before the first paint, so colors don't flash
@@ -49,7 +51,9 @@ function Shell() {
         {screen === 'read' && <ReadMore key={id} id={id} />}
         {screen === 'log' && <FieldLog key={id} id={id} />}
         {screen === 'progress' && <ProgressScreen />}
-        {screen === 'mission' && <Mission key={id} id={id} />}
+        {screen === 'safety' && <Safety id={id} />}
+        {/* The mission stays in place behind the safety screen, so the player returns to the same card or answer. */}
+        {(screen === 'mission' || (screen === 'safety' && missionById(id))) && <Mission key={id} id={id} away={screen === 'safety'} />}
         {screen === 'lesson' && <Lesson key={id} id={id} />}
         {(screen === 'checkpoint' || screen === 'practice') && <Challenge key={screen} kind={screen} />}
       </main>

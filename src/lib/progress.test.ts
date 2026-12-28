@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { photos } from '../data/photos';
 import { animals } from '../data/animals';
 import { badges } from './badges';
-import { checkpointDue, completeLesson, dayKey, daysBetween, answerMission, isClockBehind, isDoneToday, level, liveStreak, markSpotted, newProgress, passCheckpoint, setMissionRun, todaysAnimal, type Progress } from './progress';
+import { checkpointDue, completeLesson, dayKey, daysBetween, earlierMissions, answerMission, isClockBehind, isDoneToday, level, liveStreak, markSpotted, newProgress, passCheckpoint, setMissionRun, todaysAnimal, todaysMission, type Progress } from './progress';
 import { ask, noteAnswers, practiceQuiz } from './questions';
 import { parseProgress, parseText } from './storage';
 
@@ -186,6 +186,20 @@ describe('missions', () => {
     for (const p of [newProgress(), started, spotted]) expect(markSpotted(p, 'm')).toBe(p);
     const unspotted = finish(newProgress(), false);
     expect(markSpotted(unspotted, 'm').missions.m.result).toEqual({ spotted: true, choice: 'A', right: true });
+  });
+  it('changes the mission every day and uses each one before repeating', () => {
+    const list = ['a', 'b', 'c', 'd', 'e'];
+    const week = ['2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02'].map((d) => todaysMission(list, d));
+    expect(week).toEqual(['a', 'b', 'c', 'd', 'e', 'a']);
+    expect(todaysMission(list, '2026-12-27')).toBe('e'); // a clock set before the first day
+    expect(todaysMission(['a'], '2027-03-05')).toBe('a');
+  });
+  it('keeps unfinished and unspotted missions within reach on later days', () => {
+    const list = ['open', 'unseen', 'spotted', 'new', 'today'].map((id) => ({ id }));
+    let p = newProgress();
+    for (const id of ['open', 'today']) p = setMissionRun(p, id, { step: 'find', seen: false });
+    for (const id of ['unseen', 'spotted']) p = answerMission(setMissionRun(p, id, { step: 'answer', seen: id === 'spotted' }), id, 'A', true);
+    expect(earlierMissions(p, list, 'today').map((m) => m.id)).toEqual(['open', 'unseen']);
   });
   it('starts empty in a new or erased save', () => expect(newProgress().missions).toEqual({}));
 });
