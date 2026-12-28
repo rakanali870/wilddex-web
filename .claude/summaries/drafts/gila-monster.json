@@ -1,0 +1,223 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "A stout lizard with bony armor",
+      "text": "The Gila monster is a heavy, slow lizard, up to about 56 cm long. Adults typically weigh 550 to 800 g, with a broad head, strong claws and a short, thick tail. Small round bones sit inside the scales of the head, back and tail, but not the belly. Hatchlings have simpler, less colorful patterns that change greatly in their first six months.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "It is a heavy, slow-moving reptile, up to 22 in (56 cm) long"
+        },
+        {
+          "source": 1,
+          "quote": "Body mass is typically in the range of 550 to 800 g"
+        },
+        {
+          "source": 2,
+          "quote": "The limbs of the lizard are stout and have heavy claws."
+        },
+        {
+          "source": 1,
+          "quote": "The scales of the head, back, and tail contain osteoderms, small round bones"
+        },
+        {
+          "source": 1,
+          "quote": "The scales of the belly are free from osteoderms."
+        },
+        {
+          "source": 1,
+          "quote": "Hatchlings have a uniform, simple, and less colorful pattern. This drastically changes within the first 6 months of their lives."
+        },
+        {
+          "source": 2,
+          "quote": "The broad head,"
+        },
+        {
+          "source": 2,
+          "quote": "large and stout lizards with a short fat tail"
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "Big meals, found by scent",
+      "text": "Gila monsters eat small mammals, birds, lizards and many kinds of eggs, including those of snakes and tortoises. They detect prey by smell, using the tongue to help. A young one can swallow up to half its body weight in one sitting. Because meals may be hard to find, this large appetite is useful in dry country.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "small mammals (young rabbits, mice and squirrels), birds, lizards, and eggs (of birds, lizards, snakes, turtles, and tortoises)"
+        },
+        {
+          "source": 2,
+          "quote": "Prey are detected by olfaction (the sense of smell). The Gila monster, like most snakes, uses its tongue for olfaction."
+        },
+        {
+          "source": 1,
+          "quote": "Young Gila monsters can swallow up to half of their body weight in a single meal."
+        },
+        {
+          "source": 2,
+          "quote": "This is advantageous in an envirnoment in which finding prey at regular intervals may be difficult."
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "Timing activity to the season",
+      "text": "When these lizards come out depends on the season. In spring and early summer they are active in the morning, while later in summer they may roam on warm nights or after storms. They can also climb trees and cacti. Their venom is thought to have evolved mainly for defense, and the bold colors may warn predators to stay away.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "They are active in the morning during the dry season (spring and early summer)."
+        },
+        {
+          "source": 1,
+          "quote": "Later in the summer, they may be active on warm nights or after a thunderstorm."
+        },
+        {
+          "source": 1,
+          "quote": "Gila monsters are able to climb trees, cacti"
+        },
+        {
+          "source": 1,
+          "quote": "the Gila monster's venom is thought to have evolved for defensive rather than for hunting use"
+        },
+        {
+          "source": 2,
+          "quote": "which indicates that venom is used mainly for defense"
+        },
+        {
+          "source": 1,
+          "quote": "The Gila monster's bright colors might serve to warn predators that the creature is one to be avoided"
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "Eggs laid underground, young seen next spring",
+      "text": "Mating happens in spring, when a male follows a female's scent by flicking his tongue. If she is not interested, she may bite him and chase him off. Later she lays her eggs, and the young do not come above ground until the following spring. Gila monsters become ready to breed at about four to five years old.",
+      "evidence": [
+        {
+          "source": 2,
+          "quote": "Mating, which is usually in May, begins with the male tongue-flicking to seek a females's scent"
+        },
+        {
+          "source": 1,
+          "quote": "Mating takes place in April and May."
+        },
+        {
+          "source": 2,
+          "quote": "If a female objects to the male, she will try to bite him while crawling out from underneath."
+        },
+        {
+          "source": 1,
+          "quote": "Hatching occurs near the end of October and immediately proceeds into hibernation without surfacing."
+        },
+        {
+          "source": 2,
+          "quote": "the young to hatch and emerge the following May"
+        },
+        {
+          "source": 1,
+          "quote": "They become sexually mature at 4–5 years old."
+        },
+        {
+          "source": 1,
+          "quote": "she will bite him and chase him away"
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Deserts of the US Southwest and Mexico",
+      "text": "Gila monsters live in the southwestern United States and northwestern Mexico, including Arizona and Sonora. Their range includes dry scrub, desert with cacti and shrubs, and oak woodland. They shelter in burrows, thickets and under rocks where conditions are not too harsh. In spring, they change shelters every four or five days.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "native to the Southwestern United States and the northwestern Mexican state of Sonora"
+        },
+        {
+          "source": 1,
+          "quote": "including Sonora, Arizona, and parts of California, Nevada, Utah, and New Mexico"
+        },
+        {
+          "source": 1,
+          "quote": "They inhabit scrubland, succulent desert, and oak woodland, seeking shelter in burrows, thickets, and under rocks"
+        },
+        {
+          "source": 2,
+          "quote": "These areas usually contain scattered cacti, shrubs, mesquite, and grasses."
+        },
+        {
+          "source": 1,
+          "quote": "The lizards move to different shelters every 4–5 days up to the beginning of the summer season."
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Lost habitat, killing and trade",
+      "text": "Building and farming destroy the places these lizards need, possibly the greatest danger to their family, which includes the Mexican beaded lizard. People also often kill them out of fear of the venom. There is also a small trade in pets and body parts. Capturing them is illegal in the US states where they live.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Possibly the greatest threat to the continued existence of helodermatids is the man-made destruction of their habitat as the land is developed for construction or to create more cultivable land."
+        },
+        {
+          "source": 1,
+          "quote": "it has a fearsome reputation and is often killed by humans"
+        },
+        {
+          "source": 2,
+          "quote": "The lizard is often killed because it is poisonous."
+        },
+        {
+          "source": 2,
+          "quote": "There is a small market for the hemipenis, which is used as an aphrodisiac. A small \"pet\" market for the species has also arisen."
+        },
+        {
+          "source": 2,
+          "quote": "It is illegal, however, for the Gila monster to be captured or held in the states where it exists."
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "From frontier myths to modern medicine",
+      "text": "Old West settlers told tall tales, such as that the lizard's breath was poisonous. In 1952 the Gila monster became the first venomous animal to gain legal protection. Scientists later studied its venom, and a drug based on one ingredient was approved in the United States in 2005 to treat type 2 diabetes. Bites remain painful and need emergency care.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "including that the lizard had foul or toxic breath and that its bite was fatal"
+        },
+        {
+          "source": 1,
+          "quote": "In 1952, the Gila monster became the first venomous animal to be given legal protection."
+        },
+        {
+          "source": 1,
+          "quote": "In 2005, the U.S. Food and Drug Administration approved the drug exenatide (marketed as Byetta) for the management of type 2 diabetes."
+        },
+        {
+          "source": 1,
+          "quote": "Bites are painful and require emergency intervention"
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "A heavy lizard with bony scales and a thick tail.",
+    "Finds animals and eggs by scent.",
+    "Young appear above ground the spring after mating.",
+    "Habitat loss, killing and trade endanger it.",
+    "Its venom inspired a diabetes medicine."
+  ],
+  "conflicts": [
+    "Egg laying: end of May into June (source 1) against July or August (source 2). Left the date out.",
+    "Clutch size: up to eight, rarely more than six (source 1) against 1 to 12 (source 2). Left out.",
+    "Hatching: end of October, then staying underground (source 1) against hatching and emerging in May after ten months (source 2). Said only that young surface the next spring.",
+    "Activity: source 2 calls it a daytime forager, source 1 adds warm summer nights. Used source 1's seasonal detail.",
+    "Mating: April and May (source 1) against usually May (source 2). Said spring."
+  ]
+}

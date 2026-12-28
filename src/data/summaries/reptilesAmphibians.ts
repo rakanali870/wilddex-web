@@ -86,6 +86,23 @@ export const reptilesAmphibians: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'gila-monster': {
+    cards: [
+      { topic: 'body', title: 'A stout lizard with bony armor', text: 'The Gila monster is a heavy, slow lizard, up to about 56 cm long. Adults typically weigh 550 to 800 g, with a broad head, strong claws and a short, thick tail. Small round bones sit inside the scales of the head, back and tail, but not the belly. Hatchlings have simpler, less colorful patterns that change greatly in their first six months.' },
+      { topic: 'food', title: 'Big meals, found by scent', text: 'Gila monsters eat small mammals, birds, lizards and many kinds of eggs, including those of snakes and tortoises. They detect prey by smell, using the tongue to help. A young one can swallow up to half its body weight in one sitting. Because meals may be hard to find, this large appetite is useful in dry country.' },
+      { topic: 'behavior', title: 'Timing activity to the season', text: 'When these lizards come out depends on the season. In spring and early summer they are active in the morning, while later in summer they may roam on warm nights or after storms. They can also climb trees and cacti. Their venom is thought to have evolved mainly for defense, and the bold colors may warn predators to stay away.' },
+      { topic: 'family', title: 'Eggs laid underground, young seen next spring', text: 'Mating happens in spring, when a male follows a female’s scent by flicking his tongue. If she is not interested, she may bite him and chase him off. Later she lays her eggs, and the young do not come above ground until the following spring. Gila monsters become ready to breed at about four to five years old.' },
+      { topic: 'home', title: 'Deserts of the US Southwest and Mexico', text: 'Gila monsters live in the southwestern United States and northwestern Mexico, including Arizona and Sonora. Their range includes dry scrub, desert with cacti and shrubs, and oak woodland. They shelter in burrows, thickets and under rocks where conditions are not too harsh. In spring, they change shelters every four or five days.' },
+      { topic: 'threats', title: 'Lost habitat, killing and trade', text: 'Building and farming destroy the places these lizards need, possibly the greatest danger to their family, which includes the Mexican beaded lizard. People also often kill them out of fear of the venom. There is also a small trade in pets and body parts. Capturing them is illegal in the US states where they live.' },
+      { topic: 'people', title: 'From frontier myths to modern medicine', text: 'Old West settlers told tall tales, such as that the lizard’s breath was poisonous. In 1952 the Gila monster became the first venomous animal to gain legal protection. Scientists later studied its venom, and a drug based on one ingredient was approved in the United States in 2005 to treat type 2 diabetes. Bites remain painful and need emergency care.' },
+    ],
+    recap: ['A heavy lizard with bony scales and a thick tail.', 'Finds animals and eggs by scent.', 'Young appear above ground the spring after mating.', 'Habitat loss, killing and trade endanger it.', 'Its venom inspired a diabetes medicine.'],
+    sources: [
+      { title: 'Wikipedia: Gila monster', url: 'https://en.wikipedia.org/wiki/Gila_monster', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Heloderma suspectum', url: 'https://animaldiversity.org/accounts/Heloderma_suspectum/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'panther-chameleon': {
     cards: [
       { topic: 'body', title: 'Gripping feet and a very long tongue', text: 'Panther chameleons have feet built for gripping thin branches. The five toes on each foot are joined into one group of two and one group of three, and every toe has a sharp claw. The tongue is sometimes longer than the whole body. Males are bigger than females and far more colorful.' },

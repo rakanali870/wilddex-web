@@ -1,0 +1,230 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A giant head and narrow jaw",
+   "text": "Adult males are far bigger than females, typically 30 to 50 percent longer and three times as heavy. The head makes up to a third of the length. It holds an organ filled with spermaceti, a waxy oil that may help focus sound. The narrow lower jaw carries at least 18 cone-shaped teeth on each side.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "mature males are typically 30% to 50% longer and three times as massive as females"
+    },
+    {
+     "source": 2,
+     "quote": "The enormous (up to 1/3 of total body length), box-like head"
+    },
+    {
+     "source": 2,
+     "quote": "It may serve to focus and reflect sound"
+    },
+    {
+     "source": 3,
+     "quote": "The spermaceti is an oil sac that helps the whales focus sound."
+    },
+    {
+     "source": 1,
+     "quote": "The sperm whale has 18 to 26 teeth on each side of its lower jaw"
+    },
+    {
+     "source": 1,
+     "quote": "The teeth are cone-shaped"
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Squid hunters of the deep",
+   "text": "Squid are the main food, though sperm whales also eat octopuses, sharks, skates and other fish. They eat about 3 percent or a little more of their body weight each day. Some take fish from longline gear (long fishing lines with many hooks), using the jaw to shake them loose. Scientists think whales may learn this trick from one another.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "feeds mainly on squid (especially giant squid), octopus and deepwater fishes, but it also take sharks and skates"
+    },
+    {
+     "source": 1,
+     "quote": "but their diet is mainly medium-sized squid"
+    },
+    {
+     "source": 3,
+     "quote": "Sperm whales can consume about 3 to 3.5 percent of their body weight per day."
+    },
+    {
+     "source": 3,
+     "quote": "Sperm whales have also been documented to remove fish from longline gear"
+    },
+    {
+     "source": 3,
+     "quote": "scientists think that this behavior may be learned between individuals"
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Deep dives and short rests",
+   "text": "Between long hunting dives, sperm whales rest and breathe at the surface for several minutes. Their clicks come in different kinds, including fast creaking runs used to close in on prey. Short rhythmic patterns may help group members reunite. Groups may doze for short spells, floating upright with their heads at or just below the surface.",
+   "evidence": [
+    {
+     "source": 3,
+     "quote": "individuals come to the surface to breathe and recover for several minutes before initiating their next dive"
+    },
+    {
+     "source": 1,
+     "quote": "A creak is a rapid series of high-frequency clicks that sounds somewhat like a creaky door hinge. It is typically used when homing in on prey."
+    },
+    {
+     "source": 1,
+     "quote": "could help whales reunite and reaffirm their social ties in between long foraging dives"
+    },
+    {
+     "source": 1,
+     "quote": "pods of sperm whales may sleep for short periods, assuming a vertical position with their heads just below or at the surface"
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Females raise calves together",
+   "text": "Females and their young live in lasting family groups, while grown males mostly live apart. A mother carries one calf for 14 to 16 months, and births are often years apart. Calves start eating solid food before age one but keep nursing long after. Group members may protect and even nurse one another's young.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "females and their young live in matriarchal groups called pods, while bulls live apart"
+    },
+    {
+     "source": 3,
+     "quote": "Most females will form lasting bonds with other females of their family"
+    },
+    {
+     "source": 3,
+     "quote": "After a 14 to 16-month gestation period, a single calf"
+    },
+    {
+     "source": 2,
+     "quote": "The reproductive cycle occurs in females every 2-5 years."
+    },
+    {
+     "source": 3,
+     "quote": "Although calves will eat solid food before one year of age, they continue to nurse for several years."
+    },
+    {
+     "source": 1,
+     "quote": "The members of the unit travel together, suckle each others' infants, and babysit them"
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Deep oceans around the world",
+   "text": "Sperm whales live in all the world's deep oceans, from the equator to the edge of the polar pack ice. They prefer ice-free water more than 1,000 m deep, where squid are found. In some populations, females and young stay in tropical waters all year. Adult males travel farther and are the only ones reaching the higher, colder latitudes.",
+   "evidence": [
+    {
+     "source": 3,
+     "quote": "They are found in all deep oceans, from the equator to the edge of the pack ice in the Arctic and Antarctic."
+    },
+    {
+     "source": 1,
+     "quote": "They prefer ice-free waters over 1,000 metres (3,300 ft) deep."
+    },
+    {
+     "source": 2,
+     "quote": "they are most likely to be found in waters inhabited by squid"
+    },
+    {
+     "source": 3,
+     "quote": "Some populations appear to have different migration patterns by life history status, with adult males making long oceanographic migrations into temperate waters and females and young staying in tropical waters year-round."
+    },
+    {
+     "source": 1,
+     "quote": "only adult males populate higher latitudes"
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Ships, gear, debris and noise",
+   "text": "Fishing gear can entangle sperm whales, and ships can strike them while they rest at the surface. Plastic and other debris may be swallowed, and loud noise can disturb or harm them. The effects of chemical pollution and climate change are still uncertain. Among natural enemies, orcas are the most common, mostly targeting groups with calves, which adults may circle to protect.",
+   "evidence": [
+    {
+     "source": 3,
+     "quote": "Sperm whales can become entangled in many different types of fishing gear"
+    },
+    {
+     "source": 3,
+     "quote": "they are more vulnerable to vessel strikes"
+    },
+    {
+     "source": 3,
+     "quote": "Debris in the deep scattering layer where sperm whales feed could be mistaken for prey and incidentally ingested"
+    },
+    {
+     "source": 3,
+     "quote": "Underwater noise may threaten sperm whales by interrupting their normal behavior"
+    },
+    {
+     "source": 3,
+     "quote": "The threat of contaminants and pollutants to sperm whales and their habitat is highly uncertain"
+    },
+    {
+     "source": 3,
+     "quote": "The effects of climate and oceanographic change on sperm whales are uncertain"
+    },
+    {
+     "source": 1,
+     "quote": "The most common natural predator of sperm whales is the orca (killer whale)"
+    },
+    {
+     "source": 1,
+     "quote": "The females will protect their calves or an injured adult by encircling them."
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "From lamp oil to whale watching",
+   "text": "Whalers once sought sperm whale oil for lamps, candles and lubricants. A worldwide pause on commercial whaling came in the 1980s, and numbers are likely rising. People also value ambergris, a waxy lump from the whale's gut used in perfume, sometimes found washed ashore. Today, watchers use underwater microphones to hear whales before they surface.",
+   "evidence": [
+    {
+     "source": 3,
+     "quote": "Spermaceti was used in oil lamps, lubricants, and candles."
+    },
+    {
+     "source": 3,
+     "quote": "The International Whaling Commission placed a moratorium on commercial whaling in 1986."
+    },
+    {
+     "source": 3,
+     "quote": "The species is still recovering, and its numbers are likely increasing."
+    },
+    {
+     "source": 1,
+     "quote": "Ambergris, a solid waxy waste product sometimes present in its digestive system, is still highly valued as a fixative in perfumes"
+    },
+    {
+     "source": 2,
+     "quote": "can be found floating on the surface of the water or washed ashore once it is expelled"
+    },
+    {
+     "source": 1,
+     "quote": "Sperm whale watchers often use hydrophones to listen to the clicks of the whales and locate them before they surface."
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "Males grow much larger than females.",
+  "Mostly eats squid found in deep water.",
+  "Females and young live in lasting family groups.",
+  "Fishing gear, ships, debris and noise are dangers.",
+  "Numbers are likely rising after commercial whaling."
+ ],
+ "conflicts": [
+  "Lifespan: up to 60 (NOAA quick facts), 70 or more (source 1), 77 maximum (source 2). Left out.",
+  "Calving interval: 2 to 5 years (source 2), 5 to 7 (source 3), 4 to 20 (source 1). Said 'often years apart'.",
+  "Social unit size: about 12 females and young (source 3), 6 to 9 (source 1), about 30 (source 2). Left out. Source 1 also disputes that unit members tend to be relatives.",
+  "Male competition: intense fighting (source 2) against rare aggression (source 1). Left out.",
+  "World population: 360,000 (source 1) against 1,500,000 (source 2), no year for either. Left out.",
+  "Moratorium: 1986 (source 3) against full protection in 1985 (source 1). Said 1980s. Source 1 also disagrees with itself on when Japan stopped taking sperm whales.",
+  "Greatest current threat: source 1 names entanglement and ship strikes, source 3 says few strikes are documented. Listed without ranking.",
+  "Brain weight: about 7.8 kg (source 1) against about 9 kg (source 2); the app says around 8 kg. Left out."
+ ]
+}

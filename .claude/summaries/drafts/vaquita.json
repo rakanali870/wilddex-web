@@ -1,0 +1,211 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "A tiny porpoise with a tall fin",
+      "text": "Vaquitas are the smallest of all living whales, dolphins and porpoises. They reach about 1.5 m at most, and females grow longer than males. The body is mostly gray with a paler underside, a rounded head and no beak. The triangular back fin is unusually tall. A slim shape may help them shed heat in warm water.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "it is the smallest of all living cetaceans"
+        },
+        {
+          "source": 1,
+          "quote": "Females reach a maximum size of about 150 cm (4.9 ft), while males reach about 140 cm (4.6 ft)."
+        },
+        {
+          "source": 1,
+          "quote": "The coloration is mostly grey with a darker back and a white ventral field."
+        },
+        {
+          "source": 1,
+          "quote": "It has a small body with an unusually tall triangular dorsal fin, a rounded head, and no distinguished beak."
+        },
+        {
+          "source": 2,
+          "quote": "the slender body increases surface area/volume ratio thus increasing heat dissipation in a warm environment"
+        }
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "A varied menu of fish and squid",
+      "text": "Vaquitas are not picky hunters and feed on many kinds of prey. Fish and squid are on the menu, and remains of Gulf croakers, a type of fish, have been found in several animals. One account also lists crustaceans. Like many porpoises, they use sonar to find their way around.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Vaquitas are generalists, foraging on a variety of demersal fish species, crustaceans, and squids"
+        },
+        {
+          "source": 2,
+          "quote": "Vaquitas feed on teleost fishes and squid"
+        },
+        {
+          "source": 2,
+          "quote": "In several individuals the remains of Guld croakers were found."
+        },
+        {
+          "source": 2,
+          "quote": "uses sonar as a means of communicating and navigating through its habitat"
+        }
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "Quiet lives in very small groups",
+      "text": "Vaquitas are usually seen alone or in pairs, often a mother with her calf. Small groups of up to 10 have also been observed. Their warm sea home changes a lot through the year, from about 14 degrees Celsius in winter to 36 in late summer. Coping with such large swings is unusual for a porpoise.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Vaquitas are generally seen alone or in pairs, often with a calf, but have been observed in small groups of up to 10 individuals."
+        },
+        {
+          "source": 2,
+          "quote": "temperature ranges from 14 degrees C in January to 36 degrees C in August"
+        },
+        {
+          "source": 2,
+          "quote": "vaquitas are unique in their ability to tolerate large annual fluctuations in temperature"
+        }
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "One calf at a time",
+      "text": "A mother vaquita carries a single calf for about 10 to 11 months. Calves are mostly born in late winter or spring, and they nurse for several months before becoming independent. Young vaquitas are ready to breed at about three to six years old. Males may compete by mating with many females rather than guarding them.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Their pregnancies last from 10 to 11 months, and vaquita calves are nursed by their mothers for 6–8 months until becoming independent."
+        },
+        {
+          "source": 1,
+          "quote": "usually between the months of February and April"
+        },
+        {
+          "source": 2,
+          "quote": "Females have one calf per pregnancy and lactate for less than one year."
+        },
+        {
+          "source": 1,
+          "quote": "Vaquitas reach sexual maturity from three to six years old."
+        },
+        {
+          "source": 2,
+          "quote": "males attempt to maximize their fitness not by monopolizing access to females, but rather by mating with as many females as possible"
+        }
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "One corner of a Mexican gulf",
+      "text": "Vaquitas live only in the northern end of the Gulf of California, in Mexico. No other whale, dolphin or porpoise has such a small range. They stay in shallow, cloudy water less than 150 m deep. In 2019, the World Heritage Site that holds the last vaquitas was officially listed as being in danger.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "endemic to the northern end of the Gulf of California in Baja California, Mexico"
+        },
+        {
+          "source": 1,
+          "quote": "making this the smallest range of any cetacean species"
+        },
+        {
+          "source": 1,
+          "quote": "They live in shallow, turbid waters of less than 150 m (490 ft) depth."
+        },
+        {
+          "source": 2,
+          "quote": "are found only in shallow water, close to shore"
+        },
+        {
+          "source": 1,
+          "quote": "In 2019, the UNESCO World Heritage Site where the last vaquita are located was classified as a World Heritage Site in Danger."
+        }
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Fishing nets drown the last vaquitas",
+      "text": "Nets called gillnets tangle vaquitas and are the great danger. They include nets for shrimp and illegal nets for totoaba, a fish similar in size to the vaquita. Pesticides washing off farmland and other pollution also pose risks, and sharks sometimes hunt vaquitas. Monitoring in 2025 identified 7 to 10 vaquitas and new calves. A 2022 computer study suggests recovery is possible if accidental catching stops.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "Shrimp fishing and gillnets create entanglement issues for the vaquita."
+        },
+        {
+          "source": 1,
+          "quote": "fisheries bycatch in commercial and illegal gillnets, including fisheries targeting the now-vulnerable Totoaba, shrimp"
+        },
+        {
+          "source": 2,
+          "quote": "This species becomes entangled either in the shrimp nets or within gillnet fisheries for sharks."
+        },
+        {
+          "source": 1,
+          "quote": "Pesticides present in the water as a result of runoff from agriculture are a threat"
+        },
+        {
+          "source": 1,
+          "quote": "the predation of sharks towards vaquita"
+        },
+        {
+          "source": 1,
+          "quote": "A series of simulations in a 2022 study indicate that the species has a chance to survive and recover if all bycatch is halted"
+        },
+        {
+          "source": 2,
+          "quote": "Unfortunately totoabo are similar in size and shape to vaquitas"
+        },
+        {
+          "source": 1,
+          "quote": "Monitoring in 2025 identified 7-10 unique individuals and the birth of new calves."
+        }
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "Rules, patrols and a hidden trade",
+      "text": "People both endanger vaquitas and work to save them. The swim bladder, an organ inside the totoaba, is sold illegally for high prices. Mexico banned gillnets in a protected zone in 2017, and groups help the navy find and remove illegal nets. An attempt that year to move vaquitas into safekeeping ended after one captured female died.",
+      "evidence": [
+        {
+          "source": 1,
+          "quote": "The swim bladders of the Totoaba macdonaldi are being sold on the black market by cartels for profit."
+        },
+        {
+          "source": 1,
+          "quote": "the swim bladders of totoaba can sell for anywhere from $20,000 to upwards of $80,000"
+        },
+        {
+          "source": 1,
+          "quote": "establishment of a permanent gillnet exclusion zone in 2017"
+        },
+        {
+          "source": 1,
+          "quote": "are working with the Mexican Navy to detect fishing in the Refuge Area and remove illegal gillnets"
+        },
+        {
+          "source": 1,
+          "quote": "A November 2017 effort ended up traumatizing and killing one female vaquita"
+        },
+        {
+          "source": 2,
+          "quote": "Fishing for totoabo has become illegal but continues to occur on a wide scale."
+        }
+      ]
+    }
+  ],
+  "recap": [
+    "The smallest of the whales, dolphins and porpoises.",
+    "Lives only in the northern Gulf of California.",
+    "Usually alone or in pairs, with one calf at a time.",
+    "Gillnets are the great danger.",
+    "Removing nets gives vaquitas a chance to recover."
+  ],
+  "conflicts": [
+    "Calving interval: about every other year (source 1), perhaps every year from sightings (source 1), not every year (source 2). Left out.",
+    "Which net catches most: source 1 says mainly the illegal totoaba fishery, source 2 says most often shrimp nets. Named both without ranking.",
+    "Where prey lives: mostly bottom-dwelling fish (source 1) against prey near the surface (source 2). Left out.",
+    "Source 2's figures of a few hundred left and 25 to 30 drowned a year are old and disagree with source 1. Left out.",
+    "Damming of the Colorado River: some researchers suggest it may affect vaquitas, others strongly dispute it (source 1). Left out."
+  ]
+}

@@ -121,6 +121,23 @@ export const birds: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'common-raven': {
+    cards: [
+      { topic: 'body', title: 'A heavyweight among perching birds', text: 'The common raven is one of the two largest members of the crow family. Its wings spread about 116 to 153 cm. Birds from colder places, such as Greenland and the Himalayas, are generally larger than those from warmer regions. Long throat feathers called hackles form a ruff, which ravens often use when communicating with one another.' },
+      { topic: 'food', title: 'Flexible eaters that save leftovers', text: 'Ravens eat both animals and plants, and their menu changes with place and season. Dead animals are an important food, along with the maggots and beetles found on them. They also take small animals, eggs, grain and fruit. Spare food gets stored, sometimes out of sight of other ravens, which watch and may steal it.' },
+      { topic: 'behavior', title: 'Toys, games and many calls', text: 'Ravens are very vocal and playful birds. Scientists have described 15 to 33 types of calls, including alarms and calls that advertise a territory. Young ravens are among the most playful of young birds. Ravens break off twigs to use as toys and even play chasing games with wolves, otters and dogs. In flight they may loop or lock claws together.' },
+      { topic: 'family', title: 'Pairs share the work of raising young', text: 'Ravens usually live as pairs that hold and defend a nesting territory. Pairs may stay together for life, though this is not certain for all. The female alone warms the eggs for about three weeks, and both parents care for the chicks. Young birds leave the nest at about five to seven weeks old, and some stay near their parents longer.' },
+      { topic: 'home', title: 'Across the northern half of the world', text: 'Ravens live throughout much of the Northern Hemisphere, including North America, Europe, Asia and North Africa. They favor open or wild country such as tundra, sea cliffs, mountain forests and deserts, though some have grown used to towns. Rainforests are an exception. On Mount Everest, ravens have been recorded as high as 6,350 m.' },
+      { topic: 'threats', title: 'Shooting, trapping and poisoning', text: 'People have shot, poisoned and trapped ravens, often blaming them for killing lambs and damaging crops. In the United Kingdom, illegal killing by gamekeepers remains a problem in many areas, even as the range there grows. Adult ravens have few natural enemies. Martens, large owls and sometimes eagles may take eggs or chicks, but parents defend them fiercely.' },
+      { topic: 'people', title: 'A bird of myths and neighbors', text: 'Ravens have been powerful symbols in human stories for a very long time. In Norse myth, two ravens brought news to the god Odin, and Tlingit and Haida cultures know Raven as a trickster and creator. In the western Mojave Desert, growing towns and landfills have helped ravens multiply, raising concern for young desert tortoises.' },
+    ],
+    recap: ['A large crow relative with a shaggy throat.', 'Eats many foods and hides leftovers.', 'Playful, vocal and usually found in pairs.', 'At home across much of the Northern Hemisphere.', 'People’s shooting, trapping and poisoning have harmed ravens.'],
+    sources: [
+      { title: 'Wikipedia: Common raven', url: 'https://en.wikipedia.org/wiki/Common_raven', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Corvus corax', url: 'https://animaldiversity.org/accounts/Corvus_corax/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'bar-headed-goose': {
     cards: [
       { topic: 'body', title: 'Muscles and wings suited to thin air', text: 'This pale gray goose has orange legs and weighs about 2 to 3 kg. Its wings are slightly large for its weight, which is believed to help at height. Its heart and flight muscles are rich in very fine blood vessels. These help bring oxygen to hard-working muscle where the air holds little of it.' },
@@ -135,6 +152,23 @@ export const birds: Record<string, Summary> = {
     sources: [
       { title: 'Wikipedia: Bar-headed goose', url: 'https://en.wikipedia.org/wiki/Bar-headed_goose', checked: '2026-12-28' },
       { title: 'Animal Diversity Web, University of Michigan: Anser indicus', url: 'https://animaldiversity.org/accounts/Anser_indicus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+  'greater-flamingo': {
+    cards: [
+      { topic: 'body', title: 'The tallest of the flamingos', text: 'The greater flamingo is the largest living flamingo, often standing over a meter tall. It usually weighs about 2 to 3 kg. Most of its feathers are pinkish white, with red patches on the wings and black flight feathers. The pink bill has a black tip. It can spread oil from a gland over its feathers to deepen its color in the breeding season.' },
+      { topic: 'food', title: 'Stirring up mud to find food', text: 'A greater flamingo churns the mud with its feet, then filters food from the water with its bill. Its meals include brine shrimp, insects and their young, worms, small fish, seeds and tiny algae. Rice may be on the menu where it grows. The bird’s long neck lets it reach down to the bottom in shallow water.' },
+      { topic: 'behavior', title: 'Noisy, social and often on the move', text: 'Greater flamingos travel in flocks that can number in the thousands. They signal with sight and sound, from a noisy cackle or honk to a low murmur while feeding. They can tell different calls apart. Rather than keeping a fixed home area, they wander widely, looking for water at the right depth and enough food for the whole flock.' },
+      { topic: 'family', title: 'Group dances and a shared nursery', text: 'Breeding begins with group displays, where birds march and turn together. Pairs do not form bonds that last from one season to the next. Both parents take turns warming the single egg for about a month. Soon after hatching, chicks gather in a creche, a kind of nursery, watched by adults that are not breeding.' },
+      { topic: 'home', title: 'Salty shallows across three continents', text: 'Greater flamingos live in parts of Africa, southern Europe, the Middle East and southern and central Asia. They favor shallow lagoons, lakes, estuaries and mudflats, where the water is often very salty. Some live as high as 4,500 m. The northernmost breeding groups are in central Kazakhstan.' },
+      { topic: 'threats', title: 'Dirty water and shrinking habitat', text: 'Polluted water and people taking over their wetlands are major dangers to flamingos as a group. For greater flamingos, soda ash from mining can build up around the legs until a bird cannot move. Swallowed bullet fragments can cause lead poisoning, and some are hunted or lose eggs to collectors. Gulls, crows and marabou storks take eggs and chicks.' },
+      { topic: 'people', title: 'Long lives in zoos and farm visits', text: 'People know greater flamingos from wild wetlands and from zoos. The first chick hatched in a zoo came in 1959 at Zoo Basel, where hundreds have since been bred. One zoo bird lived to at least 83 years. In the wild, flamingos sometimes visit rice fields and can damage the crop there.' },
+    ],
+    recap: ['The largest flamingo, pinkish white with red wing patches.', 'Stirs mud and filters small food from the water.', 'Wandering flocks raise chicks in shared nurseries.', 'Pollution, lost habitat and hunting are dangers.'],
+    sources: [
+      { title: 'Wikipedia: Greater flamingo', url: 'https://en.wikipedia.org/wiki/Greater_flamingo', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Phoenicopterus roseus', url: 'https://animaldiversity.org/accounts/Phoenicopterus_roseus/', checked: '2026-12-28' },
     ],
     review: 'checked',
   },

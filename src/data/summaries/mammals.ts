@@ -172,4 +172,39 @@ export const mammals: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  vaquita: {
+    cards: [
+      { topic: 'body', title: 'A tiny porpoise with a tall fin', text: 'Vaquitas are the smallest of all living whales, dolphins and porpoises. They reach about 1.5 m at most, and females grow longer than males. The body is mostly gray with a paler underside, a rounded head and no beak. The triangular back fin is unusually tall. A slim shape may help them shed heat in warm water.' },
+      { topic: 'food', title: 'A varied menu of fish and squid', text: 'Vaquitas are not picky hunters and feed on many kinds of prey. Fish and squid are on the menu, and remains of Gulf croakers, a type of fish, have been found in several animals. One account also lists crustaceans. Like many porpoises, they use sonar to find their way around.' },
+      { topic: 'behavior', title: 'Quiet lives in very small groups', text: 'Vaquitas are usually seen alone or in pairs, often a mother with her calf. Small groups of up to 10 have also been observed. Their warm sea home changes a lot through the year, from about 14 degrees Celsius in winter to 36 in late summer. Coping with such large swings is unusual for a porpoise.' },
+      { topic: 'family', title: 'One calf at a time', text: 'A mother vaquita carries a single calf for about 10 to 11 months. Calves are mostly born in late winter or spring, and they nurse for several months before becoming independent. Young vaquitas are ready to breed at about three to six years old. Males may compete by mating with many females rather than guarding them.' },
+      { topic: 'home', title: 'One corner of a Mexican gulf', text: 'Vaquitas live only in the northern end of the Gulf of California, in Mexico. No other whale, dolphin or porpoise has such a small range. They stay in shallow, cloudy water less than 150 m deep. In 2019, the World Heritage Site that holds the last vaquitas was officially listed as being in danger.' },
+      { topic: 'threats', title: 'Fishing nets drown the last vaquitas', text: 'Nets called gillnets tangle vaquitas and are the great danger. They include nets for shrimp and illegal nets for totoaba, a fish similar in size to the vaquita. Pesticides washing off farmland and other pollution also pose risks, and sharks sometimes hunt vaquitas. Monitoring in 2025 identified 7 to 10 vaquitas and new calves. A 2022 computer study suggests recovery is possible if accidental catching stops.' },
+      { topic: 'people', title: 'Rules, patrols and a hidden trade', text: 'People both endanger vaquitas and work to save them. The swim bladder, an organ inside the totoaba, is sold illegally for high prices. Mexico banned gillnets in a protected zone in 2017, and groups help the navy find and remove illegal nets. An attempt that year to move vaquitas into safekeeping ended after one captured female died.' },
+    ],
+    recap: ['The smallest of the whales, dolphins and porpoises.', 'Lives only in the northern Gulf of California.', 'Usually alone or in pairs, with one calf at a time.', 'Gillnets are the great danger.', 'Removing nets gives vaquitas a chance to recover.'],
+    sources: [
+      { title: 'Wikipedia: Vaquita', url: 'https://en.wikipedia.org/wiki/Vaquita', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Phocoena sinus', url: 'https://animaldiversity.org/accounts/Phocoena_sinus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+  'sperm-whale': {
+    cards: [
+      { topic: 'body', title: 'A giant head and narrow jaw', text: 'Adult males are far bigger than females, typically 30 to 50 percent longer and three times as heavy. The head makes up to a third of the length. It holds an organ filled with spermaceti, a waxy oil that may help focus sound. The narrow lower jaw carries at least 18 cone-shaped teeth on each side.' },
+      { topic: 'food', title: 'Squid hunters of the deep', text: 'Squid are the main food, though sperm whales also eat octopuses, sharks, skates and other fish. They eat about 3 percent or a little more of their body weight each day. Some take fish from longline gear (long fishing lines with many hooks), using the jaw to shake them loose. Scientists think whales may learn this trick from one another.' },
+      { topic: 'behavior', title: 'Deep dives and short rests', text: 'Between long hunting dives, sperm whales rest and breathe at the surface for several minutes. Their clicks come in different kinds, including fast creaking runs used to close in on prey. Short rhythmic patterns may help group members reunite. Groups may doze for short spells, floating upright with their heads at or just below the surface.' },
+      { topic: 'family', title: 'Females raise calves together', text: 'Females and their young live in lasting family groups, while grown males mostly live apart. A mother carries one calf for 14 to 16 months, and births are often years apart. Calves start eating solid food before age one but keep nursing long after. Group members may protect and even nurse one another’s young.' },
+      { topic: 'home', title: 'Deep oceans around the world', text: 'Sperm whales live in all the world’s deep oceans, from the equator to the edge of the polar pack ice. They prefer ice-free water more than 1,000 m deep, where squid are found. In some populations, females and young stay in tropical waters all year. Adult males travel farther and are the only ones reaching the higher, colder latitudes.' },
+      { topic: 'threats', title: 'Ships, gear, debris and noise', text: 'Fishing gear can entangle sperm whales, and ships can strike them while they rest at the surface. Plastic and other debris may be swallowed, and loud noise can disturb or harm them. The effects of chemical pollution and climate change are still uncertain. Among natural enemies, orcas are the most common, mostly targeting groups with calves, which adults may circle to protect.' },
+      { topic: 'people', title: 'From lamp oil to whale watching', text: 'Whalers once sought sperm whale oil for lamps, candles and lubricants. A worldwide pause on commercial whaling came in the 1980s, and numbers are likely rising. People also value ambergris, a waxy lump from the whale’s gut used in perfume, sometimes found washed ashore. Today, watchers use underwater microphones to hear whales before they surface.' },
+    ],
+    recap: ['Males grow much larger than females.', 'Mostly eats squid found in deep water.', 'Females and young live in lasting family groups.', 'Fishing gear, ships, debris and noise are dangers.', 'Numbers are likely rising after commercial whaling.'],
+    sources: [
+      { title: 'Wikipedia: Sperm whale', url: 'https://en.wikipedia.org/wiki/Sperm_whale', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Physeter catodon', url: 'https://animaldiversity.org/accounts/Physeter_catodon/', checked: '2026-12-28' },
+      { title: 'NOAA Fisheries: Sperm Whale', url: 'https://www.fisheries.noaa.gov/species/sperm-whale', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

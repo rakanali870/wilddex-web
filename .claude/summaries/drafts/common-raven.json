@@ -1,0 +1,239 @@
+{
+ "cards": [
+  {
+   "topic": "body",
+   "title": "A heavyweight among perching birds",
+   "text": "The common raven is one of the two largest members of the crow family. Its wings spread about 116 to 153 cm. Birds from colder places, such as Greenland and the Himalayas, are generally larger than those from warmer regions. Long throat feathers called hackles form a ruff, which ravens often use when communicating with one another.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "It is one of the two largest corvids, alongside the thick-billed raven"
+    },
+    {
+     "source": 1,
+     "quote": "has a wingspan of 116 to 153 cm"
+    },
+    {
+     "source": 1,
+     "quote": "Birds from colder regions such as the Himalayas and Greenland are generally larger"
+    },
+    {
+     "source": 2,
+     "quote": "They have a well-developed ruff of feathers on the throat, which are called 'hackles' and are used often social communication."
+    }
+   ]
+  },
+  {
+   "topic": "food",
+   "title": "Flexible eaters that save leftovers",
+   "text": "Ravens eat both animals and plants, and their menu changes with place and season. Dead animals are an important food, along with the maggots and beetles found on them. They also take small animals, eggs, grain and fruit. Spare food gets stored, sometimes out of sight of other ravens, which watch and may steal it.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "Common ravens are omnivorous and highly opportunistic: their diet may vary widely with location, season and serendipity."
+    },
+    {
+     "source": 1,
+     "quote": "feeding on carrion as well as the associated maggots and carrion beetles"
+    },
+    {
+     "source": 2,
+     "quote": "Vegetable foods include grains, acorns, fruits, and buds."
+    },
+    {
+     "source": 1,
+     "quote": "picking off eggs, nestlings and sometimes adult birds"
+    },
+    {
+     "source": 1,
+     "quote": "They store surplus food items, especially those containing fat, and will learn to hide such food out of the sight of other common ravens."
+    },
+    {
+     "source": 1,
+     "quote": "They watch where other common ravens bury their food and remember the locations of each other's food caches, so they can steal from them."
+    }
+   ]
+  },
+  {
+   "topic": "behavior",
+   "title": "Toys, games and many calls",
+   "text": "Ravens are very vocal and playful birds. Scientists have described 15 to 33 types of calls, including alarms and calls that advertise a territory. Young ravens are among the most playful of young birds. Ravens break off twigs to use as toys and even play chasing games with wolves, otters and dogs. In flight they may loop or lock claws together.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "From 15 to 33 categories of vocalizations have been described in this species."
+    },
+    {
+     "source": 2,
+     "quote": "There are alarm calls, comfort sounds, chase calls, and calls designed for advertising territories."
+    },
+    {
+     "source": 1,
+     "quote": "Juvenile common ravens are among the most playful of bird species."
+    },
+    {
+     "source": 1,
+     "quote": "They have been observed breaking off twigs to play with socially."
+    },
+    {
+     "source": 1,
+     "quote": "playing catch-me-if-you-can with wolves, otters and dogs"
+    },
+    {
+     "source": 1,
+     "quote": "flying in loops or interlocking talons with each other in flight"
+    }
+   ]
+  },
+  {
+   "topic": "family",
+   "title": "Pairs share the work of raising young",
+   "text": "Ravens usually live as pairs that hold and defend a nesting territory. Pairs may stay together for life, though this is not certain for all. The female alone warms the eggs for about three weeks, and both parents care for the chicks. Young birds leave the nest at about five to seven weeks old, and some stay near their parents longer.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "they aggressively defend a territory and its food resources"
+    },
+    {
+     "source": 1,
+     "quote": "Once paired, they tend to nest together for life"
+    },
+    {
+     "source": 2,
+     "quote": "no concrete evidence that mating occurrs for life"
+    },
+    {
+     "source": 1,
+     "quote": "Incubation is about 18 to 21 days, by the female only."
+    },
+    {
+     "source": 2,
+     "quote": "incubated for 20 to 25"
+    },
+    {
+     "source": 2,
+     "quote": "both parents care for the young once they"
+    },
+    {
+     "source": 2,
+     "quote": "Young leave the nest between 5 and 7 weeks of age."
+    },
+    {
+     "source": 2,
+     "quote": "or may remain with the parents for a more"
+    },
+    {
+     "source": 1,
+     "quote": "Common ravens usually travel in mated pairs"
+    }
+   ]
+  },
+  {
+   "topic": "home",
+   "title": "Across the northern half of the world",
+   "text": "Ravens live throughout much of the Northern Hemisphere, including North America, Europe, Asia and North Africa. They favor open or wild country such as tundra, sea cliffs, mountain forests and deserts, though some have grown used to towns. Rainforests are an exception. On Mount Everest, ravens have been recorded as high as 6,350 m.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "found across the Northern Hemisphere"
+    },
+    {
+     "source": 1,
+     "quote": "in North America and Eurasia to the deserts of North Africa"
+    },
+    {
+     "source": 2,
+     "quote": "Common ravens prefer open landscapes, such as treeless tundra, seacoasts, open riverbanks, rocky cliffs, mountain forests, plains, deserts, and scrubby woodlands."
+    },
+    {
+     "source": 2,
+     "quote": "found in most types of habitats except for rainforests"
+    },
+    {
+     "source": 2,
+     "quote": "they have become quite habituated to humans and can be found in urban areas"
+    },
+    {
+     "source": 1,
+     "quote": "as high as 6,350 m (20,600 ft) on Mount Everest"
+    }
+   ]
+  },
+  {
+   "topic": "threats",
+   "title": "Shooting, trapping and poisoning",
+   "text": "People have shot, poisoned and trapped ravens, often blaming them for killing lambs and damaging crops. In the United Kingdom, illegal killing by gamekeepers remains a problem in many areas, even as the range there grows. Adult ravens have few natural enemies. Martens, large owls and sometimes eagles may take eggs or chicks, but parents defend them fiercely.",
+   "evidence": [
+    {
+     "source": 2,
+     "quote": "Common ravens have been persecuted by humans for allegedly preying on lambs and crops."
+    },
+    {
+     "source": 2,
+     "quote": "They are often shot, poisoned, or captured in traps."
+    },
+    {
+     "source": 1,
+     "quote": "the range is currently increasing after improved legal protection, but illegal persecution by gamekeepers remains a problem in many areas"
+    },
+    {
+     "source": 1,
+     "quote": "the common raven has few natural predators"
+    },
+    {
+     "source": 1,
+     "quote": "Predators of its eggs and chicks include martens, large owls, and sometimes eagles."
+    },
+    {
+     "source": 1,
+     "quote": "Ravens are quite vigorous at defending their young"
+    }
+   ]
+  },
+  {
+   "topic": "people",
+   "title": "A bird of myths and neighbors",
+   "text": "Ravens have been powerful symbols in human stories for a very long time. In Norse myth, two ravens brought news to the god Odin, and Tlingit and Haida cultures know Raven as a trickster and creator. In the western Mojave Desert, growing towns and landfills have helped ravens multiply, raising concern for young desert tortoises.",
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "the common raven has been a powerful symbol and a popular subject of mythology and folklore"
+    },
+    {
+     "source": 1,
+     "quote": "are a pair of ravens that fly all over the world of humans, Midgard, and bring the god Odin information"
+    },
+    {
+     "source": 1,
+     "quote": "In the Tlingit and Haida cultures, Raven was both a trickster and creator god."
+    },
+    {
+     "source": 1,
+     "quote": "Towns, landfills, sewage treatment plants and artificial ponds create sources of food and water for scavenging birds."
+    },
+    {
+     "source": 1,
+     "quote": "Common ravens prey upon juvenile tortoises"
+    },
+    {
+     "source": 1,
+     "quote": "human settlement and land development have led to an estimated 16-fold increase in the common raven population over 25 years"
+    }
+   ]
+  }
+ ],
+ "recap": [
+  "A large crow relative with a shaggy throat.",
+  "Eats many foods and hides leftovers.",
+  "Playful, vocal and usually found in pairs.",
+  "At home across much of the Northern Hemisphere.",
+  "People's shooting, trapping and poisoning have harmed ravens."
+ ],
+ "conflicts": [
+  "Incubation: 18 to 21 days (source 1) against 20 to 25 (source 2). Used 'about three weeks'.",
+  "Clutch size: four to six, rarely two to seven (source 1) against 3 to 7 (source 2). Left out.",
+  "Mating for life: source 1 says pairs tend to, source 2 says there is no concrete evidence. Said 'may'.",
+  "Top weight: 2.25 kg (source 1) against 1.625 kg (source 2). Left weights out.",
+  "Wild lifespan record: over 23 years (source 1) against 13 years 4 months (source 2). Left out."
+ ]
+}

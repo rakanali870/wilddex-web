@@ -68,6 +68,8 @@ Started December 28, 2026. Every claim was matched to a quote from a page that w
 - **Osprey:** the lesson says ospreys dropped because of DDT. Wikipedia says the decline "appeared to be in part" due to insecticides such as DDT. The lesson also says scientists are studying whether Chesapeake Bay chicks get enough fish, while Wikipedia states as fact that chicks have starved because menhaden were overfished. Check a current study.
 - **Giant Anteater:** the lesson says about 30,000 insects a day, and Wikipedia says about 35,000.
 - **Gharial:** the app says 3.5 to 6 m. Wikipedia gives 3 to 6 m for males and 2.6 to 4.5 m for females.
+- **Gila Monster:** the lesson says its bold pattern warns other animals. Wikipedia says it "might." Low priority.
+- **Sperm Whale:** the lesson says its brain weighs about 8 kg. Wikipedia agrees, and Animal Diversity Web says about 9 kg. Low priority.
 
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered
