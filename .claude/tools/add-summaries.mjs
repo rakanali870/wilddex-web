@@ -8,7 +8,7 @@ const root = join(import.meta.dirname, '../..');
 const read = (...path) => readFileSync(join(root, ...path), 'utf8');
 const PAGES_SAVED = '2026-12-28'; // the day the pages in .claude/cache/sources were opened. Shown in the app
 const sites = {
-  'en.wikipedia.org': 'Wikipedia', 'animaldiversity.org': 'Animal Diversity Web, University of Michigan', 'www.nature.com': 'Nature Communications',
+  'en.wikipedia.org': 'Wikipedia', 'animaldiversity.org': 'Animal Diversity Web, University of Michigan', 'www.nature.com': 'Nature Communications', 'pmc.ncbi.nlm.nih.gov': 'Nature Communications (PMC copy)',
   'www.fisheries.noaa.gov': 'NOAA Fisheries', 'nationalzoo.si.edu': 'Smithsonian’s National Zoo', 'www.nationalgeographic.com': 'National Geographic',
   'australian.museum': 'Australian Museum', 'birdlife.org.au': 'BirdLife Australia', 'www.doc.govt.nz': 'New Zealand Department of Conservation',
   'www.nhm.ac.uk': 'Natural History Museum, London', 'journals.plos.org': 'PLOS ONE', 'snowleopard.org': 'Snow Leopard Trust',
