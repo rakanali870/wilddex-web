@@ -35,4 +35,21 @@ export const firstSeven: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'arctic-tern': {
+    cards: [
+      { topic: 'body', title: 'A light seabird with a forked tail', text: 'An Arctic tern weighs only about 100 g. It has long, narrow wings and a deeply forked tail. In the breeding season it is mainly gray and white, with a black cap, white cheeks and a blood-red bill and feet. Its legs are so short that it seems to crouch when standing. Males and females look similar.' },
+      { topic: 'food', title: 'Diving for small fish', text: 'Small fish are the most important food, including young herring, cod, sand eels and capelin. Terns also eat krill and other crustaceans, which are relatives of crabs, and sometimes insects or berries. A tern may hover over the water, then dive with a splash, often going right under. It may also startle other birds into dropping their catch.' },
+      { topic: 'behavior', title: 'Social travelers that chase the daylight', text: 'Each year Arctic terns fly from their northern breeding grounds to the Antarctic and back, seeing more daylight than any other creature. Even the shortest distance between the two areas is 19,000 km. One chick marked with a leg ring in England in 1982 reached Australia just three months after learning to fly. Terns are very sociable and utter shrill calls.' },
+      { topic: 'family', title: 'Fish gifts and partners for life', text: 'Arctic terns mate for life and start breeding around their third or fourth year. In courtship a female chases a male high into the air, and later the male offers her fish. Both choose and defend the nest site, often a simple hollow in sand or moss. Usually two eggs hatch after about three weeks, and chicks fly some weeks later.' },
+      { topic: 'home', title: 'Northern coasts and southern icy seas', text: 'Arctic terns breed all around the far north, in Europe, Asia and North America. Their colonies are on coasts and islands, and sometimes inland on tundra, the treeless northern land, near water. During the southern summer they are found at sea, reaching the northern edge of the Antarctic ice.' },
+      { topic: 'threats', title: 'Hunting, poisons and scarce fish', text: 'Around 1900, hunters killed tens of thousands of terns for feathers for women’s hats, and the insecticide DDT later killed many. Hunting has greatly reduced Arctic terns in western Greenland since 1950. In Iceland, a crash in sand eels led to the bird being listed as vulnerable there in 2018. Gulls, foxes and rats take terns or their eggs.' },
+      { topic: 'people', title: 'Bold nest guards and a satellite namesake', text: 'Arctic terns defend their nests fiercely and will strike people on the head, sometimes drawing blood, though they cannot seriously injure someone. They appear on stamps from places including Canada and Iceland. A European group of weather satellites, EPS-Sterna, is named for their long journeys. Researchers can also compare them with other birds when studying climate change.' },
+    ],
+    recap: ['A light bird with a forked tail and red bill.', 'It mostly eats small fish, often caught by diving.', 'Pairs mate for life and guard their nests fiercely.', 'It travels between the Arctic and Antarctic each year.', 'Hunting and food shortages have hurt some populations.'],
+    sources: [
+      { title: 'Wikipedia: Arctic tern', url: 'https://en.wikipedia.org/wiki/Arctic_tern', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Sterna paradisaea', url: 'https://animaldiversity.org/accounts/Sterna_paradisaea/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

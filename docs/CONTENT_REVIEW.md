@@ -40,6 +40,14 @@ The IUCN Red List pages were not opened, so every conservation status here rests
 
 **Photo to replace: Volta's Electric Eel.** The only photo confirmed as this species is of a preserved museum specimen. The app shows a live electric eel labeled *E. electricus* on Wikimedia Commons, and its caption says the exact species isn't confirmed.
 
+## Read more summaries
+Started December 28, 2026. Every claim was matched to a quote from a page that was opened, mostly Wikipedia and Animal Diversity Web. No expert has reviewed them. Where two pages disagreed, the claim was left out. The lessons and quizzes were not changed or rechecked, so the list below still applies to them.
+
+**Pages that disagree with the app's lessons, waiting for Rakan**
+- **Arctic Tern:** Wikipedia gives about 48,700 km a year for the Netherlands terns, and the lesson says about 90,000 km (also listed above).
+- **Mimic Octopus:** National Geographic says Not Evaluated, and the app says Least Concern (also listed above). It has no Threats card, because the pages name no human threats.
+- **Kākāpō:** a page says it breeds every 2 to 5 years, and the lesson says 2 to 4.
+
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered
 - [ ] **Peacock Mantis Shrimp** (*Odontodactylus scyllarus*), listed here as Not Evaluated
