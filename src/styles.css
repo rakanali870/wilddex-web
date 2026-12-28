@@ -78,7 +78,7 @@ header { padding-block: 10px; } .pills { gap: 12px; } .pill b { font-weight: 600
 .chips { display: flex; gap: 8px; overflow-x: auto; margin-inline: -16px; padding: 3px 16px; scrollbar-width: none; } .chips button { flex: none; min-height: 44px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); font-weight: 500; } .chips [aria-pressed='true'] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; } .grid li { display: grid; }
 .mini { display: grid; align-content: start; overflow: hidden; width: 100%; padding: 0 0 12px; border: 0; border-radius: 12px; color: #fff; text-align: left; } .mini > span, .mini > strong { padding-inline: 12px; } .mini strong { font: 600 17px/1.25 var(--title); }
-.mini.locked { background: var(--sunk); color: var(--muted); } .mini.locked .small { display: flex; align-items: center; gap: 4px; } .mini > .small { padding-top: 8px; } .mini > .unseen { display: grid; place-items: center; }
+.mini .small { display: flex; align-items: center; gap: 4px; } .mini > .small { padding-top: 8px; }
 .facts { display: grid; } .facts div { display: flex; justify-content: space-between; gap: 16px; padding-block: 10px; border-bottom: 1px solid var(--line); } .facts div:last-child { border: 0; } .facts dt { color: var(--muted); flex: none; } .facts dd { font-weight: 600; text-align: right; }
 section > h2 + p { margin-top: 6px; } .panel > h2 + p { margin-top: 0; } section > p + p { margin-top: 8px; } .links li { padding-block: 4px; }
 

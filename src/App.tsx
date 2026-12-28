@@ -17,7 +17,7 @@ import { Safety } from './screens/Safety';
 import { Today } from './screens/Today';
 
 const tabs: { screen: Screen; name: string }[] = [
-  { screen: 'today', name: 'Today' }, { screen: 'collection', name: 'Collection' }, { screen: 'log', name: 'Field log' }, { screen: 'progress', name: 'Progress' },
+  { screen: 'today', name: 'Today' }, { screen: 'collection', name: 'Animals' }, { screen: 'log', name: 'Field log' }, { screen: 'progress', name: 'Progress' },
 ];
 
 // For testing: add ?season=fall to the address to preview a season.

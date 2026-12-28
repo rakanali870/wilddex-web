@@ -9,54 +9,55 @@ import { go } from '../lib/router';
 import { useStore } from '../lib/store';
 import type { Group } from '../lib/types';
 
-const groups: (Group | 'All')[] = ['All', 'Mammal', 'Bird', 'Reptile', 'Amphibian', 'Fish', 'Invertebrate'];
-let lastGroup: Group | 'All' = 'All'; // remembered while the app is open
+type Filter = Group | 'All' | 'Collected';
+const filters: Filter[] = ['All', 'Collected', 'Mammal', 'Bird', 'Reptile', 'Amphibian', 'Fish', 'Invertebrate'];
+let lastFilter: Filter = 'All'; // remembered while the app is open
 
+/** Every animal is open to read. Collecting is a reward for finishing its lesson, never a lock. */
 export function Collection() {
   const { progress: p } = useStore();
-  const [group, setGroup] = useState(lastGroup);
+  const [filter, setFilter] = useState(lastFilter);
   const [text, setText] = useState('');
   const have = animals.filter((a) => p.collected.includes(a.id)).length;
   const query = text.trim().toLowerCase();
   const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  // Searching only looks at collected animals, so it can't give away a locked one.
-  const shown = animals.filter((a) => (group === 'All' || a.group === group) &&
-    (!query || (p.collected.includes(a.id) && plain(`${a.name} ${a.latin} ${a.habitat} ${a.range}`).includes(plain(query)))));
+  const shown = animals.filter((a) => (filter === 'All' || (filter === 'Collected' ? p.collected.includes(a.id) : a.group === filter)) &&
+    (!query || plain(`${a.name} ${a.latin} ${a.group} ${a.habitat} ${a.range}`).includes(plain(query))));
 
   return (
     <div className="stack">
-      <div><Title>Collection</Title><p className="muted">{have} of {animals.length} animals</p></div>
+      <div><Title>Animals</Title><p className="muted">Read about any animal. Finish its lesson to collect it.</p></div>
+      <p>{have} of {animals.length} collected</p>
       <Bar value={have} max={animals.length} label="Animals collected" />
-      <input type="search" id="search" aria-label="Search your animals" placeholder="Search your animals" value={text} onChange={(e) => setText(e.target.value)} />
-      <div className="chips" role="group" aria-label="Filter by group">
-        {groups.map((g) => <button key={g} aria-pressed={g === group} onClick={() => { lastGroup = g; setGroup(g); }}>{g === 'All' ? 'All' : g === 'Fish' ? 'Fish' : `${g}s`}</button>)}
+      <input type="search" id="search" aria-label="Search animals" placeholder="Search by name, habitat or place" value={text} onChange={(e) => setText(e.target.value)} />
+      <div className="chips" role="group" aria-label="Filter animals">
+        {filters.map((f) => <button key={f} aria-pressed={f === filter} onClick={() => { lastFilter = f; setFilter(f); }}>{f === 'All' || f === 'Collected' || f === 'Fish' ? f : `${f}s`}</button>)}
       </div>
-      {shown.length === 0 && <p>No collected animals match. Try another word or group.</p>}
+      {shown.length === 0 && <p>{filter === 'Collected' && !have ? 'Nothing collected yet. Finish any animal’s lesson to add it here.' : 'No animals match. Try another word or filter.'}</p>}
       <ul className="grid">
-        {shown.map((a) => p.collected.includes(a.id) ? (
+        {shown.map((a) => (
           <li key={a.id}><button className="mini plate" style={plate(a)} onClick={() => go('animal', a.id)}>
-            <AnimalArt animal={a} decorative /><span className="small">Plate {number(a)}</span><strong>{a.name}</strong></button></li>
-        ) : (
-          <li key={a.id} className="mini locked"><span className="art unseen"><Icon name="lock" size={24} /></span><span className="small">Plate {number(a)}</span><strong>{a.group}</strong></li>
+            <AnimalArt animal={a} decorative /><span className="small">{p.collected.includes(a.id) ? <><Icon name="check" size={14} />Collected</> : `Plate ${number(a)}`}</span><strong>{a.name}</strong></button></li>
         ))}
       </ul>
     </div>
   );
 }
 
-export const NotCollected = () => (
-  <div className="stack center"><Title>Not in your collection yet</Title><p>Finish daily lessons to discover more animals.</p><button className="button" onClick={() => go('collection')}>Back to collection</button></div>
+export const NotFound = () => (
+  <div className="stack center"><Title>Animal not found</Title><p>This link doesn’t match an animal in the app.</p><button className="button" onClick={() => go('collection')}>Browse animals</button></div>
 );
 
 export function AnimalPage({ id }: { id: string }) {
   const { progress: p } = useStore();
   const a = animalById(id);
-  if (!a || !p.collected.includes(id)) return <NotCollected />;
+  if (!a) return <NotFound />;
+  const collected = p.collected.includes(id);
   const summary = summaryFor(id);
   const seen = p.sightings.filter((s) => s.animalId === id);
   return (
     <div className="stack">
-      <div className="topline"><button className="round" aria-label="Back to collection" onClick={() => go('collection')}><Icon name="back" /></button><Title quiet>{a.name}</Title></div>
+      <div className="topline"><button className="round" aria-label="Back to animals" onClick={() => go('collection')}><Icon name="back" /></button><Title quiet>{a.name}</Title></div>
       <BigCard animal={a} />
       <dl className="facts">
         {[['Status', statusName[a.iucn]], ['Habitat', a.habitat], ['Range', a.range], ['Size', a.size]].map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
@@ -77,7 +78,8 @@ export function AnimalPage({ id }: { id: string }) {
           : <p>These facts are a draft. Look the animal up before you repeat them.</p>}
         <p><a href={`https://www.iucnredlist.org/search?query=${encodeURIComponent(a.latin)}`} target="_blank" rel="noreferrer">Look up current status on the IUCN Red List</a></p>
       </section>
-      <div className="pair"><button className="button ghost" onClick={() => go('log', id)}>I saw one</button><button className="button" onClick={() => go('lesson', id)}>Replay lesson</button></div>
+      {!collected && <p className="muted">Finish the lesson and its three questions to add the {a.name} to your collection.</p>}
+      <div className="pair"><button className="button ghost" onClick={() => go('log', id)}>I saw one</button><button className="button" onClick={() => go('lesson', id)}>{collected ? 'Replay lesson' : 'Start lesson'}</button></div>
     </div>
   );
 }

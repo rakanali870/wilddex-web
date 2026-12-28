@@ -4,15 +4,13 @@ import { animalById } from '../data/animals';
 import { summaryFor } from '../data/summaries';
 import { summaryIdeas } from '../lib/ideas';
 import { go } from '../lib/router';
-import { useStore } from '../lib/store';
-import { NotCollected } from './Collection';
+import { NotFound } from './Collection';
 
-/** The longer summary of a collected animal. It gives no XP and saves nothing. */
+/** The longer summary of any animal, collected or not. It gives no XP and saves nothing. */
 export function ReadMore({ id }: { id: string }) {
-  const { progress: p } = useStore();
   const a = animalById(id);
   const summary = summaryFor(id);
-  if (!a || !summary || !p.collected.includes(id)) return <NotCollected />;
+  if (!a || !summary) return <NotFound />;
   const leave = () => go('animal', id);
   return (
     <div className="stack">

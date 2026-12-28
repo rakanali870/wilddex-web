@@ -51,7 +51,7 @@ export function Today() {
         </div>
         {done ? (
           <>
-            <p>{behind ? `Your device’s date is earlier than your last lesson (${niceDay(p.lastDay!)}). Your progress is safe. A new animal arrives the day after that date.` : `The ${animal.name} is in your collection. A new animal arrives tomorrow.`}</p>
+            <p>{behind ? `Your device’s date is earlier than your last lesson (${niceDay(p.lastDay!)}). Your progress is safe. A new animal arrives the day after that date.` : `The ${animal.name} is in your collection. Read about any other animal in Animals, or meet a new one here tomorrow.`}</p>
             <div className="pair">
               <button className="button ghost" onClick={() => go('animal', animal.id)}>View card</button>
               <button className="button ghost" onClick={() => go('practice')}>Practice</button>

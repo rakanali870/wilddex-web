@@ -1,6 +1,6 @@
 # WildDex
 
-Meet one new animal every day. Read three short cards, answer three questions, keep your streak, and build an illustrated collection of 50 species. WildDex is a web app that installs on a phone and works offline. It has no accounts, ads or tracking.
+Read about any of 50 animals whenever you like, with one suggested each day. Read three short cards, answer three questions, keep your streak, and collect the animals you finish. WildDex is a web app that installs on a phone and works offline. It has no accounts, ads or tracking.
 
 ## Run it on Windows
 
