@@ -1,0 +1,123 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "A cat-sized climber with fifty teeth",
+      "text": "The Virginia opossum is about the size of a house cat, with short legs and a thick body. It has 50 teeth, more than any other North American land mammal. A grasping tail and a thumb-like toe on each hind foot help it climb. Its ears and tail are mostly bare, so frostbite is common in northern areas.",
+      "evidence": [
+        {"source": 1, "quote": "about the size of a domestic cat"},
+        {"source": 2, "quote": "with short legs and thick bodies"},
+        {"source": 1, "quote": "Opossums have 50 teeth, more than any other North American land mammal"},
+        {"source": 2, "quote": "They have prehensile tails that are used as an additional limb and are crucial for climbing."},
+        {"source": 1, "quote": "clawless, opposable thumbs on their rear limbs"},
+        {"source": 2, "quote": "which are predominately furless, making frost bite to that region extremely"},
+        {"source": 2, "quote": "reports of frost bite are common for northern populations"}
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "A flexible menu that shifts with season",
+      "text": "Opossums eat both plants and animals, taking what the season and place offer. Meals include fruit, grains, insects, frogs, mice, birds, eggs and dead animals. They are very resistant to snake venom. They also spread some seeds unharmed. The idea that they eat huge numbers of ticks is doubtful: a 2021 study found no ticks in wild opossum stomachs in Illinois.",
+      "evidence": [
+        {"source": 1, "quote": "Opossums are omnivorous and eat a wide range of plant-based food, as well as animal-based food"},
+        {"source": 2, "quote": "These animals eat a variety of foods based on the season, their habitat and their range."},
+        {"source": 2, "quote": "Their diets include vertebrates, invertebrates, plant material, fruits, grains and carrion."},
+        {"source": 1, "quote": "Small animals include young rabbits, meadow voles, mice, rats, birds, snakes, lizards, frogs"},
+        {"source": 1, "quote": "carrion, eggs, fish, amphibians"},
+        {"source": 1, "quote": "Insects such as grasshoppers, crickets, and beetles"},
+        {"source": 1, "quote": "The Virginia opossum has been found to be very resistant to snake venom"},
+        {"source": 2, "quote": "redistribute undamaged seeds"},
+        {"source": 1, "quote": "a 2021 study of the stomach contents of wild Virginia opossums in Illinois did not find any ticks in their diet"}
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "A solitary night forager",
+      "text": "Opossums live alone and are active from around dusk until dawn. They climb well and often change dens. They do not hibernate but slow down in winter, sometimes staying in for days during hard cold. A threatened adult more often bares its teeth or flees than plays dead. That trick is fairly rare and seen mostly in the young.",
+      "evidence": [
+        {"source": 2, "quote": "Virginia opossums are solitary, nocturnal and terrestrial; however, they are also very adept climbers"},
+        {"source": 2, "quote": "This species begins its nightly activities around dusk and remains active until dawn"},
+        {"source": 2, "quote": "Virginia opossums change denning sites often"},
+        {"source": 1, "quote": "It does not hibernate but reduces its activity during the winter. It may not leave its den for several days if the temperature drops below"},
+        {"source": 2, "quote": "This behavior is relatively rare and is most frequently displayed in young opossums. Instead, it is more common for a threatened adult to bare their teeth and stand their ground, or flee."}
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "Many tiny newborns, limited room",
+      "text": "Pregnancy lasts less than two weeks. A female can bear more than 20 young but usually has only about 13 teats, and many newborns never reach the pouch. Survivors stay attached to a teat for roughly two months, and mothers alone care for them. Life is short: wild opossums usually live about two years or less.",
+      "evidence": [
+        {"source": 1, "quote": "Gestation lasts 11–13 days"},
+        {"source": 2, "quote": "After an extremely short gestation period of 12 to 13 days"},
+        {"source": 1, "quote": "although over 20 infants may be born"},
+        {"source": 2, "quote": "although females generally have only 13 mammae, some of which may be nonfunctional"},
+        {"source": 2, "quote": "Many young will not survive the trip to the pouch"},
+        {"source": 2, "quote": "remain attached to the mammae for approximately 50 to 70 days"},
+        {"source": 1, "quote": "The young remain latched for two months"},
+        {"source": 2, "quote": "males provide no parental care"},
+        {"source": 2, "quote": "wild individuals typically only survive about 1.5 to 2 years"},
+        {"source": 1, "quote": "The Virginia opossum has a maximal lifespan in the wild of only about two years."}
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "From Costa Rica to Canada, spreading north",
+      "text": "This opossum ranges from Costa Rica to southern Canada and is still spreading north. It often lives near streams or swamps, in woods, thickets, farms and towns. Nests may be in brush piles or hollow trees. People introduced it to the western United States during the Great Depression, probably as food.",
+      "evidence": [
+        {"source": 2, "quote": "Currently, Virginia opossums can be found from Costa Rica to southern Ontario, Canada."},
+        {"source": 1, "quote": "is expanding its range northward, northwesterly and northeasterly at a significant pace"},
+        {"source": 2, "quote": "they typically prefer areas near a water source, such as a stream or swamp"},
+        {"source": 2, "quote": "These animals may live in woodlands and thickets but they are very often found within human altered areas."},
+        {"source": 2, "quote": "Virginia opossums nest in brush piles, hallow trees and drainage areas."},
+        {"source": 2, "quote": "agricultural"},
+        {"source": 1, "quote": "It was intentionally introduced into the West during the Great Depression, probably as a source of food"}
+      ]
+    },
+    {
+      "topic": "threats",
+      "title": "Cars, hunters, predators and cold",
+      "text": "Opossums are more likely than other local animals to be killed by cars. Being drawn to dead animals on roads adds to the risk. People also hunt or trap them, and their pelts may be sold. Natural predators include owls, dogs, coyotes, foxes, bobcats and large snakes. Cold winters with heavy snow may sharply cut some northern populations. Even so, the species is widespread and listed as Least Concern.",
+      "evidence": [
+        {"source": 1, "quote": "Attracted to carrion on the side of the highway, opossums are at an increased risk of being hit by motor vehicles."},
+        {"source": 1, "quote": "make opossums more likely to become roadkill than other animals in their range"},
+        {"source": 2, "quote": "They may also be hunted or trapped by humans"},
+        {"source": 2, "quote": "pelts may also be sold commercially"},
+        {"source": 2, "quote": "owls , domestic dogs , coyotes , red foxes , raccoons , bobcats and large snakes"},
+        {"source": 1, "quote": "its population may be significantly reduced if a colder winter with heavier snow occurs in a particular northern region"},
+        {"source": 2, "quote": "Virginia opossums are currently listed as a species of least concern"},
+        {"source": 2, "quote": "has made it extremely successful and widespread"}
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "A familiar neighbor with a borrowed name",
+      "text": "The word opossum comes through the Powhatan language from an older word meaning white animal. Opossums were once a favorite game animal, especially in the southern United States. Today many live in towns, eating pet food and garbage, and some raid poultry. They are not considered dangerous to people, though they can carry parasites and diseases.",
+      "evidence": [
+        {"source": 1, "quote": "a word that comes from the Proto-Algonquian word"},
+        {"source": 1, "quote": "(\"white animal\") via a descendent Powhatan word"},
+        {"source": 1, "quote": "The opossum was once a favorite game animal in the United States, particularly in the southern regions"},
+        {"source": 1, "quote": "opossums can be found in urban environments, where they eat pet food, rotten fruit, and human garbage"},
+        {"source": 2, "quote": "Virginia opossums are also seen as farm pests due to their proclivity for poultry."},
+        {"source": 1, "quote": "Opossums are not considered dangerous to humans."},
+        {"source": 1, "quote": "Opossums can however host parasites and carry diseases"}
+      ]
+    }
+  ],
+  "recap": [
+    "Cat-sized, with 50 teeth and a grasping tail.",
+    "Eats plants and animals, changing with season and place.",
+    "Many are born, but many die young.",
+    "Cars, hunters, predators and hard winters are dangers."
+  ],
+  "conflicts": [
+    "Animal foods: source 1 says insects make up the bulk; source 2 stomach studies give mammal tissue 14 to 27% and insects 3 to 13.5%. No ranking given.",
+    "Plant foods by season: source 1 says mainly late summer to early winter; source 2 says more in warmer seasons. Said only that diet shifts.",
+    "Litter size: source 1 gives an average of 8 to 9 born; source 2 gives an average of 15 offspring and about 8 pouch young. No average given.",
+    "Gestation: 11 to 13 days (source 1), 12 to 13 days (source 2). Used less than two weeks.",
+    "Time with mother: young leave at about 4 to 5 months (source 1); independent at 93 to 105 days, some to 120 (source 2). Left out.",
+    "Captive lifespan: about four years (source 1); 3 to 4, with reports of 8 to 10 (source 2). Left out.",
+    "Weight: 1.9 to 2.8 kg (sources 1 and 2), but source 2 says some sources give 3 to 6 kg. Left out.",
+    "Pre-European northern range limit differs between sources 1 and 2. Left out.",
+    "Playing dead duration: several hours (source 1), under a minute to 6 hours (source 2). Consistent with the app's minutes to hours; not repeated."
+  ]
+}

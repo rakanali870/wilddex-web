@@ -63,8 +63,7 @@ describe('animal summaries', () => {
     expect(ids.filter((id) => !animals.some((a) => a.id === id)), 'unknown ids').toEqual([]);
     expect(ids.filter((id, i) => ids.indexOf(id) !== i), 'ids in two files').toEqual([]);
   });
-  // Turn this on, by removing ".skip", once all the summaries are written.
-  it.skip('has a summary for every animal', () => {
+  it('has a summary for every animal', () => {
     const ids = entries.map(([id]) => id);
     expect(animals.map((a) => a.id).filter((id) => !ids.includes(id)), 'animals without a summary').toEqual([]);
   });

@@ -172,6 +172,23 @@ export const mammals: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'virginia-opossum': {
+    cards: [
+      { topic: 'body', title: 'A cat-sized climber with fifty teeth', text: 'The Virginia opossum is about the size of a house cat, with short legs and a thick body. It has 50 teeth, more than any other North American land mammal. A grasping tail and a thumb-like toe on each hind foot help it climb. Its ears and tail are mostly bare, so frostbite is common in northern areas.' },
+      { topic: 'food', title: 'A flexible menu that shifts with season', text: 'Opossums eat both plants and animals, taking what the season and place offer. Meals include fruit, grains, insects, frogs, mice, birds, eggs and dead animals. They are very resistant to snake venom. They also spread some seeds unharmed. The idea that they eat huge numbers of ticks is doubtful: a 2021 study found no ticks in wild opossum stomachs in Illinois.' },
+      { topic: 'behavior', title: 'A solitary night forager', text: 'Opossums live alone and are active from around dusk until dawn. They climb well and often change dens. They do not hibernate but slow down in winter, sometimes staying in for days during hard cold. A threatened adult more often bares its teeth or flees than plays dead. That trick is fairly rare and seen mostly in the young.' },
+      { topic: 'family', title: 'Many tiny newborns, limited room', text: 'Pregnancy lasts less than two weeks. A female can bear more than 20 young but usually has only about 13 teats, and many newborns never reach the pouch. Survivors stay attached to a teat for roughly two months, and mothers alone care for them. Life is short: wild opossums usually live about two years or less.' },
+      { topic: 'home', title: 'From Costa Rica to Canada, spreading north', text: 'This opossum ranges from Costa Rica to southern Canada and is still spreading north. It often lives near streams or swamps, in woods, thickets, farms and towns. Nests may be in brush piles or hollow trees. People introduced it to the western United States during the Great Depression, probably as food.' },
+      { topic: 'threats', title: 'Cars, hunters, predators and cold', text: 'Opossums are more likely than other local animals to be killed by cars. Being drawn to dead animals on roads adds to the risk. People also hunt or trap them, and their pelts may be sold. Natural predators include owls, dogs, coyotes, foxes, bobcats and large snakes. Cold winters with heavy snow may sharply cut some northern populations. Even so, the species is widespread and listed as Least Concern.' },
+      { topic: 'people', title: 'A familiar neighbor with a borrowed name', text: 'The word opossum comes through the Powhatan language from an older word meaning white animal. Opossums were once a favorite game animal, especially in the southern United States. Today many live in towns, eating pet food and garbage, and some raid poultry. They are not considered dangerous to people, though they can carry parasites and diseases.' },
+    ],
+    recap: ['Cat-sized, with 50 teeth and a grasping tail.', 'Eats plants and animals, changing with season and place.', 'Many are born, but many die young.', 'Cars, hunters, predators and hard winters are dangers.'],
+    sources: [
+      { title: 'Wikipedia: Virginia opossum', url: 'https://en.wikipedia.org/wiki/Virginia_opossum', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Didelphis virginiana', url: 'https://animaldiversity.org/accounts/Didelphis_virginiana/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   vaquita: {
     cards: [
       { topic: 'body', title: 'A tiny porpoise with a tall fin', text: 'Vaquitas are the smallest of all living whales, dolphins and porpoises. They reach about 1.5 m at most, and females grow longer than males. The body is mostly gray with a paler underside, a rounded head and no beak. The triangular back fin is unusually tall. A slim shape may help them shed heat in warm water.' },

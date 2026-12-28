@@ -18,6 +18,23 @@ export const fish: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'electric-eel': {
+    cards: [
+      { topic: 'body', title: 'A long body built around electric organs', text: 'Volta’s electric eel has a flattened skull and wide head, which may suit life in rocky or fast water. Males grow about 35 cm longer than females. In electric eels generally, three electric organs fill about 80 percent of the body, and a long fin underneath lets them swim forward, backward or hover. They must surface to breathe air.' },
+      { topic: 'food', title: 'Finding hidden prey with a double pulse', text: 'Adult electric eels eat fish, crustaceans, insects and small animals such as amphibians, reptiles and mammals. Young ones mostly eat animals without backbones. In murky water, an eel that suspects prey is near may send two quick pulses. These make the prey twitch and give itself away. A rapid volley of strong pulses then paralyzes it.' },
+      { topic: 'behavior', title: 'Pack hunting, signals and leaping defense', text: 'A 2021 study reported the first known pack hunting by electric eels, in Volta’s electric eels in Brazil. Electric eels also send weak pulses that can tell others their sex and readiness to mate. Against a large predator partly in the water, an eel can leap up, press against it and deliver shocks of rising voltage.' },
+      { topic: 'family', title: 'Fathers guard nests made of saliva', text: 'Among electric eels, females lay 1,200 to 1,700 eggs in the dry season. Males build nests from saliva and guard the young fish until the rains begin. This care may be a response to more competition for food and risk from predators then. How spawning happens is still unsettled. Lifespan in the wild is unknown.' },
+      { topic: 'home', title: 'Upland rivers in South America', text: 'Volta’s electric eel lives in South America, in upland waters. It is found mainly in north-flowing rivers of the Brazilian Shield and in some south-flowing rivers of the Guiana Shield. Streams in these regions have plenty of oxygen, with rocks, rapids and waterfalls. In the Guiana Shield, some are shared with another electric eel species.' },
+      { topic: 'people', title: 'A fish that helped inspire batteries', text: 'Electric eels inspired Alessandro Volta’s first electric battery, and this species carries his name. They have also inspired a soft, gel-based battery that could one day power medical implants. In the 2019 study, the species’ record 860 volts came from a single measured fish about 1.2 m long. The largest specimen the researchers examined was about 1.7 m.' },
+    ],
+    recap: ['Volta’s electric eel has a flattened skull and wide head.', 'Electric eels use pulses to find and stun prey.', 'Volta’s electric eels have been reported hunting in packs.', 'Electric eel fathers guard nests made of saliva.', 'Electric eels helped inspire the battery.'],
+    sources: [
+      { title: 'Wikipedia: Electrophorus voltai', url: 'https://en.wikipedia.org/wiki/Electrophorus_voltai', checked: '2026-12-28' },
+      { title: 'Smithsonian’s National Zoo: Volta’s Electric Eel', url: 'https://nationalzoo.si.edu/animals/electric-eel', checked: '2026-12-28' },
+      { title: 'Nature Communications (PMC copy): Volta’s Electric Eel', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6736962/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'greenland-shark': {
     cards: [
       { topic: 'body', title: 'A heavy body with two tooth shapes', text: 'The Greenland shark has a heavy, cylinder-shaped body, mostly medium gray or brown, and a short, rounded snout. The largest confirmed one measured 6.4 m. Thin, pointed upper teeth anchor the prey, while broad lower teeth cut off large chunks as the jaw rolls. Certain chemicals in its tissues help it float.' },

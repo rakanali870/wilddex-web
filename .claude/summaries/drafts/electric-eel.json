@@ -1,0 +1,91 @@
+{
+  "cards": [
+    {
+      "topic": "body",
+      "title": "A long body built around electric organs",
+      "text": "Volta's electric eel has a flattened skull and wide head, which may suit life in rocky or fast water. Males grow about 35 cm longer than females. In electric eels generally, three electric organs fill about 80 percent of the body, and a long fin underneath lets them swim forward, backward or hover. They must surface to breathe air.",
+      "evidence": [
+        {"source": 1, "quote": "including having a depressed skull and a wide head"},
+        {"source": 3, "quote": "the depressed skull of E. electricus and E. voltai may represent an adaptation for foraging in rocky substrates or withstanding higher flow"},
+        {"source": 1, "quote": "Males get larger than females by about 35 cm"},
+        {"source": 2, "quote": "make up about 80 percent of this fish’s body"},
+        {"source": 2, "quote": "an elongated anal fin helps it maneuver through the water, where it can swim forward, backward or hover"},
+        {"source": 2, "quote": "They are obligate air-breathers, which means they surface for air periodically."}
+      ]
+    },
+    {
+      "topic": "food",
+      "title": "Finding hidden prey with a double pulse",
+      "text": "Adult electric eels eat fish, crustaceans, insects and small animals such as amphibians, reptiles and mammals. Young ones mostly eat animals without backbones. In murky water, an eel that suspects prey is near may send two quick pulses. These make the prey twitch and give itself away. A rapid volley of strong pulses then paralyzes it.",
+      "evidence": [
+        {"source": 2, "quote": "Adult electric eels are generalist carnivores, eating fish, crustaceans, insects and small vertebrates, such as amphibians, reptiles and mammals."},
+        {"source": 2, "quote": "Juveniles feed primarily on invertebrates"},
+        {"source": 2, "quote": "When the eel suspects a prey item is nearby, it emits two rapid electric pulses, called a doublet."},
+        {"source": 2, "quote": "causing it to twitch involuntarily and alerting the electric eel to its presence"},
+        {"source": 2, "quote": "With a series of high-voltage pulses (as many as 400 per second), it then paralyzes and consumes its prey."}
+      ]
+    },
+    {
+      "topic": "behavior",
+      "title": "Pack hunting, signals and leaping defense",
+      "text": "A 2021 study reported the first known pack hunting by electric eels, in Volta's electric eels in Brazil. Electric eels also send weak pulses that can tell others their sex and readiness to mate. Against a large predator partly in the water, an eel can leap up, press against it and deliver shocks of rising voltage.",
+      "evidence": [
+        {"source": 1, "quote": "A 2021 study reported the first known occurrence of pack hunting by electric eels in a population of E. voltai at the mouth of the Iriri River in Brazil."},
+        {"source": 2, "quote": "They can even convey information about their sex and sexual receptivity"},
+        {"source": 2, "quote": "an electric eel can instead jump out of the water, sliding its body up against a partially submerged predator to directly target its shock"},
+        {"source": 2, "quote": "The eel then delivers its electric pulses in increasing voltages."}
+      ]
+    },
+    {
+      "topic": "family",
+      "title": "Fathers guard nests made of saliva",
+      "text": "Among electric eels, females lay 1,200 to 1,700 eggs in the dry season. Males build nests from saliva and guard the young fish until the rains begin. This care may be a response to more competition for food and risk from predators then. How spawning happens is still unsettled. Lifespan in the wild is unknown.",
+      "evidence": [
+        {"source": 2, "quote": "Female electric eels lay between 1,200 and 1,700 eggs during the dry season."},
+        {"source": 2, "quote": "Males construct nests made of saliva and guard the larvae until the rainy season begins."},
+        {"source": 2, "quote": "This parental care may be the result of increased food competition and potential for predation during the dry season."},
+        {"source": 2, "quote": "More research on the reproductive cycle and behavior of electric eels is needed to determine exactly how spawning takes place."},
+        {"source": 2, "quote": "The average lifespan of electric eels in the wild is still unknown."}
+      ]
+    },
+    {
+      "topic": "home",
+      "title": "Upland rivers in South America",
+      "text": "Volta's electric eel lives in South America, in upland waters. It is found mainly in north-flowing rivers of the Brazilian Shield and in some south-flowing rivers of the Guiana Shield. Streams in these regions have plenty of oxygen, with rocks, rapids and waterfalls. In the Guiana Shield, some are shared with another electric eel species.",
+      "evidence": [
+        {"source": 1, "quote": "It inhabits upland habitats, primarily north-flowing rivers of the Brazilian Shield, but also some south-flowing rivers of the Guiana Shield."},
+        {"source": 1, "quote": "a species of electric eel found in South America"},
+        {"source": 3, "quote": "Shield streams and rivers are: (1) permanently normoxic"},
+        {"source": 3, "quote": "include rocky substrates, rapids, and waterfalls"},
+        {"source": 3, "quote": "Electrophorus varii and E. voltai co-occur in some streams in the Guiana Shield"}
+      ]
+    },
+    {
+      "topic": "people",
+      "title": "A fish that helped inspire batteries",
+      "text": "Electric eels inspired Alessandro Volta's first electric battery, and this species carries his name. They have also inspired a soft, gel-based battery that could one day power medical implants. In the 2019 study, the species' record 860 volts came from a single measured fish about 1.2 m long. The largest specimen the researchers examined was about 1.7 m.",
+      "evidence": [
+        {"source": 3, "quote": "Electric eels inspired the design of Volta’s first electric battery"},
+        {"source": 1, "quote": "It is named in honor of the physicist Alessandro Volta"},
+        {"source": 3, "quote": "a stacked hydrogel battery that could be used to power medical implants"},
+        {"source": 3, "quote": "high-voltage EOD 860 V at 1219 mm TL (Fig. 4d), n = 1"},
+        {"source": 3, "quote": "Maximum size examined specimens 1711 mm TL."}
+      ]
+    }
+  ],
+  "recap": [
+    "Volta's electric eel has a flattened skull and wide head.",
+    "Electric eels use pulses to find and stun prey.",
+    "Volta's electric eels have been reported hunting in packs.",
+    "Electric eel fathers guard nests made of saliva.",
+    "Electric eels helped inspire the battery."
+  ],
+  "conflicts": [
+    "Size: source 1 says E. voltai can reach 2.5 m and 22 kg; source 3's largest examined E. voltai was 1.71 m, and the app says up to about 1.7 m. Source 3 cites 2.5 m for electric eels as a whole. Gave only the examined specimen; 22 kg left out.",
+    "Voltage: source 2 says electric eels generate up to 800 volts; sources 1 and 3 give 860 for E. voltai (one fish). Used 860 for this species.",
+    "Habitat: source 2 describes slow, poorly oxygenated water for electric eels; source 3 describes well-oxygenated shield streams with rapids. Used source 3 for E. voltai.",
+    "Where it overlaps with E. varii: Guiana Shield streams (sources 1 and 3), and source 3 also mentions parts of the lower Amazon. Said only that some streams are shared.",
+    "Conservation status: the app says LC, but no saved page gives a status for E. voltai. Source 2's Least Concern is for electric eels as of 2009, before the species was named. Left out of cards.",
+    "No threats card: saved pages name no human threat, only dry-season predators of electric eels in general."
+  ]
+}

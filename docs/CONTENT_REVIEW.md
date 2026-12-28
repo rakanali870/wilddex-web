@@ -70,6 +70,7 @@ Started December 28, 2026. Every claim was matched to a quote from a page that w
 - **Gharial:** the app says 3.5 to 6 m. Wikipedia gives 3 to 6 m for males and 2.6 to 4.5 m for females.
 - **Gila Monster:** the lesson says its bold pattern warns other animals. Wikipedia says it "might." Low priority.
 - **Sperm Whale:** the lesson says its brain weighs about 8 kg. Wikipedia agrees, and Animal Diversity Web says about 9 kg. Low priority.
+- **Volta's Electric Eel:** no saved page gives a conservation status for this species, so the app's Least Concern is unconfirmed. Check the Red List. The app says up to about 1.7 m, which matches the largest one in the 2019 study, but Wikipedia says up to 2.5 m.
 
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered
