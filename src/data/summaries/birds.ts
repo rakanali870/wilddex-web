@@ -104,4 +104,21 @@ export const birds: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'bar-headed-goose': {
+    cards: [
+      { topic: 'body', title: 'Muscles and wings suited to thin air', text: 'This pale gray goose has orange legs and weighs about 2 to 3 kg. Its wings are slightly large for its weight, which is believed to help at height. Its heart and flight muscles are rich in very fine blood vessels. These help bring oxygen to hard-working muscle where the air holds little of it.' },
+      { topic: 'food', title: 'Grass in summer, grain in winter', text: 'Around the lakes and streams where they nest, these geese mostly graze on highland grasses. At other times of year they feed in farm fields on barley, rice, wheat and corn. That can damage crops for nearby villagers. The geese also help spread the seeds of the grasses they eat.' },
+      { topic: 'behavior', title: 'Taking turns at the front', text: 'Migrating geese often fly in a V shape, which lowers each bird’s air resistance and saves energy. A tired leader drops back and another bird takes over. Calls and sight help them keep their spacing. The trip north is made in stages, and the climb over the Himalayas can take as little as seven hours without stopping.' },
+      { topic: 'family', title: 'Ground nests in busy colonies', text: 'A male and female usually stay paired for several years, though extra females sometimes join them. Geese nest in large colonies, laying about three to eight eggs in a shallow ground nest. Lower-ranking females may slip eggs into another’s nest. Goslings hatch after 28 to 30 days and are ready to breed at three years.' },
+      { topic: 'home', title: 'From Central Asia to South Asia', text: 'Breeding grounds stretch across Central Asia, including Mongolia, Russia, western China, the Tibetan Plateau and Kyrgyzstan. For winter, many fly south to India, Bangladesh and Nepal, while others stay on the southern Tibetan plateau. A few pairs descended from escaped captive birds also breed in Germany, far from the natural range.' },
+      { topic: 'threats', title: 'Bird flu and natural predators', text: 'Bar-headed geese were among the early victims of a dangerous strain of bird flu, and they can carry and pass on the virus. Crows, foxes, ravens, sea eagles and gulls are among the animals that prey on them. Living in groups helps them spot danger. The species is Least Concern, and its total numbers may be rising.' },
+      { topic: 'people', title: 'In old stories and modern wetlands', text: 'Some people suggest this goose inspired the Hamsa, a bird in Indian mythology, though that name generally refers to the swan in old Sanskrit writing. Today the geese draw visitors interested in wildlife to places where they stop on migration. They are also often kept in captivity, where they breed readily.' },
+    ],
+    recap: ['Slightly large wings and fine blood vessels help in thin air.', 'It grazes on grass and also feeds in grain fields.', 'V formations save energy on long flights.', 'It nests on the ground in colonies.', 'Bird flu and predators are known dangers.'],
+    sources: [
+      { title: 'Wikipedia: Bar-headed goose', url: 'https://en.wikipedia.org/wiki/Bar-headed_goose', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Anser indicus', url: 'https://animaldiversity.org/accounts/Anser_indicus/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

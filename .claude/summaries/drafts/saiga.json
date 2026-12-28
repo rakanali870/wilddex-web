@@ -1,0 +1,76 @@
+{
+ "cards": [
+  {"topic": "body", "title": "Two coats for a harsh steppe", "text": "The saiga stands roughly 60 to 80 cm tall at the shoulder and has long, thin legs. Its summer coat is short and yellowish to reddish. In winter it grows longer, thicker and much paler, a grayish brown. Males carry a pair of long, waxy-colored horns marked with ring-like ridges.",
+   "evidence": [
+    {"source": 1, "quote": "it stands 61–81 cm (24–32 in) at the shoulder"},
+    {"source": 2, "quote": "They have long, thin legs"},
+    {"source": 2, "quote": "During the summer, S. tatarica have a short coat that is yellowish red on the back and neck"},
+    {"source": 2, "quote": "In the winter, the coat becomes thicker and longer."},
+    {"source": 1, "quote": "The coat develops a pale, grayish-brown colour in winter"},
+    {"source": 2, "quote": "Males have a pair of long, waxy colored horns with ring-like ridges along their length."}
+   ]},
+  {"topic": "food", "title": "Grazers with a very wide menu", "text": "Saigas eat only plants, and they graze on more than a hundred kinds. Grasses, saltworts, sagebrush and lichens are among the most important. Some of the plants they eat are poisonous to other animals. During the day, they graze and also visit watering holes.",
+   "evidence": [
+    {"source": 2, "quote": "They graze on over one hundred different plant species; the most important being grasses, prostrate summer cypress, saltworts, fobs, sagebrush, and steppe lichens."},
+    {"source": 1, "quote": "eating several species of plants, including some that are poisonous to other animals"},
+    {"source": 2, "quote": "During the day, saigas graze and visit watering holes."}
+   ]},
+  {"topic": "behavior", "title": "Long journeys across open country", "text": "Saigas are known for long migrations across the dry grasslands called steppe. Moving helps them escape natural disasters such as snowstorms and droughts. They can cover great distances and swim across rivers, but they avoid steep or rough ground. Before resting at night, they scrape small round hollows in the soil to use as beds.",
+   "evidence": [
+    {"source": 1, "quote": "are known for their extensive migrations across the steppes that allow them to escape natural calamities"},
+    {"source": 2, "quote": "They occasionally migrate as a group to escape snowstorms and droughts."},
+    {"source": 1, "quote": "They can cover long distances and swim across rivers, but they avoid steep or rugged areas."},
+    {"source": 2, "quote": "Before resting at night, they dig small circular depressions in the soil to serve as beds."}
+   ]},
+  {"topic": "family", "title": "Fierce rivals in winter, twins in spring", "text": "The mating season begins in November. Males fight hard for groups of females, usually about five to ten. They stop grazing during this time and grow very weak, and many die. Females are pregnant for about five months and usually have two young. In spring, mothers gather in large numbers to give birth.",
+   "evidence": [
+    {"source": 1, "quote": "The mating season starts in November, when stags fight for the acceptance of females. The winner leads a herd of five to ten, occasionally up to 50 females."},
+    {"source": 2, "quote": "They do not graze at all during the breeding season and spend most of their stored energy defending their harem. As a result, male mortality often reaches 80 to 90%."},
+    {"source": 2, "quote": "A female is pregnant for 5 months and usually gives birth to two young."},
+    {"source": 1, "quote": "In springtime, mothers come together en masse to give birth."}
+   ]},
+  {"topic": "home", "title": "Mostly the dry plains of Kazakhstan", "text": "Saigas live on dry steppes and semideserts. Kazakhstan holds about 99% of them. Others live in the Kalmykia and Astrakhan regions of Russia, and a separate form lives in western Mongolia. Some travel south into Uzbekistan for winter. Long ago, during the Ice Age, their range stretched from Britain to Alaska and Canada.",
+   "evidence": [
+    {"source": 2, "quote": "inhabit dry steppes and semi deserts"},
+    {"source": 1, "quote": "Kazakhstan is home to the vast majority of saigas in the world, approximately 99%."},
+    {"source": 1, "quote": "only occurs in Kalmykia and Astrakhan Oblast of Russia"},
+    {"source": 1, "quote": "The Mongolian saiga (S. t. mongolica) is found in a small area in western Mongolia"},
+    {"source": 1, "quote": "A portion of the Ustyurt population migrates south to Uzbekistan"},
+    {"source": 1, "quote": "it ranged from the British Isles through Central Asia and the Bering Strait into Alaska and Canada's Yukon and Northwest Territories"}
+   ]},
+  {"topic": "threats", "title": "Poaching, barriers, weather and disease", "text": "Poaching for horns, which are used in traditional medicine, is a serious danger. Railways, pipelines, mines, trenches and fences block migration routes. Climate change is drying pastures and small rivers, and harsh winters can bury food. Sudden disease outbreaks have killed huge numbers. Wolves are the main natural predator, and foxes take young ones.",
+   "evidence": [
+    {"source": 1, "quote": "Demand for the horns drives poaching and smuggling"},
+    {"source": 1, "quote": "human-made constructions, such as railways, trenches, mining sites, and pipelines. These physical barriers limit movement of the antelopes. Cases of saiga herds being trapped within fenced areas"},
+    {"source": 1, "quote": "Recent trends in climate change have increased the aridity of the steppe region"},
+    {"source": 1, "quote": "small steppe rivers dry faster"},
+    {"source": 1, "quote": "Harsh winters with strong winds or high snow coverage prevent them from feeding on the underlying grass."},
+    {"source": 1, "quote": "In May 2015, uncommonly large numbers of saigas began to die"},
+    {"source": 2, "quote": "Wolves are the principle natural predator of adult and new born saiga. Foxes and stray dogs prey on newborn saigas."}
+   ]},
+  {"topic": "people", "title": "From ancient prey to protected herds", "text": "People have hunted saigas since prehistoric times for meat, horns and skin. Poaching and protection have since shaped their numbers. Kazakhstan had just 21,000 in 2003, but a 2022 count from the air estimated more than 1.3 million there. In 2025, hunting was allowed there again, over concerns about crop damage and fast growth.",
+   "evidence": [
+    {"source": 1, "quote": "Saigas have been a target of hunting since prehistoric ages"},
+    {"source": 1, "quote": "Saigas' horns, meat, and skin have commercial value"},
+    {"source": 1, "quote": "The population increase was partially attributed to the government crackdown on poaching and the establishment of conservation areas."},
+    {"source": 1, "quote": "Kazakh saiga populations numbered just 21,000 in 2003."},
+    {"source": 1, "quote": "As of 2022, there is an estimated number of 1.38 million saiga surviving in Kazakhstan, per an April aerial count."},
+    {"source": 1, "quote": "Hunting of the species was allowed in Kazakhstan in 2025 due to concerns over damage to crops and rapid population growth."},
+    {"source": 2, "quote": "occasionally trample agricultural plants and feed on crops"}
+   ]}
+ ],
+ "recap": [
+  "Its coat turns thick and pale for winter.",
+  "It grazes over a hundred kinds of plants.",
+  "Most live in Kazakhstan and migrate across open steppe.",
+  "Poaching, barriers, climate and disease threaten it."
+ ],
+ "conflicts": [
+  "2015 die-off: source 1 says about 40% of the species, or more than a third, died; the app says over half (more than 200,000). Left out.",
+  "Counts: the app says 1.9 million counted in 2023; source 1 gives 922,600-988,500 mature individuals worldwide (December 2023) and 3.9 million adults in Kazakhstan (spring 2025). Latest figures left out.",
+  "2022 Kazakhstan count: 1.38 million against a peak of 1.32 million, both in source 1. Card says above 1.3 million.",
+  "Trend: source 2 says the population is rapidly declining from poaching; source 1 reports large recovery. Source 2 appears out of date.",
+  "Herd size: very large herds (source 1) against 30-40 (source 2). Left out.",
+  "Mating season: from November (source 1) against late November to late December (source 2). Card says begins in November."
+ ]
+}

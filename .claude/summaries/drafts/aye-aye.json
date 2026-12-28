@@ -1,0 +1,73 @@
+{
+ "cards": [
+  {"topic": "body", "title": "A finger unlike any other", "text": "The aye-aye's third finger is its standout tool: thin, long and flexible. It sits on a ball-and-socket joint, and its hooked nail pulls insects from trees. An extra thumb-like digit helps with gripping. The coat is long and coarse with white hairs, and adults weigh roughly 2 to 2.6 kg.",
+   "evidence": [
+    {"source": 1, "quote": "The third finger, which is much thinner than the others, is used for extracting grubs and insects out of trees, using the hooked nail."},
+    {"source": 1, "quote": "it possesses a ball-and-socket metacarpophalangeal joint"},
+    {"source": 2, "quote": "The third digit of the hand is slender, elongated, and flexible"},
+    {"source": 1, "quote": "The aye-aye has also evolved a sixth digit, a pseudothumb, to aid in gripping."},
+    {"source": 2, "quote": "The coat is long, coarse, and either dark brown or black in color, with scattered white guard hairs."},
+    {"source": 1, "quote": "weighs around 2 kilograms (4 pounds)"},
+    {"source": 2, "quote": "will grow to be roughly 2615 g for males and 2570 g for females"}
+   ]},
+  {"topic": "food", "title": "Fruit, nectar, fungi and grubs", "text": "Aye-ayes eat both plants and animals. Their foods include fruits, nuts, seeds, nectar, plant juices, fungi, honey and the young of wood-boring beetles. Breadfruit, bananas and coconuts are among their favorites. With the special finger, they can also pierce a fruit's skin and scoop out what is inside.",
+   "evidence": [
+    {"source": 1, "quote": "The aye-aye is an omnivore and commonly eats seeds, nuts, fruits, nectar, plant exudates and fungi, but also xylophagous, or wood boring, insect larvae (especially cerambycid beetle larvae) and honey."},
+    {"source": 2, "quote": "Breadfruit, banana, coconuts, and ramy nuts are among the favored foods"},
+    {"source": 2, "quote": "Aye-ayes use their specialized third digit to pierce the outer skin of fruits and scoop out the contents."}
+   ]},
+  {"topic": "behavior", "title": "Busy nights high in the trees", "text": "Most of an aye-aye's night can go to searching for food among the treetops, with rests in between. It climbs with leaps, a bit like a squirrel, and can often travel up to 4 km a night. By day it sleeps in a rounded nest of leaves and branches. It usually forages alone, but sometimes in small groups.",
+   "evidence": [
+    {"source": 1, "quote": "Up to 80% of the night is spent foraging in the canopy, separated by occasional rest periods."},
+    {"source": 1, "quote": "It climbs trees by making successive vertical leaps, much like a squirrel."},
+    {"source": 1, "quote": "can often travel up to 4 km (2+1⁄2 mi) a night"},
+    {"source": 1, "quote": "During the day, aye-ayes sleep in spherical nests in the forks of tree branches that are constructed out of leaves, branches and vines"},
+    {"source": 1, "quote": "Though foraging is usually solitary, they occasionally forage in groups."},
+    {"source": 2, "quote": "Aye-ayes may assemble in foraging parties of 2-3 individuals."}
+   ]},
+  {"topic": "family", "title": "One baby every few years", "text": "A female aye-aye has a baby only every two to three years. Females typically mate with more than one male, and pregnancy lasts about five to six months. The infant stays in a nest for up to two months. It then needs about seven more months to move through the treetops as skillfully as an adult.",
+   "evidence": [
+    {"source": 1, "quote": "They give birth to one offspring every two to three years."},
+    {"source": 2, "quote": "During each mating cycle females typically mate with more than one male"},
+    {"source": 2, "quote": "There is a gestation period of 152 to 172 days"},
+    {"source": 1, "quote": "The infant remains in a nest for up to two months before venturing out, but it takes another seven months before the young aye-aye can maneuver the canopy as skillfully as an adult."}
+   ]},
+  {"topic": "home", "title": "Madagascar's forests, and farms too", "text": "Aye-ayes live only in the island of Madagascar. Their homes there include rainforest, drier forest and planted farmland. As forests are cleared, many now live in cultivated areas. They have been found in at least 16 protected areas across the island.",
+   "evidence": [
+    {"source": 2, "quote": "is endemic to Madagascar. Aye-ayes can be found widely distributed across the island."},
+    {"source": 1, "quote": "Its natural habitat is rainforest or dry deciduous forest, but many live in cultivated areas due to deforestation."},
+    {"source": 2, "quote": "primary and secondary rainforest, deciduous forest, cultivated plantations"},
+    {"source": 2, "quote": "aye-ayes can be found in at least 16 protected areas across Madagascar"}
+   ]},
+  {"topic": "threats", "title": "Lost forests and deliberate killing", "text": "People are behind the main dangers to aye-ayes. Their natural forest is shrinking as trees are cleared. Some are killed as bad omens, and some by farmers who see them as crop pests, though one source finds no direct proof of a real threat to crops. Poaching is also a problem. Little is known about natural predators.",
+   "evidence": [
+    {"source": 2, "quote": "The rapid loss of their natural habitat due to encroachment by humans is the main threat to this species."},
+    {"source": 2, "quote": "hunted or killed on the spot by native Malagasy who see them as crop pests or bad omens"},
+    {"source": 1, "quote": "there is no direct evidence to suggest aye-ayes pose any legitimate threat to crops"},
+    {"source": 1, "quote": "aye-aye poaching is another major issue"},
+    {"source": 2, "quote": "little is known about predation on aye-ayes"}
+   ]},
+  {"topic": "people", "title": "Rediscovered, then bred in zoos", "text": "The aye-aye was thought to be extinct in 1933 but was found again in 1957. In 1966, nine were moved to Nosy Mangabe, an island off eastern Madagascar. Jersey Zoo brought in six from the wild in 1990 and achieved the first birth in captivity in 1992. By 2016, zoos worldwide held 62.",
+   "evidence": [
+    {"source": 1, "quote": "The aye-aye was thought to be extinct in 1933, but was rediscovered in 1957. In 1966, nine individuals were transported to Nosy Mangabe, an island near Maroantsetra off eastern Madagascar."},
+    {"source": 1, "quote": "After importing six aye-ayes from the wild in 1990, they achieved the world's first captive breeding in 1992."},
+    {"source": 1, "quote": "this had increased to 62 by 2016"}
+   ]}
+ ],
+ "recap": [
+  "A thin, flexible third finger is its key tool.",
+  "It eats fruit, nectar, fungi, honey and grubs.",
+  "A female has one baby every two to three years.",
+  "Forest loss and killing by people endanger it."
+ ],
+ "conflicts": [
+  "Body length: source 1 says a full-grown aye-aye is about 60 cm with a longer tail, but also gives 36-43 cm head and body. Left out.",
+  "Weight: around 2 kg (source 1) against about 2.6 kg (source 2). Card gives the range.",
+  "Coat color: yellow or brown with white tips (source 1) against dark brown or black with white hairs (source 2). Card mentions only long, coarse and white hairs (source 2).",
+  "Mating season: all year (source 1) against October to February observed (source 2). Left out.",
+  "Age at first breeding: 3 or 4 years (source 1) against 2.5 years (source 2 full page). Left out.",
+  "Conservation listing: changed to endangered in 2014 (source 1) against listed as endangered since the 1970s (source 2). Left out.",
+  "Threat ranking: source 2 calls habitat loss the main threat; source 1 lists four reasons without ranking; the app calls forest loss another major threat.",
+  "Range: mainly the east coast (source 1) against widely distributed across the island (source 2). Card says only Madagascar."
+ ]
+}

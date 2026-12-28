@@ -51,6 +51,23 @@ export const invertebrates: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  firefly: {
+    cards: [
+      { topic: 'body', title: 'A soft beetle with a built-in light', text: 'The common eastern firefly has a soft body and dark wing covers edged in yellow. These covers are its first pair of wings. Only the males use the second pair to fly, while females usually have short wings. Both sexes can glow, but the male’s light organ covers more of his abdomen, or rear part of the body.' },
+      { topic: 'food', title: 'Hungry young, mostly fasting adults', text: 'The young, called larvae, are hunters that live in the soil and eat worms, snails and slugs. They inject a poison that stops their prey and turns it to liquid, then suck up the meal. Most adults in the wider group this firefly belongs to do not eat. They run on energy stored while young.' },
+      { topic: 'behavior', title: 'A timed conversation in flashes', text: 'At dusk, males fly and flash about every five to seven seconds. A female waiting below answers one to two seconds later, and the male flies down to her. In warmer weather, males flash more often. Their bodies also contain chemicals that taste bad, which helps keep birds and other hunters away.' },
+      { topic: 'family', title: 'From glowing egg to flying beetle', text: 'A female generally lays about 500 eggs on damp soil, and even the eggs glow faintly. Larvae can take up to two years to grow before changing into adults in the soil. In mating, males of this group pass females a packet of sperm and nutrients. A female may mate with several males over several nights.' },
+      { topic: 'home', title: 'Damp places in eastern North America', text: 'This firefly is widespread across the eastern half of North America, and in the United States it lives east of the Rocky Mountains. Look for adults in meadows, woodland edges and beside streams. Moisture matters at every stage of life, and damp soil with long grass helps hide females and young.' },
+      { topic: 'threats', title: 'Bright lights, pesticides and lost habitat', text: 'Though listed as Least Concern, this firefly still faces dangers. The biggest include light pollution, pesticides, climate change and building in the places where it lives. It also has an unusual natural enemy. Some fireflies of another group, Photuris, lure males by copying mating signals and eat them, gaining their bad-tasting chemicals.' },
+      { topic: 'people', title: 'A glow that helps science', text: 'Fireflies make light with help from a compound called luciferase. Scientists now use it widely as a sensitive marker in lab tests. The gene behind it can also be joined to other genes in plants and animals, so researchers can follow what offspring inherit. Fireflies have been harvested by the biochemical industry to get it.' },
+    ],
+    recap: ['It is a soft beetle with a glowing abdomen.', 'Larvae hunt worms, snails and slugs.', 'Males and females find each other by timed flashes.', 'Light pollution, pesticides, climate change and building endanger it.'],
+    sources: [
+      { title: 'Wikipedia: Photinus pyralis', url: 'https://en.wikipedia.org/wiki/Photinus_pyralis', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Photinus pyralis', url: 'https://animaldiversity.org/accounts/Photinus_pyralis/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'immortal-jellyfish': {
     cards: [
       { topic: 'body', title: 'A tiny bell with many tentacles', text: 'The swimming adult is a tiny bell, about 4.5 mm wide and just as tall. Its large stomach is bright red and looks like a cross when seen in cross section. A young one just 1 mm across has only eight tentacles. An adult has 80 to 90, spaced around the edge of the bell.' },

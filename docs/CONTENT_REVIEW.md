@@ -60,6 +60,9 @@ Started December 28, 2026. Every claim was matched to a quote from a page that w
 - **Ruby-throated Hummingbird:** the lesson says about 50 wingbeats a second. Animal Diversity Web gives both 53 and a "normal" 90, and Wikipedia says up to 80 when hovering. The lesson fits one of them, so this is low priority.
 - **Panther Chameleon:** the lesson says color change is mostly for signals and heat, not matching surroundings. Animal Diversity Web calls matching its surroundings a chameleon's best defense. Find a study before changing it. Lengths also differ: the app says up to 50 cm, and the pages give 40 to 51 cm and 23 cm.
 - **Whale Shark:** the app says up to 18 m. The pages give 18.8 m and 20 m.
+- **Saiga:** the lesson says the 2015 disease outbreak killed more than 200,000, over half the species. Wikipedia says about 40% or more than a third, with over 120,000 confirmed dead by late May 2015. The lesson has its own sources, so compare those first. Its 1.9 million count for 2023 may also measure something different from Wikipedia's 922,600 to 988,500 adults.
+- **Common Eastern Firefly:** the app says 9 to 15 mm. The pages give 9 to 19 mm and 10 to 14 mm.
+- **Hellbender:** if the lesson calls it harmless, note that Animal Diversity Web says it may bite when handled.
 
 ## Not checked yet
 - [ ] **Axolotl** (*Ambystoma mexicanum*), listed here as Critically Endangered

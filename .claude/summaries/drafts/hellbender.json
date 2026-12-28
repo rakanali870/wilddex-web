@@ -1,0 +1,74 @@
+{
+ "cards": [
+  {"topic": "body", "title": "Built flat for fast water", "text": "A hellbender's flat shape lets it push upstream and slip into narrow spaces under rocks. It can grow past 60 cm long. Its eyesight is fairly poor, but it has light-sensing cells all over its body. It can also feel vibrations in the water, using a line of sense organs like the one fish have.",
+   "evidence": [
+    {"source": 1, "quote": "Their flattened shape offers little resistance to the flowing water, allowing them to work their way upstream and also to crawl into narrow spaces under rocks."},
+    {"source": 2, "quote": "ranging from 295 to 686 millimeters in length"},
+    {"source": 1, "quote": "Although their eyesight is relatively poor, they have light-sensitive cells all over their bodies."},
+    {"source": 1, "quote": "They also have a lateral line similar to those of fish, with which they can detect vibrations in the water."}
+   ]},
+  {"topic": "food", "title": "Crayfish first, then whatever fits", "text": "Crayfish are the main food of adult hellbenders. In one survey of 34 animals, more than half had only crayfish remains in their stomachs. They also eat fish, insects, worms, tadpoles and smaller salamanders. Smell is possibly their most important sense for hunting, and they can follow a scent upstream to dead fish.",
+   "evidence": [
+    {"source": 2, "quote": "Hellbenders primarily eat crayfish as adults"},
+    {"source": 2, "quote": "In a survey of 34 individuals, over half had stomach contents made up of strictly crayfish remains."},
+    {"source": 1, "quote": "but also insects, worms, molluscs, tadpoles and smaller salamanders"},
+    {"source": 1, "quote": "move upstream in search of food such as dead fish, following the trail of scent molecules. Smell is possibly their most important sense when hunting."}
+   ]},
+  {"topic": "behavior", "title": "A loner that keeps its spot", "text": "Once a hellbender finds a good place, it generally stays close, leaving mainly now and then to breed or hunt. It defends that spot from other hellbenders. Rather than swimming, it uses pads on its toes to grip rocks and walk along the stream. Activity starts at dusk, after a day spent under large flat rocks.",
+   "evidence": [
+    {"source": 1, "quote": "it generally does not stray too far from it—except occasionally for breeding and hunting—and will protect it from other hellbenders"},
+    {"source": 1, "quote": "these salamanders instead use pads on their toes to grip rocks and walk up and down streams instead of swimming"},
+    {"source": 2, "quote": "Hellbenders become active at dusk and hunt until dawn. During the day, hellbenders burrow under large flat rocks at the bottom of streams."}
+   ]},
+  {"topic": "family", "title": "Fathers stand guard over the eggs", "text": "In late summer or fall, a male digs a shallow hollow under a rock or log and waits for a female. She lays a long string of 150 or more eggs, which he fertilizes outside her body. He then guards them for at least 45 days. Young hellbenders take about five to eight years to become adults.",
+   "evidence": [
+    {"source": 1, "quote": "The hellbenders' breeding season begins in late August or early- to mid-September and can continue as late as the end of November"},
+    {"source": 1, "quote": "each male excavates a brood site, a saucer-shaped depression under a rock or log"},
+    {"source": 1, "quote": "Female hellbenders lay 150–200 eggs over a two- to three-day period"},
+    {"source": 2, "quote": "connected to other eggs in a long strand"},
+    {"source": 1, "quote": "the hellbender performs external fertilization"},
+    {"source": 1, "quote": "After oviposition, the male drives the female away from the nest and guards the eggs"},
+    {"source": 1, "quote": "Incubation lasts from 45 to 75 days, depending on region."},
+    {"source": 2, "quote": "Young salamanders become fully mature anywhere between 5 to 8 years"}
+   ]},
+  {"topic": "home", "title": "Clear, rocky streams in the eastern US", "text": "Hellbenders live in parts of the eastern and central United States. Their range runs from southern New York to northern Georgia and includes the Ozarks of Missouri and Arkansas. They need clean, swift water with large rocks. Because they cope poorly with dirty water, finding them is a sign that a stream is healthy.",
+   "evidence": [
+    {"source": 1, "quote": "from southern New York to northern Georgia"},
+    {"source": 1, "quote": "is confined to the Ozarks of northern Arkansas and southern Missouri"},
+    {"source": 1, "quote": "Hellbenders are found in clear, clean water, and their presence is an indicator that the water is of good quality."},
+    {"source": 2, "quote": "their tolerance for poor water quality is low"}
+   ]},
+  {"topic": "threats", "title": "Mud, dams, disease and a warming climate", "text": "Dams, building and mining damage streams and fill them with mud. Pollution, disease, overcollecting and the pet trade add pressure. A fungal disease called chytrid may play a part, and models show climate change will make things harder. Large fish eat the young. In Ohio, numbers have fallen about 80% since the 1980s.",
+   "evidence": [
+    {"source": 1, "quote": "siltation and sedimentation, blocking of dispersal/migration routes, and destruction of riverine habitats created by dams and other development, as well as pollution, disease and overharvesting for commercial and scientific purposes"},
+    {"source": 1, "quote": "ore and gravel mining, sedimentation, and collection for the pet trade"},
+    {"source": 2, "quote": "Hellbenders may be affected by chytrid fungus"},
+    {"source": 1, "quote": "Models show that climate change is going to make things harder for hellbenders"},
+    {"source": 2, "quote": "The major predators on larva are large fish"},
+    {"source": 1, "quote": "Ohio, where populations have fallen by about 80% since the 1980s"}
+   ]},
+  {"topic": "people", "title": "Raising young to restock streams", "text": "To help hellbenders recover, people raise young ones in captivity and release them, a method called headstarting. In an eastern Ohio study, about 16% of released animals were still alive after three years, and releasing larger groups at a few sites worked better. In 2019, Pennsylvania made the eastern hellbender its official state amphibian.",
+   "evidence": [
+    {"source": 1, "quote": "Raising young hellbenders in captivity, a process called headstarting, has become helpful for helping the species recover"},
+    {"source": 1, "quote": "A multi-year study in eastern Ohio found that about 16% of released animals were still alive after three years. The research also showed that it is more effective to release larger groups at a few sites"},
+    {"source": 1, "quote": "On April 23, 2019, Pennsylvania Governor Tom Wolf signed legislation making the eastern hellbender"}
+   ]}
+ ],
+ "recap": [
+  "A flat body helps it live in fast streams.",
+  "Adults mostly eat crayfish.",
+  "Males guard the eggs under rocks.",
+  "Mud, pollution, dams and disease put it at risk."
+ ],
+ "conflicts": [
+  "IUCN status: source 2 full page says near threatened; the app and source 1 say Vulnerable.",
+  "Weight: 405-1010 g (source 2) against 1.5-2.5 kg (source 1 full page). Left out.",
+  "Length: 29.5-68.6 cm (source 2), 30-74 cm and average up to 60 cm (source 1 full page). Card says it can grow past 60 cm.",
+  "Eggs per female: 150-200 (source 1) against 150-450 (source 2 full page). Card says 150 or more.",
+  "Incubation: 45-75 days (source 1) against 45-80 days (source 2 full page). Card says at least 45 days.",
+  "Care of larvae: source 1 full page says males care for eggs and larvae for 7-8 months; source 2 full page says no care after hatching. Larvae left out.",
+  "Main cause of decline: source 2 says mostly pollution and silt; source 1 stresses disease and habitat loss. No cause ranked.",
+  "Lifespan: 25-30 years (source 1) against up to 30, commonly 12-15 (source 2). Left out.",
+  "Chytrid: source 2 says cold water makes fatal harm less likely; source 1 reports 75% of one zoo's captive group died. Card says may play a part."
+ ]
+}

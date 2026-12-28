@@ -103,4 +103,21 @@ export const reptilesAmphibians: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  hellbender: {
+    cards: [
+      { topic: 'body', title: 'Built flat for fast water', text: 'A hellbender’s flat shape lets it push upstream and slip into narrow spaces under rocks. It can grow past 60 cm long. Its eyesight is fairly poor, but it has light-sensing cells all over its body. It can also feel vibrations in the water, using a line of sense organs like the one fish have.' },
+      { topic: 'food', title: 'Crayfish first, then whatever fits', text: 'Crayfish are the main food of adult hellbenders. In one survey of 34 animals, more than half had only crayfish remains in their stomachs. They also eat fish, insects, worms, tadpoles and smaller salamanders. Smell is possibly their most important sense for hunting, and they can follow a scent upstream to dead fish.' },
+      { topic: 'behavior', title: 'A loner that keeps its spot', text: 'Once a hellbender finds a good place, it generally stays close, leaving mainly now and then to breed or hunt. It defends that spot from other hellbenders. Rather than swimming, it uses pads on its toes to grip rocks and walk along the stream. Activity starts at dusk, after a day spent under large flat rocks.' },
+      { topic: 'family', title: 'Fathers stand guard over the eggs', text: 'In late summer or fall, a male digs a shallow hollow under a rock or log and waits for a female. She lays a long string of 150 or more eggs, which he fertilizes outside her body. He then guards them for at least 45 days. Young hellbenders take about five to eight years to become adults.' },
+      { topic: 'home', title: 'Clear, rocky streams in the eastern US', text: 'Hellbenders live in parts of the eastern and central United States. Their range runs from southern New York to northern Georgia and includes the Ozarks of Missouri and Arkansas. They need clean, swift water with large rocks. Because they cope poorly with dirty water, finding them is a sign that a stream is healthy.' },
+      { topic: 'threats', title: 'Mud, dams, disease and a warming climate', text: 'Dams, building and mining damage streams and fill them with mud. Pollution, disease, overcollecting and the pet trade add pressure. A fungal disease called chytrid may play a part, and models show climate change will make things harder. Large fish eat the young. In Ohio, numbers have fallen about 80% since the 1980s.' },
+      { topic: 'people', title: 'Raising young to restock streams', text: 'To help hellbenders recover, people raise young ones in captivity and release them, a method called headstarting. In an eastern Ohio study, about 16% of released animals were still alive after three years, and releasing larger groups at a few sites worked better. In 2019, Pennsylvania made the eastern hellbender its official state amphibian.' },
+    ],
+    recap: ['A flat body helps it live in fast streams.', 'Adults mostly eat crayfish.', 'Males guard the eggs under rocks.', 'Mud, pollution, dams and disease put it at risk.'],
+    sources: [
+      { title: 'Wikipedia: Hellbender', url: 'https://en.wikipedia.org/wiki/Hellbender', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Cryptobranchus alleganiensis', url: 'https://animaldiversity.org/accounts/Cryptobranchus_alleganiensis/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
 };

@@ -53,6 +53,23 @@ export const mammals: Record<string, Summary> = {
     ],
     review: 'checked',
   },
+  'aye-aye': {
+    cards: [
+      { topic: 'body', title: 'A finger unlike any other', text: 'The aye-aye’s third finger is its standout tool: thin, long and flexible. It sits on a ball-and-socket joint, and its hooked nail pulls insects from trees. An extra thumb-like digit helps with gripping. The coat is long and coarse with white hairs, and adults weigh roughly 2 to 2.6 kg.' },
+      { topic: 'food', title: 'Fruit, nectar, fungi and grubs', text: 'Aye-ayes eat both plants and animals. Their foods include fruits, nuts, seeds, nectar, plant juices, fungi, honey and the young of wood-boring beetles. Breadfruit, bananas and coconuts are among their favorites. With the special finger, they can also pierce a fruit’s skin and scoop out what is inside.' },
+      { topic: 'behavior', title: 'Busy nights high in the trees', text: 'Most of an aye-aye’s night can go to searching for food among the treetops, with rests in between. It climbs with leaps, a bit like a squirrel, and can often travel up to 4 km a night. By day it sleeps in a rounded nest of leaves and branches. It usually forages alone, but sometimes in small groups.' },
+      { topic: 'family', title: 'One baby every few years', text: 'A female aye-aye has a baby only every two to three years. Females typically mate with more than one male, and pregnancy lasts about five to six months. The infant stays in a nest for up to two months. It then needs about seven more months to move through the treetops as skillfully as an adult.' },
+      { topic: 'home', title: 'Madagascar’s forests, and farms too', text: 'Aye-ayes live only in the island of Madagascar. Their homes there include rainforest, drier forest and planted farmland. As forests are cleared, many now live in cultivated areas. They have been found in at least 16 protected areas across the island.' },
+      { topic: 'threats', title: 'Lost forests and deliberate killing', text: 'People are behind the main dangers to aye-ayes. Their natural forest is shrinking as trees are cleared. Some are killed as bad omens, and some by farmers who see them as crop pests, though one source finds no direct proof of a real threat to crops. Poaching is also a problem. Little is known about natural predators.' },
+      { topic: 'people', title: 'Rediscovered, then bred in zoos', text: 'The aye-aye was thought to be extinct in 1933 but was found again in 1957. In 1966, nine were moved to Nosy Mangabe, an island off eastern Madagascar. Jersey Zoo brought in six from the wild in 1990 and achieved the first birth in captivity in 1992. By 2016, zoos worldwide held 62.' },
+    ],
+    recap: ['A thin, flexible third finger is its key tool.', 'It eats fruit, nectar, fungi, honey and grubs.', 'A female has one baby every two to three years.', 'Forest loss and killing by people endanger it.'],
+    sources: [
+      { title: 'Wikipedia: Aye-aye', url: 'https://en.wikipedia.org/wiki/Aye-aye', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Daubentonia madagascariensis', url: 'https://animaldiversity.org/accounts/Daubentonia_madagascariensis/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
   'naked-mole-rat': {
     cards: [
       { topic: 'body', title: 'Wrinkled skin and tiny eyes', text: 'Naked mole-rats are built for life in dark tunnels. Their wrinkled skin is almost bare, with short sensitive hairs, and their small eyes see poorly. Thin, short legs still move them quickly, backward as fast as forward. Their skin also feels no pain from acid or a chemical called capsaicin.' },
@@ -101,6 +118,23 @@ export const mammals: Record<string, Summary> = {
     sources: [
       { title: 'Wikipedia: Sea otter', url: 'https://en.wikipedia.org/wiki/Sea_otter', checked: '2026-12-28' },
       { title: 'Animal Diversity Web, University of Michigan: Enhydra lutris', url: 'https://animaldiversity.org/accounts/Enhydra_lutris/', checked: '2026-12-28' },
+    ],
+    review: 'checked',
+  },
+  saiga: {
+    cards: [
+      { topic: 'body', title: 'Two coats for a harsh steppe', text: 'The saiga stands roughly 60 to 80 cm tall at the shoulder and has long, thin legs. Its summer coat is short and yellowish to reddish. In winter it grows longer, thicker and much paler, a grayish brown. Males carry a pair of long, waxy-colored horns marked with ring-like ridges.' },
+      { topic: 'food', title: 'Grazers with a very wide menu', text: 'Saigas eat only plants, and they graze on more than a hundred kinds. Grasses, saltworts, sagebrush and lichens are among the most important. Some of the plants they eat are poisonous to other animals. During the day, they graze and also visit watering holes.' },
+      { topic: 'behavior', title: 'Long journeys across open country', text: 'Saigas are known for long migrations across the dry grasslands called steppe. Moving helps them escape natural disasters such as snowstorms and droughts. They can cover great distances and swim across rivers, but they avoid steep or rough ground. Before resting at night, they scrape small round hollows in the soil to use as beds.' },
+      { topic: 'family', title: 'Fierce rivals in winter, twins in spring', text: 'The mating season begins in November. Males fight hard for groups of females, usually about five to ten. They stop grazing during this time and grow very weak, and many die. Females are pregnant for about five months and usually have two young. In spring, mothers gather in large numbers to give birth.' },
+      { topic: 'home', title: 'Mostly the dry plains of Kazakhstan', text: 'Saigas live on dry steppes and semideserts. Kazakhstan holds about 99% of them. Others live in the Kalmykia and Astrakhan regions of Russia, and a separate form lives in western Mongolia. Some travel south into Uzbekistan for winter. Long ago, during the Ice Age, their range stretched from Britain to Alaska and Canada.' },
+      { topic: 'threats', title: 'Poaching, barriers, weather and disease', text: 'Poaching for horns, which are used in traditional medicine, is a serious danger. Railways, pipelines, mines, trenches and fences block migration routes. Climate change is drying pastures and small rivers, and harsh winters can bury food. Sudden disease outbreaks have killed huge numbers. Wolves are the main natural predator, and foxes take young ones.' },
+      { topic: 'people', title: 'From ancient prey to protected herds', text: 'People have hunted saigas since prehistoric times for meat, horns and skin. Poaching and protection have since shaped their numbers. Kazakhstan had just 21,000 in 2003, but a 2022 count from the air estimated more than 1.3 million there. In 2025, hunting was allowed there again, over concerns about crop damage and fast growth.' },
+    ],
+    recap: ['Its coat turns thick and pale for winter.', 'It grazes over a hundred kinds of plants.', 'Most live in Kazakhstan and migrate across open steppe.', 'Poaching, barriers, climate and disease threaten it.'],
+    sources: [
+      { title: 'Wikipedia: Saiga antelope', url: 'https://en.wikipedia.org/wiki/Saiga_antelope', checked: '2026-12-28' },
+      { title: 'Animal Diversity Web, University of Michigan: Saiga tatarica', url: 'https://animaldiversity.org/accounts/Saiga_tatarica/', checked: '2026-12-28' },
     ],
     review: 'checked',
   },

@@ -1,0 +1,72 @@
+{
+ "cards": [
+  {"topic": "body", "title": "Muscles and wings suited to thin air", "text": "This pale gray goose has orange legs and weighs about 2 to 3 kg. Its wings are slightly large for its weight, which is believed to help at height. Its heart and flight muscles are rich in very fine blood vessels. These help bring oxygen to hard-working muscle where the air holds little of it.",
+   "evidence": [
+    {"source": 1, "quote": "The bird is pale grey"},
+    {"source": 2, "quote": "with orange legs"},
+    {"source": 2, "quote": "They weigh between 2 and 3 kg"},
+    {"source": 1, "quote": "Bar-headed geese have a slightly larger wing area for their weight than other geese, which is believed to help them fly at high altitudes."},
+    {"source": 1, "quote": "has significantly more capillaries in bar-headed geese than in lowland birds"},
+    {"source": 2, "quote": "they have a higher density of capillaries that are spaced closer together this allows them to deliver more oxygen to their muscles"}
+   ]},
+  {"topic": "food", "title": "Grass in summer, grain in winter", "text": "Around the lakes and streams where they nest, these geese mostly graze on highland grasses. At other times of year they feed in farm fields on barley, rice, wheat and corn. That can damage crops for nearby villagers. The geese also help spread the seeds of the grasses they eat.",
+   "evidence": [
+    {"source": 2, "quote": "generally feed on the highland grasses surrounding their lakes and streams where they nest"},
+    {"source": 2, "quote": "eating on agricultural crops such as corn, wheat, barley, and rice"},
+    {"source": 2, "quote": "they can cause damage to farm fields"},
+    {"source": 2, "quote": "They assist in the dispersal of grass seeds they eat throughout the year."}
+   ]},
+  {"topic": "behavior", "title": "Taking turns at the front", "text": "Migrating geese often fly in a V shape, which lowers each bird's air resistance and saves energy. A tired leader drops back and another bird takes over. Calls and sight help them keep their spacing. The trip north is made in stages, and the climb over the Himalayas can take as little as seven hours without stopping.",
+   "evidence": [
+    {"source": 2, "quote": "When the lead bird gets tired they fall to the back of the formation and another goose takes the lead."},
+    {"source": 2, "quote": "each individual flies with reduced drag, which in turn saves them energy"},
+    {"source": 2, "quote": "They use vocal communications and visual cues to maintain their spacing"},
+    {"source": 1, "quote": "is undertaken in stages, with the flight across the Himalayas (from sea-level) being undertaken non-stop in as little as seven hours"}
+   ]},
+  {"topic": "family", "title": "Ground nests in busy colonies", "text": "A male and female usually stay paired for several years, though extra females sometimes join them. Geese nest in large colonies, laying about three to eight eggs in a shallow ground nest. Lower-ranking females may slip eggs into another's nest. Goslings hatch after 28 to 30 days and are ready to breed at three years.",
+   "evidence": [
+    {"source": 2, "quote": "where males pair with one single female for several years"},
+    {"source": 2, "quote": "a monogamous pair may be joined by multiple secondary females"},
+    {"source": 1, "quote": "breeds in Central Asia in colonies of thousands near mountain lakes"},
+    {"source": 2, "quote": "They typically lay 3 to 8 eggs on average. After 28 to 30 days the goslings hatch."},
+    {"source": 1, "quote": "lower rank females attempting to lay their eggs in the nests of higher ranking females"},
+    {"source": 2, "quote": "reach sexual maturity at 3 years of age"}
+   ]},
+  {"topic": "home", "title": "From Central Asia to South Asia", "text": "Breeding grounds stretch across Central Asia, including Mongolia, Russia, western China, the Tibetan Plateau and Kyrgyzstan. For winter, many fly south to India, Bangladesh and Nepal, while others stay on the southern Tibetan plateau. A few pairs descended from escaped captive birds also breed in Germany, far from the natural range.",
+   "evidence": [
+    {"source": 2, "quote": "stretches from Mongolia south through Russia and Western China to Tibet and as far west as Kyrgyzstan"},
+    {"source": 2, "quote": "Their non-breeding range is in India, Bangladesh and Nepal."},
+    {"source": 2, "quote": "winter on the southern Tibetan-Qinghai Plateau"},
+    {"source": 1, "quote": "A small naturalised population of between 5–20 pairs is now breeding in Germany, derived from escaped captive birds."}
+   ]},
+  {"topic": "threats", "title": "Bird flu and natural predators", "text": "Bar-headed geese were among the early victims of a dangerous strain of bird flu, and they can carry and pass on the virus. Crows, foxes, ravens, sea eagles and gulls are among the animals that prey on them. Living in groups helps them spot danger. The species is Least Concern, and its total numbers may be rising.",
+   "evidence": [
+    {"source": 1, "quote": "having been an early victim of the highly pathogenic avian influenza (HPAI), at Qinghai"},
+    {"source": 2, "quote": "they are also carriers of the H5N1 virus and capable of passing the virus to humans, and other animals as well"},
+    {"source": 1, "quote": "It suffers predation from crows, foxes, ravens, sea eagles, gulls and others."},
+    {"source": 2, "quote": "these geese tend to live in large colonies or smaller family groups which enhances predator detection"},
+    {"source": 2, "quote": "listed on the IUCN Red List as Least Concerned"},
+    {"source": 1, "quote": "The total population may, however, be increasing"}
+   ]},
+  {"topic": "people", "title": "In old stories and modern wetlands", "text": "Some people suggest this goose inspired the Hamsa, a bird in Indian mythology, though that name generally refers to the swan in old Sanskrit writing. Today the geese draw visitors interested in wildlife to places where they stop on migration. They are also often kept in captivity, where they breed readily.",
+   "evidence": [
+    {"source": 1, "quote": "The bar-headed goose has been suggested as being the model for the Hamsa of Indian mythology."},
+    {"source": 1, "quote": "whereas Hamsa generally refers to the swan"},
+    {"source": 2, "quote": "because of ecotourism to the wildlife areas that they use as refueling stops during their migrations"},
+    {"source": 1, "quote": "is often kept in captivity, as it is considered beautiful and breeds readily"}
+   ]}
+ ],
+ "recap": [
+  "Slightly large wings and fine blood vessels help in thin air.",
+  "It grazes on grass and also feeds in grain fields.",
+  "V formations save energy on long flights.",
+  "It nests on the ground in colonies.",
+  "Bird flu and predators are known dangers."
+ ],
+ "conflicts": [
+  "Highest flight: source 2 says some geese were reported at 9,000 m; source 1 doubts even 8,000 m, and the app gives 7,290 m for a tracked bird. Left out.",
+  "Length and weight: 71-76 cm and 1.87-3.2 kg (source 1) against 68-78 cm and 2-3 kg (source 2). Weight given as about 2 to 3 kg.",
+  "Source 2 says stop-over and wintering sites lie at 4,000-6,000 m, which does not fit its own wintering range in India and Bangladesh. Left out.",
+  "Neither source names a human threat such as hunting; the threats card covers disease and predators only."
+ ]
+}
