@@ -109,6 +109,59 @@ watchReview: Review; // separate, so one unverified line doesn't mark the whole 
 - **After-hours help and emergencies:** the pages opened give no after-hours number and don't mention 911.
 - **Distance:** the only number found is 50 yards, for watching a fawn or rabbit. It isn't a general rule.
 
+### 10. Auto location
+**Status: proposed December 28, 2026. Not approved or built.** This replaces any earlier "No GPS" rule, including version 1.0's "never asks for or stores location."
+
+It needs the region picker and default path from local missions, which this spec doesn't describe yet.
+
+**Turning it on**
+- It is optional and off by default. The "Use my location" button sits beside the region picker.
+- The first tap shows an explanation inside the app. Only "Continue" opens the browser's permission request. The app never asks on page load before the player has opted in.
+- Proposed wording: "WildDex can use your rough location to pick your region. It works out the region on this device, saves only the region, and then forgets the location. Your browser or phone may use its own location service to find you."
+
+**Finding the region**
+- Ask the browser once per check, with high accuracy off and a 10-second limit. Never track continuously.
+- Compare the position with a boundary file that ships with the app. WildDex contacts no outside service and works out the region offline.
+- Save only the region, then discard the coordinates. Never save, log, send or show them, and never put them in an address, an error message or a backup.
+- If the browser's stated accuracy reaches across a border, name the possible regions and let the player choose.
+
+**After opting in**
+- Check again each time the app opens. The app stays usable while it checks.
+- If the region changed, ask first: "You seem to be in Maryland. Switch from Virginia?" with "Switch" and "Keep Virginia."
+- After "Keep," don't ask about that same region again until a check finds a different one.
+- Switching affects only missions not yet started. A mission in progress stays as it is, and no progress is ever lost.
+- "Turn off auto location" sits in the same place as the button. It stops all checks and keeps the current region.
+- Choosing a region by hand turns auto location off. The hand-picked region wins until the player turns auto location back on.
+
+**When it doesn't work:** keep the last region. If there is none, offer the picker, and use the default path if the player skips it.
+
+| What happened | What the player reads |
+|---|---|
+| Permission denied | "Location is blocked, so your region hasn't changed. You can pick one yourself, or allow location in your browser settings." |
+| Timeout, or no position available | "We couldn't find your location this time, so your region hasn't changed. Try again, or pick one yourself." |
+| Region has no data | "WildDex has no local missions for this area yet, so your region hasn't changed. You can pick a region yourself." |
+
+With no saved region, "so your region hasn't changed" becomes "so you're on the default path for now."
+
+**Saved data:** the region, whether it was picked by hand or by location, whether auto location is on, and the last region the player declined. These stay apart from progress and out of backups. Erasing progress clears them too.
+
+**Proposed regions:** Virginia, Washington D.C., Maryland, Delaware, Pennsylvania, New Jersey, New York and West Virginia. Anywhere else counts as a region with no data.
+
+**Proposed boundary file**
+- **Source:** U.S. Census Bureau, [2025 state boundaries, 1:5,000,000](https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_state_5m.zip).
+- **License:** its metadata says it is free to use in a product, and that the Census Bureau must be acknowledged as the source. The app shows that credit beside the region setting.
+- **Limits:** the metadata says it is for display at small scales, not for finding addresses or precise boundaries. That is why the app always asks before switching.
+- **Size:** about 209 KB, or 50 KB compressed, once cut down to these eight areas and rounded to about 100 meters. The original download is 1.1 MB. It loads only when a check runs, and is saved for offline use.
+
+**Test mode:** part of the existing test tools (`?dev=1`). A tester can enter fake coordinates or simulate denied permission, a timeout, a border crossing and an unsupported region. A fake position goes through the same code as a real one, is labeled as a test, and is never saved. Each simulation has an automated test. More tests cover:
+- No location request before opting in.
+- No coordinates in saved data, backups, logs or web requests.
+- "Keep" and "Switch," with a mission in progress and progress left unchanged.
+- Turning it off, and a hand-picked region winning.
+- A position whose accuracy reaches across a border.
+
+When this is built, the field log's line "WildDex never asks for your location" must change, because it would no longer be true.
+
 ## After the 10 missions work: Helper
 **Status: proposed December 27, 2026. Not approved or built.**
 
@@ -165,7 +218,7 @@ These came from the first version. Fix bugs in them, but don't extend them durin
 Missed-question review for missions, animal sounds, field notes on missions, filters by season, time or habitat, indoor missions, weekly quests, and any extension of badges, XP, levels, backup, offline use or dark mode.
 
 ## Later: recorded only
-Adaptive lessons, user photos, maps, location missions, friends, group challenges, leaderboards, accounts, syncing, reminders.
+Adaptive lessons, user photos, maps, location missions (section 10 only picks a region), friends, group challenges, leaderboards, accounts, syncing, reminders.
 
 ## Never add
 AI photo ID, AR, ads, paid streak repairs, or exact locations of nests or sensitive species.
